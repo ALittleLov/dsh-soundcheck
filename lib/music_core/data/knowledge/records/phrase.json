@@ -1,0 +1,86 @@
+{
+  "id": "concept:phrase",
+  "record_type": "concept",
+  "canonical_name": "Musical Phrase",
+  "aliases": [
+    "乐句",
+    "乐句结构"
+  ],
+  "language": "en",
+  "domains": [
+    "D03",
+    "D10"
+  ],
+  "definition": "A context-dependent unit of musical motion that is perceived as a coherent gesture, often with a sense of direction and punctuation. Phrase boundaries may be shaped by melody, rhythm, harmony, breathing, articulation and formal context.",
+  "scope": {
+    "theory_systems": [
+      "Western phrase/form analysis"
+    ],
+    "contexts": [
+      "melodic analysis",
+      "form analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Look for melodic and rhythmic grouping.",
+    "Check harmonic arrival, rests, cadence and articulation.",
+    "Compare phrase length and symmetry without assuming every phrase is regular."
+  ],
+  "verification_methods": [
+    "Use score and listening context where available.",
+    "Compare phrase boundaries across multiple layers."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A phrase is not always four bars.",
+    "Phrase boundaries may be ambiguous or differ across parts."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "phrase-level forms",
+        "phrase relationships"
+      ],
+      "locator": "Chapter 3: Form",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "phrase-boundaries-and-gesture",
+      "mapping_status": "prototype",
+      "purpose": "Inspect phrase boundaries and the time-aligned gesture within the phrase.",
+      "accepted_observation_types": [
+        "phrase_boundary_annotation",
+        "melodic_phrase_events"
+      ],
+      "required_target": "musical_phrase",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "coverage_requirement": "complete_phrase",
+      "notes": "Phrase boundaries may be ambiguous and may differ between melody, accompaniment and other layers."
+    }
+  ]
+}

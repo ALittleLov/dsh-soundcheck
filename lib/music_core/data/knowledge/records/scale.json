@@ -1,0 +1,64 @@
+{
+  "id": "concept:scale",
+  "record_type": "concept",
+  "canonical_name": "Scale",
+  "aliases": [
+    "音阶",
+    "音列"
+  ],
+  "language": "en",
+  "domains": [
+    "D01",
+    "D04"
+  ],
+  "definition": "An ordered collection of pitches used as a framework for melody and, in some traditions, harmony. The number of pitches, interval pattern, tuning and theoretical role depend on the musical system.",
+  "scope": {
+    "theory_systems": [
+      "Western tonal theory",
+      "post-tonal theory"
+    ],
+    "contexts": [
+      "melody",
+      "harmony"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the pitch collection and interval relationships.",
+    "Check the tuning and theoretical context.",
+    "Distinguish a scale collection from a key or tonal center."
+  ],
+  "verification_methods": [
+    "Use notation or reliable pitch evidence.",
+    "Compare the collection against the relevant theory system."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A scale is not automatically a key.",
+    "Western seven-note scales are not a universal model for all pitch systems."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "major and minor scales",
+        "diatonic modes",
+        "post-tonal collections and scales"
+      ],
+      "locator": "Chapter 1: Fundamentals; Chapter 8: 20th- and 21st-Century Techniques",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

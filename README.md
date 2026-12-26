@@ -9,9 +9,17 @@
 - **按需能力**：标准安装包含四轨音源分离（人声、鼓、贝斯、其他）；六轨分离与歌词听写可选。
 - **独立更新**：Soundcheck 负责 DSH 连接、安装和界面；Engine 独立发布。检查到新版后由用户决定是否升级，失败时保留旧版。
 
+## Music Core · 1.1.0
+
+已安装 Engine 的用户更新插件后，在 **设置 → 音频分析 → Music Core → 启用 Music Core** 点击一次。出现「已启用 · 67 条已审知识 · audio_reference」即表示插件已通过本地查询自检。若当前会话尚未发现工具，重新加载插件或新建会话。
+
+例如，问助手“请调用 audio_reference 查切分，说明判断这个鼓点是否构成切分还缺哪些证据”。工具接收简短中英文术语，按需返回最多两条匹配、核验提示、误区及来源。检索只读，不会自动分析音频或自动把 Engine 的输出变成结论。关闭后调用会提示未启用，原有音频工具保留。
+
+[Music Core 0.1.30a1](https://github.com/ALittleLov/music-core) 随本包提供，沿用已有 Engine 的 Python 3.12，不另外安装库。设置写入 Soundcheck 数据目录的 music-core-settings.json，仅保存开关，不写入问题或音频。全新安装请先完成原有 Engine 安装。
+
 ## 安装
 
-优先在 **DSH 插件商城**搜索 `dsh-soundcheck` 安装，也可以从 [GitHub Releases](https://github.com/ALittleLov/dsh-soundcheck/releases/latest) 获取 ZIP。
+优先通过 DSH 插件管理器更新到 1.1.0。也可以从 [GitHub Releases](https://github.com/ALittleLov/dsh-soundcheck/releases/tag/v1.1.0) 下载插件包，在下载目录运行 `dsh plugin add ./dsh-soundcheck-1.1.0.tgz`，安装到所用的 DSH profile。请勿同时加载同名的旧插件。
 
 打开 DSH **设置 → 音频分析**，按界面提示安装 Engine。首次安装会准备 Python 3.12、隔离环境、依赖与模型；随后在本机分析音频。CPU 性能、文件长度及分轨/听写任务会影响处理时间。
 
@@ -20,6 +28,7 @@
 - `audio_analyze`：整首或指定范围的音乐证据
 - `audio_section`：针对时间片段的分析
 - `audio_bands`：频带、能量与起音相关测量
+- `audio_reference`：查询乐理概念、判断依据和常见误区（需启用 Music Core）
 - `audio_provision`：Engine 与模型的安装、修复和更新
 
 **定位**：这是证据工具，不是自动作曲/混音参数推荐器；测量数据、候选识别和音乐意义应加以区分。
@@ -28,4 +37,4 @@
 
 [Music Evidence Engine（独立引擎）](https://github.com/ALittleLov/music-evidence-engine) · [最新 Soundcheck 版本](https://github.com/ALittleLov/dsh-soundcheck/releases/latest)
 
-主要在 Windows 上验证。代码采用 MIT 许可，第三方依赖与模型遵循各自许可。
+Soundcheck 原有代码为 MIT 许可，随附的 lib/music_core/ 未指定开源许可，请勿作为 MIT 代码再分发。

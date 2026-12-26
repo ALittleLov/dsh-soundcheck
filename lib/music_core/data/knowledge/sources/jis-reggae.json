@@ -1,0 +1,38 @@
+{
+  "id": "source:jis-reggae",
+  "record_type": "source",
+  "canonical_name": "Reggae",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source for Reggae.",
+  "source_type": "institutional_resource",
+  "title": "Reggae",
+  "creators": [],
+  "publisher": "Jamaica Information Service",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://jis.gov.jm/jamaica/reggae/",
+  "accessed_at": "2026-12-11",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Jamaican public information resource for historical context and instrumental roles.",
+  "locators": [
+    "Reggae overview"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Source locator checked; original analytical synthesis, not independent expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11"
+}

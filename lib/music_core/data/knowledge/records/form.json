@@ -1,0 +1,112 @@
+{
+  "id": "concept:form",
+  "record_type": "concept",
+  "canonical_name": "Musical Form",
+  "aliases": [
+    "曲式",
+    "结构形式"
+  ],
+  "language": "en",
+  "domains": [
+    "D10"
+  ],
+  "definition": "The organization of a composition or performance through repetition, contrast, development, return and sectional relationships. Form can be described at phrase, section and whole-work levels.",
+  "scope": {
+    "theory_systems": [
+      "Western art-music form",
+      "popular music analysis"
+    ],
+    "contexts": [
+      "composition",
+      "analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify recurring and contrasting materials.",
+    "Track section boundaries and transitions.",
+    "Distinguish formal labels from observed musical relationships."
+  ],
+  "verification_methods": [
+    "Use a sufficiently complete work or excerpt with clear context.",
+    "Compare material, harmony, rhythm, texture and text where relevant."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A section label alone does not explain musical function.",
+    "Not all music follows common-practice forms or verse/chorus structures."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "thematic structure",
+        "binary, ternary and sonata forms",
+        "pop/rock form"
+      ],
+      "locator": "Chapter 3: Form; Chapter 7: Popular Music",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:verse",
+      "notes": "Popular-song section roles.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:chorus",
+      "notes": "Popular-song section roles.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:formal-contrast",
+      "notes": "Compare recurrence and contrast.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 3,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "section-and-formal-events",
+      "mapping_status": "prototype",
+      "purpose": "Inspect section sequence, transitions and formal events over a sufficiently complete span.",
+      "accepted_observation_types": [
+        "section_sequence",
+        "formal_event_map",
+        "motif_return_map"
+      ],
+      "required_target": "formal_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "A local production event does not automatically establish a formal section boundary or function."
+    }
+  ]
+}

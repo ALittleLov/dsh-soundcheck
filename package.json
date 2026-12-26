@@ -1,7 +1,7 @@
 {
   "name": "dsh-soundcheck",
-  "version": "1.0.9",
-  "description": "Local music analysis for DSH: audio -> a short human-readable verdict",
+  "version": "1.1.0",
+  "description": "Local music analysis and optional Music Core reference lookup for DSH",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -19,7 +19,14 @@
     "engine/yamnet_class_map.csv",
     "dsh-plugin.json",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "lib/core-tool.js",
+    "lib/core-query.py",
+    "lib/music_core/",
+    "locale/*.json",
+    "THIRD_PARTY_NOTICES.md",
+    "README.en.md",
+    "ASSETS.manifest.json"
   ],
   "dsh": {
     "bundle": {

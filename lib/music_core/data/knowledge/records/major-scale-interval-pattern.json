@@ -1,0 +1,62 @@
+{
+  "id": "rule:major-scale-interval-pattern",
+  "record_type": "rule",
+  "canonical_name": "Major Scale Interval Pattern",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D01",
+    "D04",
+    "D14"
+  ],
+  "definition": "In the standard Western major scale in a twelve-tone equal-tempered framework, the successive step pattern is whole, whole, half, whole, whole, whole, half.",
+  "scope": {
+    "theory_systems": [
+      "Western tonal theory",
+      "12-tone equal temperament"
+    ],
+    "contexts": [
+      "scale construction"
+    ]
+  },
+  "rule_kind": "formal_definition",
+  "claim": "In the standard Western major scale in a twelve-tone equal-tempered framework, the successive step pattern is whole, whole, half, whole, whole, whole, half.",
+  "preconditions": [
+    "The task is explicitly using the standard Western major-scale model.",
+    "The tuning reference is twelve-tone equal temperament or a close practical approximation."
+  ],
+  "observation_cues": [
+    "Compare successive scale degrees and semitone distances."
+  ],
+  "exceptions": [
+    "Other traditions use different pitch collections and tunings.",
+    "A modal or non-Western scale should not be forced into this pattern."
+  ],
+  "alternatives": [],
+  "limits": [
+    "This rule does not define all scales or all musical systems."
+  ],
+  "verification_methods": [
+    "Use notation or sufficiently reliable pitch/rhythm evidence and state the theory system being applied."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "major scale construction"
+      ],
+      "locator": "Chapter 1: Fundamentals",
+      "access_note": null
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; scope is explicitly limited to the named theory system. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

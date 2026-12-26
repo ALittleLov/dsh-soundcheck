@@ -1,0 +1,72 @@
+{
+  "id": "concept:seventh-chord-inversion",
+  "record_type": "concept",
+  "canonical_name": "七和弦转位",
+  "aliases": [
+    "七和弦的转位",
+    "seventh chord inversion",
+    "seventh chord inversions",
+    "inversion of a seventh chord"
+  ],
+  "language": "zh",
+  "domains": [
+    "D04"
+  ],
+  "definition": "在西方三度叠置和声中，七和弦以根音、三音、五音、七音作低音，依次为原位、第一转位、第二转位、第三转位。数字低音常简记为 7、6/5、4/3、4/2，第三转位也可写 2。七音指和弦的七音，未必是音阶第七级。",
+  "scope": {
+    "theory_systems": [
+      "西方三度叠置和声"
+    ],
+    "contexts": [
+      "和弦身份与实际低音可辨的七和弦"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "保留谱面音名和升降记号，先按三度重排，辨出根音及各和弦音。再看原来各声部的实际音高，核对最低音是哪个和弦音。",
+    "转位不改变根音。上方和弦音换序、低音不变时，转位也不变。斜线和弦标记中，斜线后的音名指低音。"
+  ],
+  "verification_methods": [
+    "如 F3–B3–D4–G4，按三度重排为 G–B–D–F。实际最低音 F 是七音，故 G7/F 为第三转位。若最低音改为 D，仍是同一 G7，则 G7/D 为第二转位。"
+  ],
+  "limits": [
+    "最低音若可能是持续低音或和弦外音，先核对和声及声部去向。仅凭斜线不能断定转位。",
+    "全减七和弦可以等音重拼。若只知键位而根音未定，转位也不能唯一确定。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "七和弦的低音成员与转位、数字低音简写、从三度叠置回查原低音"
+      ],
+      "locator": "LibreTexts 1.18, Seventh Chord Inversion and Figures, examples 11–14, and Identifying Seventh Chords, examples 17–18",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.18%3A_Inversion_and_Figured_Bass"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "七音与第七级之别、斜线和弦的低音标记"
+      ],
+      "locator": "LibreTexts 1.17, Seventh Chords, Key Takeaways and examples 2, 5",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.17%3A_Seventh_Chords"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "全减七和弦的等音重释与根音选择"
+      ],
+      "locator": "LibreTexts 5.7, Reinterpreting Diminished Seventh Chords, opening paragraph",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/05%3A_Chromaticism/5.07%3A_Reinterpreting_Diminished_Seventh_Chords"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-16T00:00:00+08:00",
+    "notes": "Internal textbook review. The G7 voicings and cautions about uncertain membership are applications. No independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-16"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "concept:doubling",
+  "record_type": "concept",
+  "canonical_name": "Musical Doubling",
+  "aliases": [
+    "旋律加倍",
+    "重叠同一旋律",
+    "同度八度叠奏",
+    "同度加倍",
+    "八度加倍",
+    "melodic doubling",
+    "unison doubling",
+    "octave doubling"
+  ],
+  "language": "en",
+  "domains": [
+    "D05",
+    "D06",
+    "D07"
+  ],
+  "definition": "Two or more parts reinforce corresponding musical material, potentially at different octaves or registers, instead of behaving as fully independent lines.",
+  "scope": {
+    "contexts": [
+      "arrangement analysis",
+      "score analysis",
+      "listening analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Compare pitch trajectories, rhythm and timing of identified parts.",
+    "Distinguish coordinated duplication from occasional alignment.",
+    "编曲中，两个声部同时演奏同一条旋律，可用同度，也可相隔一个或多个八度。先按实际音高核对，不能只比谱上写的音。"
+  ],
+  "verification_methods": [
+    "Use score, separately identifiable parts or clear listening to compare lines.",
+    "以四个同步的八分音符为例。下声部 D4–F4–E4–A4，上声部 D5–F5–E5–A5，逐音高出十二个半音，符合八度加倍。上声部第三音若为 G5，两声部仍是同节奏，但该处不再相差八度。若上声部整句晚两拍进入，要另查同时发声的内容。",
+    "Compare sounding pitches on the same time axis. A delayed octave copy alone does not establish simultaneous doubling."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [
+    "Harmony in parallel motion; independent counterpoint; production effect."
+  ],
+  "limits": [
+    "A wide or rich sound does not prove doubling; one processed instrument may produce multiple apparent layers."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "Doubling a melodic line in unison or in several octaves",
+        "Written and sounding pitches may differ"
+      ],
+      "locator": "Core Principles of Orchestration, Voicing chords and Doubling lines (Mozart 40/iii and Schubert 8/i)",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/core-principles-of-orchestration/"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:texture",
+      "notes": "Doubling changes texture without necessarily increasing independent voices.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "relation_type": "contrasts_with",
+      "target_id": "concept:counterpoint",
+      "notes": "Distinguish reinforcement from independent lines.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check",
+      "Music Core internal P43 source check"
+    ],
+    "reviewed_at": "2026-12-16T00:00:00+08:00",
+    "notes": "Internal source check. The aligned and delayed examples are original diagnostic contrasts. No independent musicologist sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-16",
+  "evidence_requirements": [
+    {
+      "requirement_id": "part-relationship",
+      "mapping_status": "prototype",
+      "purpose": "Compare actual line relationships.",
+      "accepted_observation_types": [
+        "voice_relationship"
+      ],
+      "required_target": "musical_layers",
+      "accepted_source_types": [
+        "human_annotation",
+        "native_audio_perception",
+        "symbolic_material"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "Needs identified parts and sufficient contour/timing context."
+    }
+  ]
+}

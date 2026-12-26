@@ -1,0 +1,124 @@
+{
+  "id": "concept:four-on-the-floor",
+  "record_type": "concept",
+  "canonical_name": "Four on the Floor",
+  "aliases": [
+    "四踩",
+    "四拍底鼓",
+    "four-on-the-floor"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D06"
+  ],
+  "definition": "A kick-drum pattern sounding on every quarter-note beat in the usual four-beat dance-music context.",
+  "scope": {
+    "styles": [
+      "popular music"
+    ],
+    "contexts": [
+      "rhythm analysis",
+      "arrangement analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Follow the same bass-drum part through consecutive beats."
+  ],
+  "verification_methods": [
+    "Establish meter and identify the relevant drum/part; compare events over several bars."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [
+    "Kick on selected beats; regular low-frequency pulses from another part."
+  ],
+  "limits": [
+    "Four beats per measure or a steady BPM does not demonstrate this kick pattern; it is not unique to house."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "Drum placement and common patterns"
+      ],
+      "locator": "Drumbeats",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:meter",
+      "notes": "Meter and kick placement are different observations.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:backbeat",
+      "notes": "May occur alongside a backbeat.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Source locator checked; original analytical synthesis, not independent expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "meter-reference",
+      "mapping_status": "prototype",
+      "purpose": "Locate beats and bar positions.",
+      "accepted_observation_types": [
+        "metrical_hierarchy",
+        "bar_beat_annotation"
+      ],
+      "required_target": "rhythmic_structure",
+      "accepted_source_types": [
+        "human_annotation",
+        "model_estimate",
+        "native_audio_perception",
+        "symbolic_material"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "Must identify the meter, not only tempo."
+    },
+    {
+      "requirement_id": "part-placement",
+      "mapping_status": "prototype",
+      "purpose": "Inspect identified drum events against the beat.",
+      "accepted_observation_types": [
+        "rhythmic_event",
+        "rhythmic_event_sequence"
+      ],
+      "required_target": "rhythmic_part",
+      "accepted_source_types": [
+        "human_annotation",
+        "model_estimate",
+        "native_audio_perception",
+        "symbolic_material"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "Check part identity in provenance; a full-mix onset cannot establish drum identity."
+    }
+  ]
+}

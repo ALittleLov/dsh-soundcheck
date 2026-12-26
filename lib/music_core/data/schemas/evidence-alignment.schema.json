@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://music-core.invalid/schema/evidence-alignment.schema.json",
+  "title": "Music Core Evidence Alignment",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "assessment_id",
+    "bundle_id",
+    "knowledge_refs",
+    "alignment_status",
+    "claim_conclusion",
+    "requirements",
+    "unmapped_observation_ids",
+    "scope_checks",
+    "provenance",
+    "warnings",
+    "boundary",
+    "unregistered_observation_ids"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "assessment_id": {
+      "type": "string"
+    },
+    "bundle_id": {
+      "type": "string"
+    },
+    "knowledge_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alignment_status": {
+      "enum": [
+        "mapped",
+        "partial",
+        "insufficient",
+        "unmapped"
+      ]
+    },
+    "claim_conclusion": {
+      "const": "not_assessed"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "knowledge_id",
+          "requirement_id",
+          "status",
+          "matched_observation_ids",
+          "candidate_observation_ids",
+          "rejected_observations",
+          "coverage_review",
+          "notes",
+          "mapping_status"
+        ],
+        "properties": {
+          "knowledge_id": {
+            "type": "string"
+          },
+          "requirement_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "matched",
+              "candidate_only",
+              "source_incompatible",
+              "target_mismatch",
+              "granularity_incompatible",
+              "missing"
+            ]
+          },
+          "matched_observation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "candidate_observation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rejected_observations": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "coverage_review": {
+            "enum": [
+              "not_required",
+              "agent_review_required"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          },
+          "mapping_status": {
+            "enum": [
+              "draft",
+              "prototype",
+              "reviewed",
+              "approved"
+            ]
+          }
+        }
+      }
+    },
+    "unmapped_observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope_checks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_type",
+        "producer",
+        "derived_from",
+        "uncertainty",
+        "limitations",
+        "coverage",
+        "granularity",
+        "timebase"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string"
+        },
+        "producer": {
+          "type": "object"
+        },
+        "derived_from": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "uncertainty": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage": {
+          "type": "object"
+        },
+        "granularity": {
+          "type": "object"
+        },
+        "timebase": {
+          "type": "string"
+        },
+        "source_types_present": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "native_audio_perception",
+              "engine_measurement",
+              "model_estimate",
+              "symbolic_material",
+              "human_annotation",
+              "user_experience",
+              "external_reference",
+              "derived_relation"
+            ]
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "boundary": {
+      "type": "string"
+    },
+    "unregistered_observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

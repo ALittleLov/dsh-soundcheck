@@ -1,0 +1,62 @@
+{
+  "id": "concept:interval",
+  "record_type": "concept",
+  "canonical_name": "Interval",
+  "aliases": [
+    "音程"
+  ],
+  "language": "en",
+  "domains": [
+    "D01",
+    "D03",
+    "D04"
+  ],
+  "definition": "A measured relationship between two pitches. In notated Western theory it is named by generic size and quality; acoustically it can also be described by frequency ratio or cents. Interval concepts depend on tuning and analytical context.",
+  "scope": {
+    "theory_systems": [
+      "Western tonal theory",
+      "equal temperament"
+    ],
+    "contexts": [
+      "melody",
+      "harmony"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the two pitches and their register/context.",
+    "Distinguish melodic from harmonic intervals.",
+    "Check enharmonic spelling when notation is available."
+  ],
+  "verification_methods": [
+    "Use score or reliable pitch estimates.",
+    "Record tuning assumptions and uncertainty."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A pitch-estimation error can change interval identity.",
+    "Equal-tempered semitone distance and notated interval spelling are different kinds of information."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "intervals and dyads"
+      ],
+      "locator": "Chapter 1: Fundamentals",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://music-core.invalid/schema/evidence-plan.schema.json",
+  "title": "Music Core Evidence Query Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_id",
+    "knowledge_refs",
+    "task_context",
+    "requirements",
+    "unmapped_cues",
+    "scope_checks",
+    "warnings",
+    "boundary",
+    "observation_registry_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "knowledge_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "knowledge_id",
+          "canonical_name",
+          "record_type"
+        ],
+        "properties": {
+          "knowledge_id": {
+            "type": "string"
+          },
+          "canonical_name": {
+            "type": "string"
+          },
+          "record_type": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "task_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "traditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "styles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "periods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "theory_systems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contexts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "knowledge_id",
+          "requirement_id",
+          "purpose",
+          "accepted_observation_types",
+          "required_target",
+          "accepted_source_types",
+          "accepted_granularity_kinds",
+          "coverage_requirement",
+          "notes",
+          "mapping_status"
+        ],
+        "properties": {
+          "knowledge_id": {
+            "type": "string"
+          },
+          "requirement_id": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "accepted_observation_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "required_target": {
+            "type": "string"
+          },
+          "accepted_source_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "accepted_granularity_kinds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "coverage_requirement": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "knowledge_scope": {
+            "type": "object"
+          },
+          "not_sufficient_observation_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "mapping_status": {
+            "enum": [
+              "draft",
+              "prototype",
+              "reviewed",
+              "approved"
+            ]
+          }
+        }
+      }
+    },
+    "unmapped_cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "knowledge_id",
+          "cue"
+        ],
+        "properties": {
+          "knowledge_id": {
+            "type": "string"
+          },
+          "cue": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "scope_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "knowledge_id",
+          "status",
+          "dimensions"
+        ],
+        "properties": {
+          "knowledge_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "aligned",
+              "review_needed",
+              "not_assessed"
+            ]
+          },
+          "dimensions": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "boundary": {
+      "type": "string"
+    },
+    "observation_registry_version": {
+      "type": "string"
+    }
+  }
+}

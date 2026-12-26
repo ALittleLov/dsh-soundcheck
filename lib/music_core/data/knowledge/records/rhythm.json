@@ -1,0 +1,85 @@
+{
+  "id": "concept:rhythm",
+  "record_type": "concept",
+  "canonical_name": "Rhythm",
+  "aliases": [
+    "节奏"
+  ],
+  "language": "en",
+  "domains": [
+    "D01",
+    "D02"
+  ],
+  "definition": "The organization of sound and silence in time, including duration, onset, accent, grouping, repetition and relation to pulse or meter. Rhythm can be regular, flexible, layered or non-metrical.",
+  "scope": {
+    "contexts": [
+      "composition",
+      "performance",
+      "analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Inspect onset placement, duration, accent and silence.",
+    "Distinguish pulse, meter, subdivision and surface rhythm.",
+    "Consider interactions among parts."
+  ],
+  "verification_methods": [
+    "Use appropriate time resolution and enough context.",
+    "Check whether the representation preserves timing and rests."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Rhythm is not the same as tempo.",
+    "Onset density alone does not describe rhythmic organization."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "rhythmic values",
+        "simple and compound meter",
+        "rhythm and meter"
+      ],
+      "locator": "Chapter 1: Fundamentals; Chapter 11: Rhythm and Meter",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "rhythmic-event-organization",
+      "mapping_status": "prototype",
+      "purpose": "Inspect event placement, duration and grouping over enough context to describe rhythmic organization.",
+      "accepted_observation_types": [
+        "rhythmic_event_sequence",
+        "onset_duration_map"
+      ],
+      "required_target": "rhythmic_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "Onset/duration evidence does not by itself establish meter, accent hierarchy or groove."
+    }
+  ]
+}

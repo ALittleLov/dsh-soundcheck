@@ -1,0 +1,69 @@
+{
+  "id": "concept:chord",
+  "record_type": "concept",
+  "canonical_name": "Chord",
+  "aliases": [
+    "和弦"
+  ],
+  "language": "en",
+  "domains": [
+    "D04"
+  ],
+  "definition": "A harmonic unit formed by multiple pitches, whether sounded simultaneously or implied through arpeggiation and context. Chord naming depends on pitch content, spelling, bass relation and the theory system used.",
+  "scope": {
+    "theory_systems": [
+      "Western tonal harmony"
+    ],
+    "contexts": [
+      "harmony",
+      "arrangement"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the sounding pitches and bass relationship.",
+    "Distinguish chord members from non-chord tones and overlapping lines.",
+    "Check context before assigning root or function."
+  ],
+  "verification_methods": [
+    "Use score or reliable note events; mixed-signal estimates require caution.",
+    "Compare with surrounding harmonies and voice-leading."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A simultaneous cluster is not necessarily a tertian chord.",
+    "Chord root and harmonic function are separate claims."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "triads and seventh chords",
+        "Roman numerals and chord construction"
+      ],
+      "locator": "Chapter 1: Fundamentals",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:harmonic-loop",
+      "notes": "Ordered repetition can organize a section.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-11"
+}

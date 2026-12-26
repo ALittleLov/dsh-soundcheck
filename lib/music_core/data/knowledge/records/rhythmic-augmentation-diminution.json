@@ -1,0 +1,65 @@
+{
+  "id": "concept:rhythmic-augmentation-diminution",
+  "record_type": "concept",
+  "canonical_name": "节奏扩大与缩小",
+  "aliases": [
+    "节奏扩大",
+    "节奏缩小",
+    "时值增值",
+    "时值减值",
+    "节奏增值",
+    "节奏减值",
+    "rhythmic augmentation",
+    "rhythmic diminution"
+  ],
+  "language": "zh",
+  "domains": [
+    "D02",
+    "D03"
+  ],
+  "definition": "动机或乐句再现时，节奏扩大的一种典型写法是把各个时值都加倍，节奏缩小则常把各个时值减半。若主张严格按比例变化，要给出倍数并逐项核实。",
+  "scope": {
+    "contexts": [
+      "西方记谱中的旋律分析",
+      "动机发展",
+      "编曲与排练"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "用同一种记谱单位列出各音及休止的时值，先处理延音线。保留末音长度，单看相邻起音间距会漏掉收尾。",
+    "以八分音符为单位，3、1、2 改成 6、2、4 是逐项加倍。改成 3、1、8 也使总长翻倍，却只延长了末音。"
+  ],
+  "verification_methods": [
+    "核对每个对应时值的比值。仅改变部分时值时，指出变动位置，并注明是否还有音程改写。",
+    "区分谱上时值、拍速与实际持续秒数。只把节拍器速度加倍而保持谱面不变，也可能使演奏用时减半。"
+  ],
+  "common_misconceptions": [
+    "总长或小节数变化不能单独证明整句等比例扩大或缩小。"
+  ],
+  "limits": [
+    "缩小也可宽指改用较短时值，分析时需说明口径。没有拍速或记谱参照，不能从实录秒数直接确定谱面技法。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:hutchinson-melodic-alteration",
+      "supports": [
+        "常用的逐项加倍与减半",
+        "缩小的较宽用法",
+        "部分时值改变与整体变换的区别"
+      ],
+      "locator": "11.2.3 Augmentation and Diminution, 11.2.4 Rhythmic Change",
+      "access_note": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Original numerical examples and tempo controls. A common strict case is distinguished from broader usage in the textbook."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

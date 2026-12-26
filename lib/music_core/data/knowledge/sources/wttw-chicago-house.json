@@ -1,0 +1,38 @@
+{
+  "id": "source:wttw-chicago-house",
+  "record_type": "source",
+  "canonical_name": "The Beat Goes On and On: Chicago House Music in the 80s",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source for The Beat Goes On and On: Chicago House Music in the 80s.",
+  "source_type": "institutional_resource",
+  "title": "The Beat Goes On and On: Chicago House Music in the 80s",
+  "creators": [],
+  "publisher": "WTTW Chicago",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://www.wttw.com/remembering-chicago/beat-goes-and-chicago-house-music-80s",
+  "accessed_at": "2026-12-11",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Public media historical introduction; supports dance context and regular rhythmic foundation.",
+  "locators": [
+    "House music history"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Source locator checked; original analytical synthesis, not independent expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11"
+}

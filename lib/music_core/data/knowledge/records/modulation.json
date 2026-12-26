@@ -1,0 +1,57 @@
+{
+  "id": "concept:modulation",
+  "record_type": "concept",
+  "canonical_name": "Modulation",
+  "aliases": [
+    "转调"
+  ],
+  "language": "en",
+  "domains": [
+    "D04",
+    "D10"
+  ],
+  "definition": "A change from one tonal center or key area to another. Analyses distinguish a sustained new key area from local tonicization, modal shift or temporary chromatic emphasis.",
+  "scope": {
+    "theory_systems": [
+      "Western tonal theory"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Track tonal centers over a sufficiently long span.",
+    "Inspect cadences, characteristic scale degrees and harmonic context.",
+    "Check whether the new center is confirmed or only momentarily suggested."
+  ],
+  "verification_methods": [
+    "Use score and harmonic context rather than a single chord label.",
+    "Compare evidence before, during and after the suspected change."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A secondary dominant or chromatic chord does not automatically prove modulation.",
+    "Automated key estimates can fluctuate without a true structural key change."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "modulation",
+        "tonicization"
+      ],
+      "locator": "Chapter 4: Diatonic Harmony, Tonicization, and Modulation",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

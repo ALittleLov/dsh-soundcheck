@@ -1,0 +1,98 @@
+{
+  "id": "concept:edm-buildup",
+  "record_type": "concept",
+  "canonical_name": "EDM Buildup",
+  "aliases": [
+    "EDM buildup",
+    "build-up",
+    "电子舞曲铺垫段"
+  ],
+  "language": "en",
+  "domains": [
+    "D10"
+  ],
+  "definition": "A preparatory passage in some electronic dance music that increases anticipation through evolving musical material or production changes.",
+  "scope": {
+    "styles": [
+      "electronic dance music"
+    ],
+    "contexts": [
+      "arrangement analysis",
+      "popular music analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Inspect the evolution of layers, filter changes, timing and the following section rather than a single peak."
+  ],
+  "verification_methods": [
+    "Inspect the surrounding passage by listening or using identified musical parts and section annotation."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A rise in energy is not a sufficient demonstration of buildup; not all styles use an explicit buildup."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:grosz-et-al-edm-grammar-2025",
+      "supports": [
+        "EDM Buildup as a genre-dependent formal concept"
+      ],
+      "locator": "Definitions of EDM segments",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:form",
+      "notes": "A contextual formal concept, not a universal template.",
+      "source_refs": [
+        "source:grosz-et-al-edm-grammar-2025"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:texture",
+      "notes": "Changes in layering may contribute to the function.",
+      "source_refs": [
+        "source:grosz-et-al-edm-grammar-2025"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Checked original article section defining EDM segments; no independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "contextual-edm-form-evidence",
+      "mapping_status": "prototype",
+      "purpose": "Inspect the evolution of layers, filter changes, timing and the following section rather than a single peak.",
+      "accepted_observation_types": [
+        "section_sequence",
+        "formal_event_map",
+        "motif_return_map"
+      ],
+      "required_target": "formal_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "A rise in energy is not a sufficient demonstration of buildup; not all styles use an explicit buildup."
+    }
+  ]
+}

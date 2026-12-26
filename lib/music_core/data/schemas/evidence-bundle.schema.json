@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://music-core.invalid/schema/evidence-bundle.schema.json",
+  "title": "Music Core Evidence Bundle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "bundle_id",
+    "source_type",
+    "producer",
+    "coverage",
+    "granularity",
+    "observations",
+    "uncertainty",
+    "limitations",
+    "derived_from"
+  ],
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "1.0",
+        "1.1",
+        "1.2"
+      ]
+    },
+    "bundle_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_type": {
+      "enum": [
+        "native_audio_perception",
+        "engine_measurement",
+        "model_estimate",
+        "symbolic_material",
+        "human_annotation",
+        "user_experience",
+        "external_reference",
+        "derived_relation"
+      ]
+    },
+    "producer": {
+      "type": "object",
+      "required": [
+        "name",
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "media_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Opaque local/provider reference; absolute local paths are not allowed as cross-layer IDs."
+    },
+    "timebase": {
+      "enum": [
+        "seconds",
+        "score_position",
+        "bar_beat",
+        "unknown"
+      ]
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "start",
+        "end"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "granularity": {
+      "type": "object",
+      "required": [
+        "kind",
+        "resolution_ms"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "frame",
+            "event",
+            "section",
+            "score_bar",
+            "phrase",
+            "unknown"
+          ]
+        },
+        "resolution_ms": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "observation_id",
+          "observation_type",
+          "value"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "observation_id": {
+            "type": "string"
+          },
+          "observation_type": {
+            "type": "string"
+          },
+          "value": {"not": {"type": "null"}},
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "time_start": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "time_end": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "uncertainty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "raw_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The musical object/layer the observation concerns; use unknown rather than guessing."
+          },
+          "method": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "How this observation was obtained or derived."
+          },
+          "source_type": {
+            "enum": [
+              "native_audio_perception",
+              "engine_measurement",
+              "model_estimate",
+              "symbolic_material",
+              "human_annotation",
+              "user_experience",
+              "external_reference",
+              "derived_relation"
+            ],
+            "description": "Optional per-observation source override. If absent, the bundle-level source_type applies."
+          }
+        }
+      }
+    },
+    "uncertainty": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "derived_from": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  }
+}

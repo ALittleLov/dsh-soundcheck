@@ -1,0 +1,87 @@
+{
+  "id": "concept:call-and-response",
+  "record_type": "concept",
+  "canonical_name": "Call and Response",
+  "aliases": [
+    "呼应",
+    "问答式结构"
+  ],
+  "language": "en",
+  "domains": [
+    "D03",
+    "D05",
+    "D06",
+    "D12"
+  ],
+  "definition": "A musical interaction in which one voice, instrument, group or phrase is answered by another. The response may imitate, complete, contrast with or comment on the initiating material.",
+  "scope": {
+    "traditions": [
+      "African-American musical traditions",
+      "multiple global musical traditions"
+    ],
+    "contexts": [
+      "performance",
+      "ensemble interaction"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the initiating gesture and the answering gesture.",
+    "Check timing, material similarity and performer/part identity.",
+    "Consider whether the exchange is between sections, instruments, voices or audience and performer."
+  ],
+  "verification_methods": [
+    "Use time-aligned audio, score or documented performance context.",
+    "Do not infer social interaction from simple alternation without context."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Call-and-response is not limited to blues or gospel.",
+    "A phrase followed by silence is not necessarily a response."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:carnegiehall-african-origins",
+      "supports": [
+        "call-and-response phrases in historical African-American musical practices"
+      ],
+      "locator": "Origins & Adaptations",
+      "access_note": "Historical context source; not a universal definition of the technique."
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "initiating-and-answering-phrases",
+      "mapping_status": "prototype",
+      "purpose": "Identify an initiating gesture and a responding gesture, then compare their timing and material.",
+      "accepted_observation_types": [
+        "alternating_phrase_sequence",
+        "call_response_relation"
+      ],
+      "required_target": "phrase_relationship",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "Simple alternation or silence after a phrase is not sufficient to establish call-and-response."
+    }
+  ]
+}

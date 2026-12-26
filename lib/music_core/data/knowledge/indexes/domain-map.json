@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "status": "draft_inventory",
+  "domains": [
+    {
+      "id": "D01",
+      "name": "音乐基础语言",
+      "description": "音高、音程、音阶、调式、节拍、时值、记谱",
+      "topic_seeds": [
+        "pitch",
+        "interval",
+        "scale",
+        "mode",
+        "meter",
+        "duration",
+        "notation"
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "节奏与律动",
+      "description": "拍点层级、重音、切分、Swing、微时值、复节奏、Groove",
+      "topic_seeds": [
+        "pulse",
+        "meter",
+        "accent",
+        "syncopation",
+        "swing",
+        "microtiming",
+        "polyrhythm",
+        "groove"
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "旋律与动机",
+      "description": "轮廓、乐句、动机、模进、变形、发展",
+      "topic_seeds": [
+        "contour",
+        "phrase",
+        "motif",
+        "sequence",
+        "transformation",
+        "melodic-development"
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "和声与调性",
+      "description": "和弦、功能、进行、调式和声、色彩和声、非调性组织",
+      "topic_seeds": [
+        "chord",
+        "inversion",
+        "function",
+        "progression",
+        "tonality",
+        "modality",
+        "chromaticism",
+        "atonality"
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "复调与声部关系",
+      "description": "对位、模仿、卡农、赋格、持续声部、交错、角色变化",
+      "topic_seeds": [
+        "counterpoint",
+        "imitation",
+        "canon",
+        "fugue",
+        "voice-leading",
+        "independent-voices"
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "织体与编曲",
+      "description": "声部层次、配器、音区、密度、留白、重复、段落组织",
+      "topic_seeds": [
+        "texture",
+        "arrangement",
+        "register",
+        "density",
+        "orchestration",
+        "layering",
+        "space"
+      ]
+    },
+    {
+      "id": "D07",
+      "name": "音色与乐器",
+      "description": "构造、发声方式、演奏法、合成器、采样和处理",
+      "topic_seeds": [
+        "timbre",
+        "instrument",
+        "sound-production",
+        "synthesis",
+        "sampling",
+        "effects"
+      ]
+    },
+    {
+      "id": "D08",
+      "name": "演唱与演奏",
+      "description": "唱法、发音、技法、力度、装饰、即兴和现场实践",
+      "topic_seeds": [
+        "vocal-technique",
+        "articulation",
+        "performance-technique",
+        "dynamics",
+        "ornamentation",
+        "improvisation"
+      ]
+    },
+    {
+      "id": "D09",
+      "name": "录音与制作",
+      "description": "录音、制作、混音、母带、空间、动态、失真、电子制作",
+      "topic_seeds": [
+        "recording",
+        "production",
+        "mixing",
+        "mastering",
+        "spatial-audio",
+        "dynamics-processing",
+        "distortion"
+      ]
+    },
+    {
+      "id": "D10",
+      "name": "曲式与时间结构",
+      "description": "乐句、段落、主题、变奏、发展、回归、过渡、开放结构",
+      "topic_seeds": [
+        "phrase-structure",
+        "form",
+        "theme",
+        "variation",
+        "development",
+        "recapitulation",
+        "transition"
+      ]
+    },
+    {
+      "id": "D11",
+      "name": "风格与流派",
+      "description": "定义、身份性特征、子风格、融合、相邻风格和演变",
+      "topic_seeds": [
+        "genre",
+        "style",
+        "subgenre",
+        "hybrid-style",
+        "style-traits",
+        "genre-history"
+      ]
+    },
+    {
+      "id": "D12",
+      "name": "音乐历史与文化",
+      "description": "地域、时代、社群、传播、社会功能、产业和接受史",
+      "topic_seeds": [
+        "music-history",
+        "region",
+        "community",
+        "transmission",
+        "social-function",
+        "industry"
+      ]
+    },
+    {
+      "id": "D13",
+      "name": "音乐欣赏与审美",
+      "description": "期待、熟悉度、张力、情绪、听者经验和解释边界",
+      "topic_seeds": [
+        "expectation",
+        "familiarity",
+        "tension",
+        "affect",
+        "listener-experience",
+        "aesthetic-interpretation"
+      ]
+    },
+    {
+      "id": "D14",
+      "name": "音乐分析方法",
+      "description": "记谱分析、听辨方法、比较方法、结构分析、证据评估",
+      "topic_seeds": [
+        "score-analysis",
+        "aural-analysis",
+        "comparison",
+        "structural-analysis",
+        "evidence-evaluation"
+      ]
+    }
+  ]
+}

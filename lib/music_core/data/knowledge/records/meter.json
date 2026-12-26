@@ -1,0 +1,115 @@
+{
+  "id": "concept:meter",
+  "record_type": "concept",
+  "canonical_name": "Meter",
+  "aliases": [
+    "拍号感",
+    "节拍组织",
+    "rhythmic grouping",
+    "beat grouping",
+    "metrical grouping",
+    "grouping of beats"
+  ],
+  "language": "en",
+  "domains": [
+    "D01",
+    "D02"
+  ],
+  "definition": "A recurring organization of beats into hierarchical groups. Meter is the perceived or notated grouping structure; a time signature is one notation convention and does not by itself describe every aspect of performed meter.",
+  "scope": {
+    "theory_systems": [
+      "Western notation and meter studies"
+    ],
+    "contexts": [
+      "rhythmic analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify recurring pulse and accent hierarchy.",
+    "Compare beat groupings and subdivisions.",
+    "Check whether the meter is regular, changing, additive or ambiguous."
+  ],
+  "verification_methods": [
+    "Use score, repeated rhythmic patterns or reliable beat-level evidence.",
+    "Compare multiple measures or phrases rather than a short isolated fragment."
+  ],
+  "common_misconceptions": [
+    "A time signature is not identical to the full performed feel of meter."
+  ],
+  "alternatives": [],
+  "limits": [
+    "A beat tracker estimate is not automatically the meter.",
+    "Some music uses flexible, changing, additive or non-metrical organization."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "simple and compound meter",
+        "time signatures and rhythmic grouping"
+      ],
+      "locator": "Chapter 1: Fundamentals / Chapter 11: Rhythm and Meter",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:backbeat",
+      "notes": "Meter enables interpretation of accents.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:four-on-the-floor",
+      "notes": "A kick pattern is distinct from meter.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 5,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "metrical-grouping",
+      "purpose": "Check the recurring grouping and hierarchy of beats rather than relying on a time-signature label alone.",
+      "accepted_observation_types": [
+        "metrical_hierarchy",
+        "beat_grouping",
+        "bar_beat_annotation"
+      ],
+      "required_target": "rhythmic_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "A beat-grid estimate by itself is not necessarily a meter analysis; the grouping hierarchy and possible ambiguity must be checked.",
+      "not_sufficient_observation_types": [
+        "global_tempo",
+        "rms_frame"
+      ],
+      "mapping_status": "prototype"
+    }
+  ]
+}

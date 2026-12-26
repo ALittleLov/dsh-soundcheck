@@ -1,6 +1,6 @@
 # 第三方组件与许可
 
-本项目以 MIT 许可发布（见 `LICENSE`）。以下是随插件或安装时一并使用的组件，
+原 Soundcheck 代码采用 MIT 许可。lib/music_core/ 为单独的 Music Core 0.1.30a1，未指定开源许可，不适用本插件的 MIT 声明。来源记录见 lib/music_core/data/SOURCES.md。以下是随插件或安装时一并使用的组件，
 以及它们各自的许可与来源。
 
 ---

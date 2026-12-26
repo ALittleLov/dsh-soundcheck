@@ -8,6 +8,9 @@ window.__ModuleLoader__.load({
     const NS = 'dsh-soundcheck'
 
     const zh = {
+      mcEnable: '启用 Music Core', mcDisable: '停用', mcChecking: '正在检查本地音乐知识库…', mcStopping: '正在停用…',
+      mcReady: '已启用', mcRecords: '条已审知识', mcHint: '让助手查询乐理概念和判断依据。随插件提供，无需额外下载。',
+      mcError: '读取状态失败，请刷新或重新加载插件。',
       nav: '音频分析', title: 'dsh-soundcheck', subtitle: '本地音频分析引擎',
       core: '核心分析', diag: '诊断与日志', optional: '按需功能',
       statusNotInstalled: '引擎尚未安装', statusRepair: '引擎需要修复',
@@ -28,6 +31,9 @@ window.__ModuleLoader__.load({
       checkedAt: '检查于',
     }
     const en = {
+      mcEnable: 'Enable Core', mcDisable: 'Disable', mcChecking: 'Checking local music references…', mcStopping: 'Disabling…',
+      mcReady: 'Enabled', mcRecords: 'reviewed entries', mcHint: 'Local theory and evidence checks for your agent. Included in the plugin.',
+      mcError: 'Could not read status. Refresh or reload the plugin.',
       nav: 'Audio', title: 'dsh-soundcheck', subtitle: 'Local audio engine',
       core: 'Core analysis', diag: 'Diagnostics', optional: 'Optional features',
       statusNotInstalled: 'Engine not installed', statusRepair: 'Engine needs repair',
@@ -110,6 +116,59 @@ window.__ModuleLoader__.load({
         open && children
           ? h('div', { style: { padding: '0 0 12px 0', display: 'flex', flexDirection: 'column', gap: '6px' } }, children)
           : null)
+    }
+
+    function ReferencePanel({ locked }) {
+      const [info, setInfo] = useState(null)
+      const [pending, setPending] = useState('status')
+      const [error, setError] = useState('')
+      const current = useRef(null)
+      const request = useCallback(async (action) => {
+        if (current.current) return
+        const ctl = new AbortController()
+        current.current = ctl
+        const timer = setTimeout(() => ctl.abort(), 25000)
+        setPending(action)
+        setError('')
+        const read = action === 'status'
+        try {
+          const result = await fetch('/dsh-soundcheck/api/music-core' + (read ? '' : '?action=' + action), {
+            method: read ? 'GET' : 'POST', cache: 'no-store', signal: ctl.signal,
+            headers: read ? {} : { 'x-soundcheck-action': 'music-core' },
+          })
+          if (!result.ok) throw new Error()
+          const data = await result.json()
+          if (current.current !== ctl) return
+          setInfo(data)
+          if (!data.ok) setError(data.error || t('mcError'))
+        } catch {
+          if (current.current === ctl) { setInfo(null); setError(t('mcError')) }
+        } finally {
+          clearTimeout(timer)
+          if (current.current === ctl) { current.current = null; setPending('') }
+        }
+      }, [])
+      useEffect(() => {
+        request('status')
+        return () => { current.current?.abort(); current.current = null }
+      }, [request])
+      const ready = info?.ready
+      const active = info?.enabled
+      const desc = pending ? t(pending === 'disable' ? 'mcStopping' : 'mcChecking')
+        : error || (ready ? t('mcReady') + ' · ' + info.reviewed + ' ' + t('mcRecords') + ' · audio_reference' : t('mcHint'))
+      return h('div', { style: { ...C.hero, padding: '4px 16px' } },
+        h(Item, {
+          title: 'Music Core' + (info?.version ? '  v' + info.version : ''),
+          desc: h('span', { role: 'status', 'aria-live': 'polite' }, desc),
+          tone: error ? C.bad.color : ready ? C.ok.color : undefined,
+          action: h('div', { style: C.btnRow },
+            !ready ? h('button', {
+              type: 'button', style: C.primary, disabled: !!pending || locked,
+              onClick: () => request(active == null ? 'status' : 'enable'),
+            }, error ? t('retry') : t('mcEnable')) : null,
+            active ? h('button', { type: 'button', style: C.btn, disabled: !!pending,
+              onClick: () => request('disable') }, t('mcDisable')) : null),
+        }))
     }
 
     function Panel() {
@@ -332,6 +391,8 @@ window.__ModuleLoader__.load({
           (missingDeps.length || missingModels.length)
             ? h('div', { style: { ...C.hint, ...C.bad } }, '缺少：' + [...missingDeps, ...missingModels].join('、'))
             : null),
+
+        h(ReferencePanel, { locked: !!busy || !!activeRun }),
 
         h('div', { style: C.section },
           h('div', { style: C.sectionTitle }, t('core')),

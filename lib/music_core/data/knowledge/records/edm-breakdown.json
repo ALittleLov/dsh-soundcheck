@@ -1,0 +1,98 @@
+{
+  "id": "concept:edm-breakdown",
+  "record_type": "concept",
+  "canonical_name": "EDM Breakdown",
+  "aliases": [
+    "EDM breakdown",
+    "电音间奏",
+    "电子舞曲减弱段"
+  ],
+  "language": "en",
+  "domains": [
+    "D10"
+  ],
+  "definition": "A contrasting section in some electronic dance music in which layers or rhythmic support are reduced relative to the preceding main passage.",
+  "scope": {
+    "styles": [
+      "electronic dance music"
+    ],
+    "contexts": [
+      "arrangement analysis",
+      "popular music analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Compare actual part activity before and after the transition; check whether the underlying rhythmic framework changes."
+  ],
+  "verification_methods": [
+    "Inspect the surrounding passage by listening or using identified musical parts and section annotation."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A reduction in mixed energy is not enough to identify a breakdown; removal of a kick or bass part is style-dependent."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:grosz-et-al-edm-grammar-2025",
+      "supports": [
+        "EDM Breakdown as a genre-dependent formal concept"
+      ],
+      "locator": "Definitions of EDM segments",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:form",
+      "notes": "A contextual formal concept, not a universal template.",
+      "source_refs": [
+        "source:grosz-et-al-edm-grammar-2025"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:texture",
+      "notes": "Changes in layering may contribute to the function.",
+      "source_refs": [
+        "source:grosz-et-al-edm-grammar-2025"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Checked original article section defining EDM segments; no independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "contextual-edm-form-evidence",
+      "mapping_status": "prototype",
+      "purpose": "Compare actual part activity before and after the transition; check whether the underlying rhythmic framework changes.",
+      "accepted_observation_types": [
+        "section_sequence",
+        "formal_event_map",
+        "motif_return_map"
+      ],
+      "required_target": "formal_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "A reduction in mixed energy is not enough to identify a breakdown; removal of a kick or bass part is style-dependent."
+    }
+  ]
+}

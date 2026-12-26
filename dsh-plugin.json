@@ -3,9 +3,9 @@
   "manifestVersion": "0.15",
   "id": "dsh-soundcheck.local",
   "name": "dsh-soundcheck",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "license": "MIT",
-  "description": "本机离线分析音频与音乐：BPM、调性、能量走势、分轨、人声段、歌词候选、音高轮廓。音频不出本机。",
+  "description": "本机离线分析音频与音乐：BPM、调性、能量走势、分轨、人声段、歌词候选、音高轮廓。音频不出本机。 可在音频分析设置中一键启用 Music Core。",
   "facets": {
     "host": {
       "entry": "lib/index.js",
@@ -24,19 +24,19 @@
     {
       "name": "dsh-soundcheck.process.spawn",
       "scope": "subprocess",
-      "reason": "调用本地 Python 脚本做音频特征提取;不联网。"
+      "reason": "调用本地 Python 分析音频或查询随附乐理库。"
     },
     {
       "name": "dsh-soundcheck.fs.read",
       "scope": "filesystem-read",
-      "reason": "读取用户指定的音频文件与其分析脚本。"
+      "reason": "读取音频、插件资源及本地功能开关。"
     }
   ],
   "contributes": {
     "x-display": [
       {
         "title": "dsh-soundcheck",
-        "description": "本机离线分析音频与音乐：BPM、调性、能量走势、分轨、人声段、歌词候选、音高轮廓。音频不出本机。"
+        "description": "本机离线分析音频与音乐：BPM、调性、能量走势、分轨、人声段、歌词候选、音高轮廓。音频不出本机。 可在音频分析设置中一键启用 Music Core。"
       }
     ]
   }

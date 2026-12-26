@@ -1,0 +1,43 @@
+{
+  "id": "source:nist-sp811-level",
+  "record_type": "source",
+  "canonical_name": "Guide for the Use of the International System of Units (SI), Chapter 8",
+  "language": "en",
+  "domains": [
+    "D09",
+    "D14"
+  ],
+  "definition": "第 8.7 节给出场量和功率量的对数比与参照量约定。用于振幅比换算，不能用来预测听者的主观响度。",
+  "source_type": "institutional_resource",
+  "title": "Guide for the Use of the International System of Units (SI), Chapter 8",
+  "creators": [
+    "A. Thompson",
+    "B. N. Taylor"
+  ],
+  "publisher": "National Institute of Standards and Technology",
+  "publication_date": null,
+  "identifiers": [
+    "NIST SP 811, section 8.7"
+  ],
+  "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8",
+  "accessed_at": "2026-12-14",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "仅录入书目、定位和适用范围。"
+  },
+  "reliability_notes": "第 8.7 节给出场量和功率量的对数比与参照量约定。用于振幅比换算，不能用来预测听者的主观响度。",
+  "locators": [
+    "8.7 Logarithmic quantities and units, level, neper, bel"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Checked the cited passage and scope. Internal source review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "source:lattner-musical-relations-2017",
+  "record_type": "source",
+  "canonical_name": "Learning Musical Relations using Gated Autoencoders",
+  "language": "en",
+  "domains": [
+    "D03",
+    "D14"
+  ],
+  "definition": "定义符号音乐材料的几种变换，构造样本对研究机器学习方法。这里只采用固定半音数移位和调内固定音阶步数移位的操作定义。",
+  "source_type": "other",
+  "title": "Learning Musical Relations using Gated Autoencoders",
+  "creators": [
+    "Stefan Lattner",
+    "Maarten Grachten",
+    "Gerhard Widmer"
+  ],
+  "publisher": "arXiv preprint",
+  "publication_date": "2017-08-17",
+  "identifiers": [
+    "arXiv:1708.05325"
+  ],
+  "url": "https://arxiv.org/abs/1708.05325",
+  "accessed_at": "2026-12-14",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "仅收录书目、定位和原创分析。未收录原文、原谱例或音频。"
+  },
+  "reliability_notes": "以 arXiv 预印本为准。受控音高变换采用钢琴卷帘表示，不能把模型分类结果当作听者判断、谱面拼写或实录音准标准。",
+  "locators": [
+    "4.1 Data, p. 8, Chromatic Transposition (TransC) and Diatonic Transposition (TransD)"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Checked the three-author arXiv preprint and its operations on constructed pairs. No independent performance validation."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

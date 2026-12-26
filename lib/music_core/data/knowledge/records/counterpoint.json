@@ -1,0 +1,61 @@
+{
+  "id": "concept:counterpoint",
+  "record_type": "concept",
+  "canonical_name": "Counterpoint",
+  "aliases": [
+    "对位",
+    "复调写作"
+  ],
+  "language": "en",
+  "domains": [
+    "D05"
+  ],
+  "definition": "The organization of two or more relatively independent melodic lines sounding together. Counterpoint includes historical and pedagogical systems with different rules; the term should not be reduced to any instance of multiple notes sounding simultaneously.",
+  "scope": {
+    "theory_systems": [
+      "Western contrapuntal traditions"
+    ],
+    "contexts": [
+      "composition",
+      "analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify distinct melodic lines and their relative independence.",
+    "Inspect melodic contour, rhythm, consonance/dissonance and interaction.",
+    "Check whether lines imitate, contrast or support one another."
+  ],
+  "verification_methods": [
+    "Use score or reliable part-separated evidence.",
+    "Distinguish genuine line independence from chordal voicing or doubled material."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A dense chord is not automatically counterpoint.",
+    "Rules from species counterpoint are a specific pedagogical/historical framework, not universal laws."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "species counterpoint",
+        "strict two-voice and four-voice composition"
+      ],
+      "locator": "Chapter 2: Counterpoint and Galant Schemas",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

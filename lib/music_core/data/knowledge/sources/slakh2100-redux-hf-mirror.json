@@ -1,0 +1,53 @@
+{
+  "id": "source:slakh2100-redux-hf-mirror",
+  "record_type": "source",
+  "canonical_name": "MIMuT_Data_v2 Slakh2100-redux mirror",
+  "aliases": [
+    "J1mmymm/MIMuT_Data_v2 Slakh mirror"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D05",
+    "D06",
+    "D07",
+    "D09",
+    "D14"
+  ],
+  "definition": "Third-party Hugging Face file mirror containing a Slakh2100-redux directory with individually addressable track files.",
+  "source_type": "website",
+  "title": "MIMuT_Data_v2 dataset repository",
+  "creators": [
+    "J1mmymm"
+  ],
+  "publisher": "Hugging Face Datasets",
+  "publication_date": null,
+  "identifiers": [
+    "Hugging Face dataset repository: J1mmymm/MIMuT_Data_v2"
+  ],
+  "url": "https://huggingface.co/datasets/J1mmymm/MIMuT_Data_v2",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "unknown",
+    "license": null,
+    "redistribution_note": "The repository card reports the aggregate repository license as 'other'. Its README maps the Slakh2100_redux directory to upstream Slakh2100-redux and CC BY 4.0, but the mirror itself is third-party. Do not redistribute mirror files from Music Core; retain the resolved repository commit and verify the source-level terms before onward distribution."
+  },
+  "reliability_notes": "Search-indexed repository metadata exposes Slakh2100_redux/train/Track00018/metadata.yaml and identifies a Slakh-style per-track layout. The surfaced Track00018 metadata lists S15 and S16 as Bass and S17 as Drums, with midi_saved and audio_rendered true. This is a selective-download transport candidate, not the authoritative dataset record; the authoritative upstream source remains Zenodo Slakh2100-redux. The P10 acquisition script now scans the test split and selects the first deterministic track with both rendered Drums and Bass sources that have saved per-stem MIDI; Track00018 is only a metadata-layout example and is not the evaluation selection.",
+  "locators": [
+    "data/Slakh2100_redux/test/TrackXXXXX/metadata.yaml",
+    "data/Slakh2100_redux/test/TrackXXXXX/MIDI/SXX.mid",
+    "data/Slakh2100_redux/test/TrackXXXXX/stems/SXX.flac",
+    "data/Slakh2100_redux/test/TrackXXXXX/mix.flac",
+    "data/Slakh2100_redux/train/Track00018/metadata.yaml (inspected example only)"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core external distribution-source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Repository path and visible metadata were inspected. Mirror asset bytes have not yet been downloaded or hash-compared locally; aggregate repository license is not treated as a clean CC BY declaration."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

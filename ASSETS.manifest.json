@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "plugin": "dsh-soundcheck",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "engine_version": "0.1.5",
   "note": "模型来源以 Engine 的 models.json 为准；本清单仅供审计。权重不随本包分发，除 musicnn 由 Engine 内置。",
   "assets": [
@@ -82,5 +82,10 @@
       "min_size": null,
       "local_verified": true
     }
-  ]
+  ],
+  "music_core": {
+    "bundled": true,
+    "version": "0.1.30a1",
+    "wheel_sha256": "8e1386c1fb862e4f68c90fa175c223e9a950f4d25722075eb81d7c2a2a06e198"
+  }
 }

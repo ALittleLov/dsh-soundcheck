@@ -1,0 +1,38 @@
+{
+  "id": "source:unesco-reggae",
+  "record_type": "source",
+  "canonical_name": "Reggae music of Jamaica",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source for Reggae music of Jamaica.",
+  "source_type": "institutional_resource",
+  "title": "Reggae music of Jamaica",
+  "creators": [],
+  "publisher": "UNESCO",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+  "accessed_at": "2026-12-11",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Heritage record for cultural history, not rhythmic analysis.",
+  "locators": [
+    "Nomination file 01398; inscription 2018"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Source locator checked; original analytical synthesis, not independent expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "concept:swing",
+  "record_type": "concept",
+  "canonical_name": "Swing",
+  "aliases": [
+    "摇摆律动",
+    "Swing feel"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D08",
+    "D11"
+  ],
+  "definition": "A rhythmic feel involving a characteristic relationship among pulse, subdivision, accent, phrasing and ensemble interaction. In many jazz contexts, paired subdivisions are unequal rather than mechanically even, but the ratio is flexible and varies with tempo, player and style.",
+  "scope": {
+    "traditions": [
+      "Jazz and related performance traditions"
+    ],
+    "contexts": [
+      "performance",
+      "rhythmic analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Compare performed subdivisions against straight subdivisions.",
+    "Listen for beat placement, accents and ride-pattern interaction.",
+    "Inspect how ensemble parts align and respond to one another."
+  ],
+  "verification_methods": [
+    "Use performance audio or notation with timing detail; do not infer swing solely from a genre label.",
+    "Compare multiple beats and parts in context."
+  ],
+  "common_misconceptions": [
+    "Swing is not simply a synonym for syncopation."
+  ],
+  "alternatives": [],
+  "limits": [
+    "Swing is not a fixed 2:1 ratio in all performances.",
+    "Not all jazz uses swing feel, and music outside jazz can swing."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:carnegiehall-swing",
+      "supports": [
+        "swing feel",
+        "beats 2 and 4",
+        "unequal eighth-note feel",
+        "swing is not exclusive to jazz"
+      ],
+      "locator": "What Is Swing?",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 3,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "swing-subdivision-and-performance",
+      "mapping_status": "prototype",
+      "purpose": "Inspect paired subdivision timing and/or contextual performance evidence relevant to swing feel.",
+      "accepted_observation_types": [
+        "paired_subdivision_timing",
+        "ride_pattern_timing"
+      ],
+      "required_target": "rhythmic_performance",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "derived_relation"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "Timing evidence may be directly observed or deterministically derived from identified rhythmic events. Do not force a fixed swing ratio or treat the derived timing summary as a swing verdict."
+    }
+  ]
+}

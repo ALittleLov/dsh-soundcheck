@@ -1,0 +1,38 @@
+{
+  "id": "source:preservation-chicago-warehouse",
+  "record_type": "source",
+  "canonical_name": "The Warehouse – Birthplace of House Music",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source for The Warehouse – Birthplace of House Music.",
+  "source_type": "institutional_resource",
+  "title": "The Warehouse – Birthplace of House Music",
+  "creators": [],
+  "publisher": "Preservation Chicago",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://www.preservationchicago.org/wp-content/uploads/2025/04/Chicago-7-2023-FULL-FINAL-Book-12.30.23-.pdf#page=23",
+  "accessed_at": "2026-12-11",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Historic preservation report on early Chicago club practice; not a taxonomy of contemporary house.",
+  "locators": [
+    "2023 Chicago 7 Most Endangered, p.23"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Source locator checked; original analytical synthesis, not independent expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11"
+}

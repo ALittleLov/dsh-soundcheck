@@ -1,0 +1,82 @@
+{
+  "id": "concept:notated-tie",
+  "record_type": "concept",
+  "canonical_name": "记谱中的延音线",
+  "language": "zh",
+  "domains": [
+    "D01",
+    "D02",
+    "D08"
+  ],
+  "definition": "常规记谱中，延音线把同一声部相邻的同音音符接成一次发音。各段时值相加，接入的后段继续保持。",
+  "aliases": [
+    "延音线",
+    "同音连线",
+    "连结线",
+    "tie",
+    "notated tie"
+  ],
+  "scope": {
+    "contexts": [
+      "西方常规记谱",
+      "单线声部",
+      "MusicXML 4.0"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "按声部区分起音、延续和同音重新起音。休止打断连接。",
+    "同一段可既连入又连出，连线可以跨小节。",
+    "A notated tie joins note durations without rearticulation at the tied continuation; a slur instead concerns articulation or phrasing."
+  ],
+  "verification_methods": [
+    "核查谱上连线起止、声部、相邻时值和音高。MusicXML 中对照声音 tie 与记号 tied，冲突时回到原谱。",
+    "在明确不含重复跳转、等音异写的单线材料上，连接点没有新起音。遇到外边界，只累计可见长度。"
+  ],
+  "alternatives": [
+    "相邻的同音反复没有线时，按正常记谱各自起音。",
+    "乐句线或连奏弧线不能代替延音线。"
+  ],
+  "limits": [
+    "谱面不决定实际换气、咬字、声学衰减或录音中的起音。",
+    "MusicXML 另有等音异写、反复特定遍次、let-ring 等特殊情况。本例仅处理常规同拼写连接。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "合并时值，连入段不重新发音",
+        "延音线与连奏线有别"
+      ],
+      "locator": "Notating Rhythm → Dots and ties, Example 7",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/notating-rhythm/"
+    },
+    {
+      "source_id": "source:musicxml4-ties",
+      "supports": [
+        "音乐播放语义和 time-only"
+      ],
+      "locator": "The tie element",
+      "access_note": "https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/tie/"
+    },
+    {
+      "source_id": "source:musicxml4-ties",
+      "supports": [
+        "可见符号与特殊情形"
+      ],
+      "locator": "The tied element",
+      "access_note": "https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/tied/"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

@@ -1,0 +1,952 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://music-core.invalid/schema/knowledge-record.schema.json",
+  "title": "Music Core Knowledge Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "record_type",
+    "canonical_name",
+    "domains",
+    "definition",
+    "review",
+    "version",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(concept|rule|style_profile|substyle_profile|technique|instrument_profile|performance_practice|historical_context|analysis_method|example|source):[a-z0-9][a-z0-9._:-]*$"
+    },
+    "record_type": {
+      "enum": [
+        "concept",
+        "rule",
+        "style_profile",
+        "substyle_profile",
+        "technique",
+        "instrument_profile",
+        "performance_practice",
+        "historical_context",
+        "analysis_method",
+        "example",
+        "source"
+      ]
+    },
+    "canonical_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "language": {
+      "type": "string"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "traditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "styles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "periods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "theory_systems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contexts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "related_records": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "supports"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^source:"
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "access_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reviewed_by",
+        "reviewed_at",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "reviewed",
+            "approved",
+            "contested",
+            "deprecated",
+            "retracted"
+          ]
+        },
+        "reviewed_by": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "claim": {
+      "type": "string"
+    },
+    "rule_kind": {
+      "enum": [
+        "formal_definition",
+        "structural_constraint",
+        "style_convention",
+        "probabilistic_tendency",
+        "performance_practice",
+        "analytical_heuristic",
+        "historical_claim",
+        "normative_instruction"
+      ]
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "observation_cues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verification_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "common_misconceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "concept_kind": {
+      "type": "string"
+    },
+    "identity_traits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "trait_id",
+          "name",
+          "dimension",
+          "status",
+          "description",
+          "scope",
+          "observation_cues",
+          "evidence_requirements",
+          "exceptions",
+          "source_refs"
+        ],
+        "properties": {
+          "trait_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "enum": [
+              "rhythm",
+              "melody",
+              "harmony",
+              "texture",
+              "instrumentation",
+              "vocal",
+              "production",
+              "performance",
+              "historical",
+              "cultural",
+              "other"
+            ]
+          },
+          "status": {
+            "enum": [
+              "identity",
+              "diagnostic",
+              "prevalent",
+              "optional",
+              "period_specific",
+              "hybrid",
+              "contested"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string"
+          },
+          "observation_cues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_requirements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "exceptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^source:"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "historical_context": {
+      "type": "string"
+    },
+    "related_styles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contested_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "technique_domain": {
+      "type": "string"
+    },
+    "procedure": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "instrument_family": {
+      "type": "string"
+    },
+    "sound_production": {
+      "type": "string"
+    },
+    "range": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "techniques": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tradition": {
+      "type": "string"
+    },
+    "practice_context": {
+      "type": "string"
+    },
+    "practice_description": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string"
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "historical_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "method_goal": {
+      "type": "string"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "required_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "failure_modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "work": {
+      "type": "object"
+    },
+    "excerpt": {
+      "type": "object"
+    },
+    "demonstrates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_type": {
+      "enum": [
+        "book",
+        "book_chapter",
+        "journal_article",
+        "encyclopedia_entry",
+        "university_resource",
+        "institutional_resource",
+        "score",
+        "recording",
+        "interview",
+        "archive",
+        "dataset",
+        "standard",
+        "website",
+        "other"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "creators": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publication_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "identifiers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "accessed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "license",
+        "redistribution_note"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "open_license",
+            "permission_granted",
+            "public_domain",
+            "reference_only",
+            "not_redistributable",
+            "unknown"
+          ]
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redistribution_note": {
+          "type": "string"
+        }
+      }
+    },
+    "reliability_notes": {
+      "type": "string"
+    },
+    "locators": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relation_type",
+          "target_id",
+          "notes"
+        ],
+        "properties": {
+          "relation_type": {
+            "enum": [
+              "is_a",
+              "part_of",
+              "related_to",
+              "contrasts_with",
+              "influenced_by",
+              "derived_from",
+              "used_in",
+              "requires",
+              "modifies",
+              "exception_to",
+              "exemplified_by",
+              "often_cooccurs_with"
+            ]
+          },
+          "target_id": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^source:"
+            }
+          }
+        }
+      }
+    },
+    "evidence_requirements": {
+      "type": "array",
+      "description": "Explicit machine-checkable evidence contract. These are observation requirements, not proof rules.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "requirement_id",
+          "purpose",
+          "accepted_observation_types",
+          "required_target",
+          "accepted_source_types",
+          "accepted_granularity_kinds",
+          "coverage_requirement",
+          "notes",
+          "mapping_status"
+        ],
+        "properties": {
+          "requirement_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accepted_observation_types": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required_target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accepted_source_types": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "native_audio_perception",
+                "engine_measurement",
+                "model_estimate",
+                "symbolic_material",
+                "human_annotation",
+                "user_experience",
+                "external_reference",
+                "derived_relation"
+              ]
+            }
+          },
+          "accepted_granularity_kinds": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "frame",
+                "event",
+                "section",
+                "score_bar",
+                "phrase"
+              ]
+            }
+          },
+          "coverage_requirement": {
+            "enum": [
+              "any_interval",
+              "complete_phrase",
+              "complete_cycle",
+              "multiple_measures",
+              "full_section",
+              "full_work",
+              "unknown"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          },
+          "not_sufficient_observation_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "mapping_status": {
+            "enum": [
+              "draft",
+              "prototype",
+              "reviewed",
+              "approved"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "concept"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "concept_kind",
+          "observation_cues",
+          "verification_methods",
+          "limits"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "rule"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "rule_kind",
+          "claim",
+          "scope",
+          "preconditions",
+          "observation_cues",
+          "exceptions",
+          "limits"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "enum": [
+              "style_profile",
+              "substyle_profile"
+            ]
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "identity_traits",
+          "historical_context",
+          "related_styles",
+          "counterexamples",
+          "contested_points"
+        ],
+        "properties": {
+          "identity_traits": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "technique"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "technique_domain",
+          "procedure",
+          "requirements",
+          "risks"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "instrument_profile"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "instrument_family",
+          "sound_production",
+          "techniques"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "performance_practice"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "tradition",
+          "practice_context",
+          "practice_description"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "historical_context"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "period",
+          "regions",
+          "historical_claims"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "analysis_method"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "method_goal",
+          "steps",
+          "required_evidence",
+          "failure_modes"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "example"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "work",
+          "excerpt",
+          "demonstrates"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "source"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "source_type",
+          "title",
+          "creators",
+          "rights",
+          "reliability_notes",
+          "locators"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "review": {
+            "properties": {
+              "status": {
+                "const": "approved"
+              }
+            }
+          }
+        },
+        "required": [
+          "review"
+        ]
+      },
+      "then": {
+        "properties": {
+          "source_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

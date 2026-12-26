@@ -1,0 +1,51 @@
+{
+  "id": "source:groove-midi-dataset",
+  "record_type": "source",
+  "canonical_name": "Groove MIDI Dataset (GMD)",
+  "aliases": [
+    "GMD"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D08",
+    "D14"
+  ],
+  "definition": "Dataset source record for human-performed expressive drum performances with aligned MIDI and synthesized audio.",
+  "source_type": "dataset",
+  "title": "Groove MIDI Dataset",
+  "creators": [
+    "Jon Gillick",
+    "Adam Roberts",
+    "Jesse Engel",
+    "Douglas Eck",
+    "David Bamman"
+  ],
+  "publisher": "Google Magenta",
+  "publication_date": "2019-05-01",
+  "identifiers": [],
+  "url": "https://magenta.withgoogle.com/datasets/groove",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "open_license",
+    "license": "CC BY 4.0",
+    "redistribution_note": "Attribution required. Preserve dataset citation, version, performer/session metadata and Roland TD-11 drum mapping. Do not imply the self-reported genre label is independent expert ground truth."
+  },
+  "reliability_notes": "Official page describes 13.6 hours, 1,150 MIDI files and more than 22,000 measures. Professional and other drummers performed to a click on a Roland TD-11 electronic kit; synthesized kit audio is aligned to MIDI within 2 ms. Four drummers performed the same ten beats in the eval-session/groove1-10 set. Most performances are 4/4. Genre labels are supplied by performers. Roland pitch mapping differs from General MIDI; hi-hat pedal control changes are preserved under control 4. This is human performance captured as MIDI plus synthesized kit audio, not acoustic-room drum recording.",
+  "locators": [
+    "eval-session/groove1-10",
+    "info.csv",
+    "MIDI format and drum mapping",
+    "control changes: CC4"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core external dataset metadata review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Official dataset metadata, license and alignment claims checked. No musical case has yet been selected or independently annotated."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

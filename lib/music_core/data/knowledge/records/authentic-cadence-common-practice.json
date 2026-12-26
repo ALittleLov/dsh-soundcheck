@@ -1,0 +1,67 @@
+{
+  "id": "rule:authentic-cadence-common-practice",
+  "record_type": "rule",
+  "canonical_name": "Authentic Cadence in Common-Practice Tonality",
+  "aliases": [
+    "正格终止",
+    "正格终止式",
+    "authentic cadence"
+  ],
+  "language": "en",
+  "domains": [
+    "D04",
+    "D10"
+  ],
+  "definition": "In common-practice tonal syntax, an authentic cadence is based on dominant-to-tonic motion; stronger perfect-authentic classifications require additional conditions such as root-position V–I and tonic in the soprano.",
+  "scope": {
+    "theory_systems": [
+      "Western common-practice tonality"
+    ],
+    "contexts": [
+      "phrase endings",
+      "harmonic analysis"
+    ]
+  },
+  "rule_kind": "style_convention",
+  "claim": "In common-practice tonal syntax, an authentic cadence is based on dominant-to-tonic motion; stronger perfect-authentic classifications require additional conditions such as root-position V–I and tonic in the soprano.",
+  "preconditions": [
+    "A tonal center is established.",
+    "The relevant dominant and tonic harmonies can be identified."
+  ],
+  "observation_cues": [
+    "Inspect the bass/root motion and soprano arrival.",
+    "Distinguish perfect authentic from imperfect authentic and half cadence."
+  ],
+  "exceptions": [
+    "Deceptive progressions do not resolve directly to tonic.",
+    "Modal, post-tonal and non-functional contexts may not use this cadence taxonomy."
+  ],
+  "alternatives": [],
+  "limits": [
+    "A V-like chord candidate alone is insufficient; phrase and voice-leading context matter."
+  ],
+  "verification_methods": [
+    "Use notation or sufficiently reliable pitch/rhythm evidence and state the theory system being applied."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "classical cadence types",
+        "harmonic syntax"
+      ],
+      "locator": "Chapter 3: Form; Chapter 4: Diatonic Harmony",
+      "access_note": null
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; scope is explicitly limited to the named theory system. Not an independent domain-expert sign-off. P39 internal terminology review (2026-12-15) adds short labels for the same scoped rule. Perfect authentic cadence is a subtype, not a synonym."
+  },
+  "version": 2,
+  "updated_at": "2026-12-15"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "analysis_method:drum-microtiming",
+  "record_type": "analysis_method",
+  "canonical_name": "鼓击相对拍格的微时值",
+  "language": "zh",
+  "domains": [
+    "D02",
+    "D08",
+    "D14"
+  ],
+  "definition": "鼓击微时值是起音相对已声明节奏网格的有符号时间差。比较同一格上的提前或滞后前，先区分它与换到另一个细分位置的节奏改动。",
+  "aliases": [
+    "微时值",
+    "鼓击微时值",
+    "鼓点偏移",
+    "microtiming",
+    "drum timing offset"
+  ],
+  "scope": {
+    "contexts": [
+      "有稳定拍格的鼓 MIDI",
+      "量化前后比较"
+    ]
+  },
+  "method_goal": "在保留击打位置和力度的前提下，比较起音相对所选网格的偏移。",
+  "required_evidence": [
+    "有来源的逐件鼓击起音及其计时单位",
+    "网格原点、速度图、PPQ、拍号与网格细分选择"
+  ],
+  "steps": [
+    "检查细分是否适合该片段。保留每次原始起音，明确临界点和同格多击处理。",
+    "对每次起音记录格号和实际时间减参考时间，早为负、晚为正。分开报告力度。",
+    "跨速度时注明毫秒或拍长比例，变速时按速度图分段换算。对临界值改变容差重核。"
+  ],
+  "observation_cues": [
+    "换了格与同格偏移要分开描述。若网格已被强制量化，优先查原始演奏。"
+  ],
+  "failure_modes": [
+    "拍格起点错误、三连音被投到均分网格、将脚踏与棒击混作同一层、只保留最强击打。"
+  ],
+  "limits": [
+    "网格对应是假设，不能反推出表演者意图、错拍、摇摆感或整体律动。",
+    "声部彼此的时间差还需成对对照，早于参考拍与早于另一乐器并非同义。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:gillick-groove-2019",
+      "supports": [
+        "相对十六分音符网格的带符号偏移",
+        "力度和时间分开表征",
+        "原论文预处理压缩同格多击"
+      ],
+      "locator": "§3, representation and Offsets",
+      "access_note": "https://proceedings.mlr.press/v97/gillick19a.pdf"
+    },
+    {
+      "source_id": "source:groove-midi-dataset",
+      "supports": [
+        "GMD 乐器映射依照录制鼓组"
+      ],
+      "locator": "Drum Mapping and MIDI files",
+      "access_note": "https://magenta.withgoogle.com/datasets/groove"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

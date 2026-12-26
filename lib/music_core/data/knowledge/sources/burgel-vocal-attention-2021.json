@@ -1,0 +1,45 @@
+{
+  "id": "source:burgel-vocal-attention-2021",
+  "record_type": "source",
+  "canonical_name": "Listening in the Mix: Lead Vocals Robustly Attract Auditory Attention in Popular Music",
+  "language": "en",
+  "domains": [
+    "D09",
+    "D13",
+    "D14"
+  ],
+  "definition": "三项在线实验使用两秒流行音乐多轨片段，要求听者判断指定声源是否出现。结果限于提示顺序、声源与处理条件，未检验歌词辨认或分离器。",
+  "source_type": "journal_article",
+  "title": "Listening in the Mix: Lead Vocals Robustly Attract Auditory Attention in Popular Music",
+  "creators": [
+    "Michel Bürgel",
+    "Lorenzo Picinali",
+    "Kai Siedenburg"
+  ],
+  "publisher": "Frontiers in Psychology 12, 769663",
+  "publication_date": "2021-12-23",
+  "identifiers": [
+    "doi:10.3389/fpsyg.2021.769663"
+  ],
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744650/",
+  "accessed_at": "2026-12-14",
+  "rights": {
+    "status": "open_license",
+    "license": "CC BY (article copyright notice)",
+    "redistribution_note": "仅录入书目、定位和适用范围。"
+  },
+  "reliability_notes": "三项在线实验使用两秒流行音乐多轨片段，要求听者判断指定声源是否出现。结果限于提示顺序、声源与处理条件，未检验歌词辨认或分离器。",
+  "locators": [
+    "Abstract, Experiments 1–3"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Checked the cited passage and scope. Internal source review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

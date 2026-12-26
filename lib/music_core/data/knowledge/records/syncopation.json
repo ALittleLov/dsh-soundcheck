@@ -1,0 +1,159 @@
+{
+  "id": "concept:syncopation",
+  "record_type": "concept",
+  "canonical_name": "Syncopation",
+  "aliases": [
+    "切分",
+    "切分节奏"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D14"
+  ],
+  "definition": "A family of rhythmic effects involving displacement or reweighting relative to an expected metrical accent structure. Depending on the analytical definition, this may involve emphasizing weak beats or subdivisions, sustaining sound across an expected strong point, or omitting an expected strong-point attack. The operational definition must be stated for each analysis.",
+  "scope": {
+    "traditions": [
+      "Multiple musical traditions; definitions and analytical models vary"
+    ],
+    "theory_systems": [
+      "Metrical rhythm analysis"
+    ],
+    "contexts": [
+      "Rhythmic analysis",
+      "Style analysis"
+    ]
+  },
+  "concept_kind": "rhythmic_concept",
+  "observation_cues": [
+    "Establish the relevant pulse and metrical hierarchy before labeling an event syncopated.",
+    "Compare accent strength and event placement against expected strong and weak positions.",
+    "Check whether an emphasized weak position is followed by an expected strong position that is silent, tied over, or otherwise displaced.",
+    "Inspect interactions between parts rather than judging an isolated offbeat event."
+  ],
+  "verification_methods": [
+    "Use a score or reliable event-level onset and duration representation where available.",
+    "State the metrical level and operational definition used.",
+    "Compare the pattern with surrounding measures and other parts."
+  ],
+  "common_misconceptions": [
+    "Any offbeat note is not automatically a syncopation.",
+    "A single weak-beat accent may not establish a recurring syncopated pattern under every teaching definition.",
+    "Syncopation is not exclusive to Funk, Jazz, Ragtime or any single style."
+  ],
+  "alternatives": [
+    "The apparent displacement may reflect a different meter or beat-level interpretation.",
+    "The event may be an ordinary subdivision or pickup under the chosen metrical hierarchy."
+  ],
+  "limits": [
+    "A beat tracker with an incorrect metrical level can produce a false syncopation label.",
+    "A mixed recording may not expose which instrument or voice creates the accent.",
+    "The term has multiple definitions; do not collapse them into one universal detector."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:baylor-rhythm-syncopation",
+      "supports": [
+        "weak metrical positions emphasized relative to stronger positions"
+      ],
+      "locator": "Chapter 8",
+      "access_note": "University-hosted teaching resource; one accessible operational explanation."
+    },
+    {
+      "source_id": "source:oxford-yust-syncopation",
+      "supports": [
+        "multiple forms of syncopation",
+        "displacement as a shared analytical source"
+      ],
+      "locator": "Chapter 8 abstract",
+      "access_note": "Abstract-level access in this research pass."
+    },
+    {
+      "source_id": "source:cambridge-temperley-syncopation",
+      "supports": [
+        "historically distinct types of syncopation"
+      ],
+      "locator": "Abstract",
+      "access_note": "Historical distinction; not a complete definition catalogue."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Cross-checked against university teaching material and two academic sources; definitions remain plural. Not an independent expert sign-off."
+  },
+  "version": 4,
+  "updated_at": "2026-12-06",
+  "relations": [
+    {
+      "relation_type": "used_in",
+      "target_id": "style_profile:funk",
+      "notes": "Syncopation is prominent in many Funk practices but is neither unique to Funk nor sufficient to identify it.",
+      "source_refs": [
+        "source:tulane-funk",
+        "source:grove-brackett-funk"
+      ]
+    },
+    {
+      "relation_type": "used_in",
+      "target_id": "style_profile:ragtime",
+      "notes": "Syncopation is a central historical feature in many ragtime practices.",
+      "source_refs": [
+        "source:loc-ragtime"
+      ]
+    }
+  ],
+  "evidence_requirements": [
+    {
+      "requirement_id": "metrical-reference",
+      "purpose": "Establish the pulse and metrical hierarchy against which displacement is judged.",
+      "accepted_observation_types": [
+        "metrical_hierarchy",
+        "beat_grouping",
+        "bar_beat_annotation"
+      ],
+      "required_target": "rhythmic_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "The chosen metrical level and operational definition must be explicit.",
+      "mapping_status": "prototype"
+    },
+    {
+      "requirement_id": "accented-event-placement",
+      "purpose": "Check the placement and duration/accent of events relative to the metrical reference.",
+      "accepted_observation_types": [
+        "accented_onset",
+        "rhythmic_event",
+        "note_event"
+      ],
+      "required_target": "rhythmic_part",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event",
+        "score_bar"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "A full-mix observation may suggest a pattern but cannot identify the responsible rhythmic part. A symbolic note_event can establish event placement; MIDI velocity alone is not proof of perceived accent.",
+      "mapping_status": "prototype"
+    }
+  ]
+}

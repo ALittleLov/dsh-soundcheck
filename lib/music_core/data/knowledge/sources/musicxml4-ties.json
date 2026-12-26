@@ -1,0 +1,42 @@
+{
+  "id": "source:musicxml4-ties",
+  "record_type": "source",
+  "canonical_name": "MusicXML 4.0, tie and tied elements",
+  "language": "en",
+  "domains": [
+    "D01",
+    "D14"
+  ],
+  "definition": "MusicXML 4.0 社区组文档。tie 与 tied 分别表述声音连接和谱面记号。反复、等音异写与 let-ring 等写法须按上下文处理，本文不作通用转换。",
+  "source_type": "standard",
+  "title": "MusicXML 4.0, tie and tied elements",
+  "creators": [
+    "W3C Music Notation Community Group"
+  ],
+  "publisher": "W3C Music Notation Community Group",
+  "publication_date": "2021",
+  "identifiers": [],
+  "url": "https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/tie/",
+  "accessed_at": "2026-12-13",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "仅收书目信息与定位，不附原文或插图。"
+  },
+  "reliability_notes": "MusicXML 4.0 社区组文档。tie 与 tied 分别表述声音连接和谱面记号。反复、等音异写与 let-ring 等写法须按上下文处理，本文不作通用转换。",
+  "locators": [
+    "https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/tie/",
+    "https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/tied/"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

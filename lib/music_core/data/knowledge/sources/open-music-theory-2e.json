@@ -1,0 +1,53 @@
+{
+  "id": "source:open-music-theory-2e",
+  "record_type": "source",
+  "canonical_name": "Open Music Theory 2e",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Open Music Theory 2e.",
+  "source_type": "university_resource",
+  "title": "Open Music Theory 2e",
+  "creators": [
+    "Mark Gotham",
+    "Kyle Gullings",
+    "Chelsey Hamm",
+    "Bryn Hughes",
+    "Brian Jarvis",
+    "Megan Lavengood",
+    "John Peterson"
+  ],
+  "publisher": "LibreTexts / Open Music Theory",
+  "publication_date": "2024-01-01",
+  "identifiers": [],
+  "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "open_license",
+    "license": "CC BY-SA 4.0",
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Open undergraduate music theory resource covering fundamentals, counterpoint, form, diatonic and chromatic harmony, jazz, popular music, orchestration, rhythm and meter.",
+  "locators": [
+    "Chapter 1 Fundamentals",
+    "Chapter 2 Counterpoint and Galant Schemas",
+    "Chapter 3 Form",
+    "Chapter 4 Diatonic Harmony, Tonicization, and Modulation",
+    "Chapter 6 Jazz",
+    "Chapter 7 Popular Music",
+    "Chapter 10 Orchestration",
+    "Chapter 11 Rhythm and Meter"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

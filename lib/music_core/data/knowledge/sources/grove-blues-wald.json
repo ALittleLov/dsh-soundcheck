@@ -1,0 +1,40 @@
+{
+  "id": "source:grove-blues-wald",
+  "record_type": "source",
+  "canonical_name": "Blues — Grove Music Online",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Blues — Grove Music Online.",
+  "source_type": "encyclopedia_entry",
+  "title": "Blues — Grove Music Online",
+  "creators": [
+    "Elijah Wald"
+  ],
+  "publisher": "Oxford University Press",
+  "publication_date": "2012-07-10",
+  "identifiers": [],
+  "url": "https://doi.org/10.1093/gmo/9781561592630.article.A2223858",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Music encyclopedia entry describing blues origins, multiple definitions, 12-bar and other forms, and changing musical and social contexts.",
+  "locators": [
+    "Definition"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

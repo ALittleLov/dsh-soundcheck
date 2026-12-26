@@ -1,0 +1,58 @@
+{
+  "id": "concept:voice-leading",
+  "record_type": "concept",
+  "canonical_name": "Voice Leading",
+  "aliases": [
+    "声部进行",
+    "声部连接"
+  ],
+  "language": "en",
+  "domains": [
+    "D04",
+    "D05"
+  ],
+  "definition": "The way individual musical parts move from one note or harmony to the next. In tonal analysis, voice-leading considers melodic continuity, intervallic motion, tendency tones and the relation among parts.",
+  "scope": {
+    "theory_systems": [
+      "Western tonal harmony and counterpoint"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Track each part across the relevant time span.",
+    "Distinguish stepwise motion, leaps, common tones and contrary/oblique motion.",
+    "Check whether part identity is actually known."
+  ],
+  "verification_methods": [
+    "Use score or reliable part-separated note events.",
+    "Do not infer part identity from a single mixed-audio pitch line."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Voice-leading is not merely the order of chord roots.",
+    "A mixed recording may not provide enough information to reconstruct individual voices."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "voice-leading and model composition",
+        "SATB voice-leading"
+      ],
+      "locator": "Chapter 2: Counterpoint and Galant Schemas; Chapter 4: Diatonic Harmony",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

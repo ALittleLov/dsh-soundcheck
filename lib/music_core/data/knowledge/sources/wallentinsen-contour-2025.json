@@ -1,0 +1,47 @@
+{
+  "id": "source:wallentinsen-contour-2025",
+  "record_type": "source",
+  "canonical_name": "Modeling and Perception of Melodic Contour Families",
+  "language": "en",
+  "domains": [
+    "D03",
+    "D13",
+    "D14"
+  ],
+  "definition": "实验比较旋律轮廓相同、部分相同及长度不同的材料。文中介绍了相邻音高方向与整体相对高低排序等描述方式。",
+  "source_type": "journal_article",
+  "title": "Modeling and Perception of Melodic Contour Families",
+  "creators": [
+    "Kristen Wallentinsen",
+    "Andrew Goldman",
+    "Jonathan De Souza"
+  ],
+  "publisher": "University of California Press, Music Perception 43(1), 76–90",
+  "publication_date": "2025-04-23",
+  "identifiers": [
+    "doi:10.1525/mp.2025.2408517"
+  ],
+  "url": "https://doi.org/10.1525/mp.2025.2408517",
+  "accessed_at": "2026-12-14",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "仅收录书目和阅读定位。"
+  },
+  "reliability_notes": "在线发布日为 2025-04-23，见 2025 年 9 月刊。合成、定时刺激下的家族相似性实验，不为真实录音的音高变化或听者辨识提供通用阈值。",
+  "locators": [
+    "Contour in Music Theory",
+    "Methodological Overview",
+    "Experiment 1, Stimuli"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Checked primary article, definitions and stimulus design. Internal review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

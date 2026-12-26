@@ -1,0 +1,274 @@
+{
+  "analysis_method:drum-microtiming": {
+    "sha256": "6b6855b2240ec937c7406d4ad25327e25635bd68663de6160f3a85a63b08402c",
+    "terms": "drum hits timing grid onset early late deviation signed offset subdivision change placement"
+  },
+  "concept:auditory-masking": {
+    "sha256": "8571ab8e665ad5e0954fb39287ed0df03a708132d45b72aaced0b2843528fffc",
+    "terms": "masker target audibility detection threshold temporal overlap listening"
+  },
+  "concept:backbeat": {
+    "sha256": "3d47db64e8712c5c24e9ca61fc73fd5255920bf2a40a7578bc49dfa2a07f03a9",
+    "terms": "重音 强调 军鼓 小鼓 拍手 二四拍 第二拍 第四拍 流行音乐"
+  },
+  "concept:blue-notes": {
+    "sha256": "9690524cb631ba14055d182502045961b45f1830c7a5cb4591d5b4634bbf9255",
+    "terms": "音高变化 压音 弯音 滑音 蓝调 演奏表现 音准"
+  },
+  "concept:cadence": {
+    "sha256": "ed702333615f91b951461051685b57fb53aa0697d1f6bb12d726d2054ec422bc",
+    "terms": "旋律 和声 乐句 结束 收束 终止 强度 标点"
+  },
+  "concept:call-and-response": {
+    "sha256": "a049e93470021fc54b616692fb3431d05b1d24681836839c568e95a33d2a2f31",
+    "terms": "声部 歌唱 乐器 问答 应答 回应 接话 模仿 对比 补充"
+  },
+  "concept:chord": {
+    "sha256": "5fc85e7b5c1c45851446a536f1e8be52ae68f28b0b7bffa17c5626acf690cb4d",
+    "terms": "同时发声 多个音高 分解和弦 琶音 拼写 低音"
+  },
+  "concept:chorus": {
+    "sha256": "473d95be9d36120d6a3b3cd3bcb9431e180b896fe2bd0038f45f33fe1141243a",
+    "terms": "歌曲 段落 反复 歌词 旋律 重现 强调"
+  },
+  "concept:contrapuntal-motion": {
+    "sha256": "b75244f7cbaebef56fc7fbc3122669b3d60513aaa4c09f525373655d97ea54ca",
+    "terms": "两个声部 运动方向 相反 相向 同向 保持不动 音高 音程 度数"
+  },
+  "concept:counterpoint": {
+    "sha256": "c41077737dd4cd1d76ec650491c7e3c9b217c50a4d626f70c7a45b8a8aba0637",
+    "terms": "多条旋律 旋律线 独立 声部 同时进行"
+  },
+  "concept:doubling": {
+    "sha256": "e40cf2d3acb8ac368bb33137e1308b30c53f1b4435fc004d6a35fd1a5a4018ab",
+    "terms": "配器 声部 同旋律 相同材料 同度 八度 音区 加强 叠加"
+  },
+  "concept:edm-breakdown": {
+    "sha256": "2b7043e24295d3d7096429fcc6cd0d6c1260d38e1c8fd3802937df98394df489",
+    "terms": "电子舞曲 层次 减少 抽掉 节奏支撑 对比段"
+  },
+  "concept:edm-buildup": {
+    "sha256": "d928dc668809b44626445b790224bc03f5151ce1760118cdd117f51feeff0c5b",
+    "terms": "电子舞曲 预备 累积 期待 增强 制作变化"
+  },
+  "concept:edm-drop": {
+    "sha256": "1dccb2ee568cf617c119361f4acd7c97bb528189fa4d9d2345f0e5f42c679c85",
+    "terms": "电子舞曲 转入 更强 节奏回归 主节奏 过渡"
+  },
+  "concept:form": {
+    "sha256": "e85779c7ad447c98858e8b0562f1117e93f0863f6c665afff7ec12ae1c5ad806",
+    "terms": "作品 乐句 段落 结构 重复 对比 发展 回归"
+  },
+  "concept:formal-contrast": {
+    "sha256": "fb82da0c4abe0a00b07ab6bac68b4a6c53e61f4bb248e3da890bbb230b4ac75e",
+    "terms": "音乐材料 段落 差异 改变 延续 期待"
+  },
+  "concept:four-on-the-floor": {
+    "sha256": "59b2dbce65f27601a22b68242fae7302955c9d6308887f108da23e88a824cf0b",
+    "terms": "舞曲 每拍 正拍 四分音符 低音鼓 底鼓 大鼓 四拍"
+  },
+  "concept:fully-diminished-seventh-chord": {
+    "sha256": "30270b27f70a4916e2ba55f73f8ae439fd95c91cb7fb41ac7e5d744ec9bfd6b8",
+    "terms": "enharmonic respelling reinterpretation symmetric minor thirds half-diminished resolution"
+  },
+  "concept:groove": {
+    "sha256": "c422bede968fe023323458d662e259da71e2d27093755c0f6dbee33a24983d9e",
+    "terms": "脉动 时值 时机 节奏 重音 演奏 反复 声部配合 律动"
+  },
+  "concept:half-cadence": {
+    "sha256": "1280fc29de7c868a838a29eebca938c94dc97985fa7eb5e613f03f54a583567e",
+    "terms": "phrase ending dominant V tonal center arrival"
+  },
+  "concept:harmonic-function": {
+    "sha256": "a52ee74facbd1cd17eae06d2b4182f0d1f8230615fdf0c270f289e979f782b7f",
+    "terms": "功能 调性 主功能 属功能 下属功能 和声作用 语境"
+  },
+  "concept:harmonic-loop": {
+    "sha256": "d92973c13b366cb6bd1ccc3161c47c03930e4661a9db5f0ce1ef6cab54aa5bbb",
+    "terms": "连续 重复 和声进行 反复 和弦 旋律变化"
+  },
+  "concept:homorhythm": {
+    "sha256": "ea63c9db11f807fd2a4dbe286ee8d2c0261de7a3dc5b8bf600046d9011357ee3",
+    "terms": "voices rhythms parts together simultaneous singing same rhythm similar pace aligned onsets choral rehearsal different pitches"
+  },
+  "concept:imitation": {
+    "sha256": "eb49c7fe1154ec00398a371c1dba497a00f89b35adfab903c793ea445bd1dd30",
+    "terms": "imitative counterpoint separate entries shared melody variation rhythm interval overlap"
+  },
+  "concept:improvisation": {
+    "sha256": "1f550a4bc3e028f032b14a4d3845db05d66067a64cc37756d21ce31a2e27fcf6",
+    "terms": "演出 演奏 创造材料 即兴 旋律 和声进行 节奏"
+  },
+  "concept:interval": {
+    "sha256": "23a9a92ab6baca593ae4f3fe5bd00bd967baa0a7ef6ceea24c0b0305719ff7a0",
+    "terms": "音高 半音 音高差 音程关系 度数 音分 频率比 拼写 旋律 和声"
+  },
+  "concept:listener-groove-response": {
+    "sha256": "e3a6989d6c18c2ecf620c835333102491d33f2ce54fa24e157d6bea9e32463b8",
+    "terms": "听众 感觉 熟悉 熟悉度 偏好 喜好 律动体验 律动评价 风格"
+  },
+  "concept:melodic-contour": {
+    "sha256": "032fe9c71ab4ea152ffe5de29a1c4286e940a6759f5d497de3217b5a34acc352",
+    "terms": "melodic contour pitch direction ascent descent repeated pitch turning point interval size"
+  },
+  "concept:meter": {
+    "sha256": "70666fd0624c7bb2046a84c1c0d07aa4fe899a4c09569a48fd27a8a842a0a7ab",
+    "terms": "节拍 拍子 拍号 分组 周期 层级 强弱"
+  },
+  "concept:modal-harmony": {
+    "sha256": "771f403c1880ae1756c97be9419acd215551de672e602294317104778df7c6b7",
+    "terms": "调式 音乐中心 和声进行 调性 功能"
+  },
+  "concept:modulation": {
+    "sha256": "8de8b0df4f582cc511981eff9acb5eeb5a8d8ce68fdf24e8a8411e893eaa836e",
+    "terms": "调性中心 调区 改变 新调 离调"
+  },
+  "concept:motif": {
+    "sha256": "f49788039076e294fc1c02c7dd6524e9fee8628da7d865d08f46d83e51518bfc",
+    "terms": "旋律材料 形状 音高 节奏 轮廓 音程 反复出现 再现 发展 变形"
+  },
+  "concept:notated-dynamics": {
+    "sha256": "984e2a7116309506928882eb2cd9ede2d8126a90ae6e8ed2ba2967183b913289",
+    "terms": "piano forte loud soft gradual increase decrease"
+  },
+  "concept:notated-tie": {
+    "sha256": "f0fe24f926c44962d9978575e443d1b780feb07e79cac3ed2759f9fb8d0ea3a9",
+    "terms": "score notation identical pitch same voice adjacent notes sustained duration continuation held across bar reattack rearticulation"
+  },
+  "concept:ostinato": {
+    "sha256": "3815bb8112112629123e81bc7a78254782d72ab77eef6f3f5f2986028f1b2dc0",
+    "terms": "持续 反复 重复 旋律 节奏 固定模式 有限变化"
+  },
+  "concept:passing-and-neighbor-tones": {
+    "sha256": "a1a3121792ee18a85bf480418a8e7a0b4bb7beae9b0e5989f51506ac4e7aa76b",
+    "terms": "stepwise motion same opposite direction upper lower return underlying chord non-chord tone"
+  },
+  "concept:phrase": {
+    "sha256": "5544879b1f17d4f07508587c9589b34381168f9cd2c82e663093a311df42a29a",
+    "terms": "音乐单位 边界 标点 方向 旋律 节奏 和声 呼吸"
+  },
+  "concept:polyrhythm": {
+    "sha256": "bf94b53dd2533bed2aa489afa800304bf3fc77a2dd8f687b2b44214d4b83bb92",
+    "terms": "同时 节奏型 细分 周期 比例 相位 重音 交叉节奏"
+  },
+  "concept:prechorus": {
+    "sha256": "4db7e0d4326146606c1abe1dc2b022227f0ed89af6fddc36f979ae44edb2f8e9",
+    "terms": "歌曲 主歌与副歌 之间 连接 铺垫"
+  },
+  "concept:relative-level": {
+    "sha256": "46b79c17126a74668a6b95085b6e467d0cf534086e314a511e7859c02dd53ab1",
+    "terms": "root mean square amplitude power ratio decibel reference"
+  },
+  "concept:rhythm": {
+    "sha256": "be2d2a7c6b7f2bd70760d4ded47d650f93bd3e8c20b8919158bc73844ec850c0",
+    "terms": "声音 静默 时值 起音 重音 分组 重复 节拍 脉冲"
+  },
+  "concept:rhythmic-augmentation-diminution": {
+    "sha256": "8e97513d90e8e2f6adb4528f7c9c33cb449f21ab1225d544dbd3c24a3123268a",
+    "terms": "rhythmic augmentation diminution proportion note values doubling halving duration motive notation tempo"
+  },
+  "concept:riff": {
+    "sha256": "300b7adb194093ed45cbbedcb80df83277b7cac05c401497e938557c801b1d22",
+    "terms": "短小 音型 旋律 节奏 和声 反复出现 乐器"
+  },
+  "concept:sampling": {
+    "sha256": "8f2b3db9ddbe9b17be744852b5b0a6015dcc0561c5079fffe02a7dea687120aa",
+    "terms": "录音 声音素材 剪辑 循环 切片 变调 时间变换 制作"
+  },
+  "concept:scale": {
+    "sha256": "2316057d34e25edd328f1c517f7caa4dedcd406544e480133b5c4762dfcbb8b5",
+    "terms": "有序 音高集合 音程结构 调律 旋律 框架"
+  },
+  "concept:seventh-chord-inversion": {
+    "sha256": "75777802d8c07205819df23f2cfcd78cb12ebed809b276953d0665e9d65a72fc",
+    "terms": "figured bass root position third fifth seventh slash voicing"
+  },
+  "concept:song-bridge": {
+    "sha256": "40696133b8a47155c639e0133df2f01b06a60365e49eef797568f1d25a23c806",
+    "terms": "歌曲 对比段 主歌与副歌 循环 中断 回归"
+  },
+  "concept:suspension": {
+    "sha256": "bafde44048895bae634032d72cad1d2b60b6a51d9a390126bf933c4891030068",
+    "terms": "accented nonchord preparation held dissonance resolution downward step bass retardation"
+  },
+  "concept:swing": {
+    "sha256": "99168036bb78f1b4bdc578d7c9e58324d5736fe3efce16c128581d3ad62b5b53",
+    "terms": "律动 脉冲 成对细分 重音 合奏 不均等 长短 比例"
+  },
+  "concept:syncopation": {
+    "sha256": "b08ae12b67f654608b6bb1b32cc5c6ef805a8f507ae06860c4f9f9030bef5ad6",
+    "terms": "重音移位 弱拍 细分 强拍 保持 延续 省略 起音"
+  },
+  "concept:texture": {
+    "sha256": "c05eb43e020aea3b190a3ef57d613b110dc984c2d54097bcbb4c7800f5410a7f",
+    "terms": "旋律线 声部 层次 声部关系 配器 主次 伴奏 单声 主调 复调 支声"
+  },
+  "concept:transposition": {
+    "sha256": "c23fd1e4fa2a1cafb1a0b3b2a70ca680004574028f29a32b07b6369ba5ecb68e",
+    "terms": "chromatic transposition constant semitone displacement diatonic scale step interval pitch shift 移调"
+  },
+  "concept:triad": {
+    "sha256": "be75598c7895070d51ee3ec06fb98b03c753494ead1c5b452398b6ba602b5ecd",
+    "terms": "三个音 根音 两个三度 叠置 大小增减"
+  },
+  "concept:triad-inversion": {
+    "sha256": "e1d1960ee4445086abe450dc69353a8fa815b5c1cf9eab72b56d567bc43881bf",
+    "terms": "root position first inversion second inversion third fifth lowest note bass voicing"
+  },
+  "concept:verse": {
+    "sha256": "d2018d8228683b457c6f73fd96f3875790c0a2c324a9801df77248b0e0e7009a",
+    "terms": "歌曲 重复段 歌词变化 旋律保留"
+  },
+  "concept:voice-leading": {
+    "sha256": "47ed6d29e8d43a38633051ca489503db7b9c20b13f0fe7f9b23a15ed236ce958",
+    "terms": "声部 连接 移动 连续 音程 倾向音 级进 跳进 共同音"
+  },
+  "rule:authentic-cadence-common-practice": {
+    "sha256": "7ee6acb66e1188fb19a2d5855ea536b4160d29bd9615a9308f9f603336848e6e",
+    "terms": "属和弦 主和弦 属到主 原位 最高声部 主音"
+  },
+  "rule:common-12-bar-blues-scheme": {
+    "sha256": "55ba4cd3af14669d476dd69eb306b25eebcfe3dd1674ec03690eeb1cdada48c8",
+    "terms": "十二小节 蓝调 布鲁斯 四小节 主和弦 下属和弦 属和弦"
+  },
+  "rule:disco-drum-pattern": {
+    "sha256": "3f0a23dcb809458bd5799a845d42d9f02b5bed839ea55e6f7593a1e795a17bfb",
+    "terms": "kick bass drum four-on-the-floor regular quarter beats snare backbeat emphasis dance music disco shared styles"
+  },
+  "rule:major-scale-interval-pattern": {
+    "sha256": "4264d287f27b80670961104b31adb3c6d752a54800d89d7b42412b46c80ea0d7",
+    "terms": "大调音阶 大音阶 全音 半音 十二平均律 相邻音"
+  },
+  "rule:tertian-triad-stacking": {
+    "sha256": "c06f454d10bdeac319054cce2797e116c1da98b155c21245a2780397e1a9accc",
+    "terms": "三度叠置 根音 大三和弦 小三和弦 减三和弦 增三和弦"
+  },
+  "style_profile:blues": {
+    "sha256": "83c63b2f78e71a245146b0f8893329393c18f1fdf62e7dc69beeec9083d3c5da",
+    "terms": "非裔美国人 美国南部 民间传统 世俗音乐 和声形式 蓝调音"
+  },
+  "style_profile:funk": {
+    "sha256": "446ef949dac4b3c429bd6810d0f6e3511e4185119e3c1fb02575a0e7a8ebb4ab",
+    "terms": "非裔美国音乐 灵魂乐 节奏布鲁斯 福音音乐 律动 节奏交织"
+  },
+  "style_profile:hip-hop": {
+    "sha256": "0819412e091d5d57ddb293e32095f1595edcdc1656d01c253f76a7e82039a2cd",
+    "terms": "说唱 节奏 人声 打碟 节拍制作 采样 文化"
+  },
+  "style_profile:house": {
+    "sha256": "76b995c847224bb65d224496983b9cd77d9bc1ba584ea57e4f8306c99a4c0bc0",
+    "terms": "电子舞曲 芝加哥 俱乐部 舞池"
+  },
+  "style_profile:jazz": {
+    "sha256": "3f4b22b09f01b800eb9054ac0b5b35719d97df735265da3740e18372b73e0b72",
+    "terms": "非裔美国传统 即兴 合奏 互动 节奏灵活性 和声语言"
+  },
+  "style_profile:ragtime": {
+    "sha256": "1b1e85753d1394542745ee36938626e52d671e189f2e5652ac7de0fb7d281586",
+    "terms": "非裔美国音乐 钢琴 切分 旋律 稳定伴奏"
+  },
+  "style_profile:reggae": {
+    "sha256": "14e78fd12c6b435b7a0dba013e48fe11299847a100a4704fccb1641a4dd54352",
+    "terms": "牙买加 斯卡 流行音乐 文化"
+  }
+}

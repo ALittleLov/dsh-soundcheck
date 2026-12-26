@@ -1,0 +1,81 @@
+{
+  "id": "concept:suspension",
+  "record_type": "concept",
+  "canonical_name": "挂留音",
+  "aliases": [
+    "挂留",
+    "延留音",
+    "延留",
+    "suspension"
+  ],
+  "language": "zh",
+  "domains": [
+    "D03",
+    "D04",
+    "D05"
+  ],
+  "definition": "在西方调性和声的常见写法中，同一声部先用前一和弦的音作准备。和声改变时，这个音留在相对强的位置，成为新和弦的和弦外音，随后在较弱的位置下行级进，解决到新和弦的成员音。中间这个延迟解决的音叫挂留音。",
+  "scope": {
+    "theory_systems": [
+      "西方调性和声"
+    ],
+    "contexts": [
+      "有明确声部和局部和声依据的直接下行解决"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "核对准备、挂留和解决三个时点。准备音可以用延音线连入，也可同音重奏。核对声部分配，尤其注意内声交叉。",
+    "上方声部的 7–6、4–3、9–8 等数字，表示挂留音和解决音各自相对低音的音程度数。十一度到十度可简写成 4–3，九度到八度通常保留 9–8。低音自身挂留时可对上方声部数出 2–3。"
+  ],
+  "verification_methods": [
+    "分别找出前后和弦的依据。若目标音在换和声后仍为和弦音，单靠延音或下行不能认定挂留。",
+    "例如低音保持 D3，男高由 C♯4 到 B3 是七度到六度。还须回看 C♯4 是否在前一和声中准备，确认新和声支持 B3 而非 C♯4。",
+    "若低音也移动，分列两个实际音程。若多个声部晚到，逐声部核对准备与去向。"
+  ],
+  "alternatives": [
+    "按这里采用的分类，同音准备后上行级进解决另称 retardation。跳进后反向级进的重位和弦外音可查倚音，同向级进进入和离开则可查经过音。"
+  ],
+  "limits": [
+    "单个不协和音程、延音线或 sus4 和弦标记都不能证明声部经历了准备和解决。",
+    "此处不穷尽装饰性解决或不同教材的命名。局部和声、拍位或声部归属未明时，只列候选。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:hutchinson-non-chord-tones",
+      "supports": [
+        "挂留的准备、同音衔接与下行解决，有线与无线的示例",
+        "上方声部与低音挂留的音程标法"
+      ],
+      "locator": "Robert Hutchinson, 10.9 Suspension, Figures 10.9.1–5",
+      "access_note": "https://musictheory.pugetsound.edu/mt21c/Suspension.html"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "基础和弦的成员关系、挂留的相对强位与解决方向",
+        "与上行解决、跳进倚音及经过音的区分"
+      ],
+      "locator": "John Peterson, Embellishing Tones, Overview and Examples 3, 7, 9–10",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+    },
+    {
+      "source_id": "source:hutchinson-non-chord-tones",
+      "supports": [
+        "sus4 表示和弦构造，不能仅据构造还原声部运动"
+      ],
+      "locator": "Robert Hutchinson, 6.5 Simple Sus Chords, first two paragraphs",
+      "access_note": "https://musictheory.pugetsound.edu/mt21c/SimpleSusChords.html"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-15T00:00:00Z",
+    "notes": "Internal textbook and scope check. The tenor illustration and checks for crossing and moving bass are applications, not source annotations or external expert review."
+  },
+  "version": 1,
+  "updated_at": "2026-12-15"
+}

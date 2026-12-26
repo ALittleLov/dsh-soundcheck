@@ -1,0 +1,50 @@
+{
+  "id": "source:medleydb",
+  "record_type": "source",
+  "canonical_name": "MedleyDB",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D03",
+    "D06",
+    "D07",
+    "D14"
+  ],
+  "definition": "Dataset source record for annotated multitrack recordings intended for noncommercial and academic music research.",
+  "source_type": "dataset",
+  "title": "MedleyDB: A Multitrack Dataset for Annotation-Intensive MIR Research",
+  "creators": [
+    "R. M. Bittner",
+    "J. Salamon",
+    "M. Tierney",
+    "M. Mauch",
+    "C. Cannam",
+    "J. P. Bello"
+  ],
+  "publisher": "NYU Music and Audio Research Laboratory",
+  "publication_date": "2014-01-01",
+  "identifiers": [],
+  "url": "https://steinhardt.nyu.edu/marl/research/resources/medleydb",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "NYU's page describes use for noncommercial and academic research. Verify the specific asset terms before downloading, storing, transforming or redistributing any recording or stem; do not bundle the recordings in Music Core."
+  },
+  "reliability_notes": "NYU describes annotated, royalty-free multitrack recordings, with melody F0 annotations and instrument-activation annotations. Individual tracks support research requiring access to separate parts. The official summary states noncommercial and academic research use; this is a later natural-recording cross-check candidate, not the first unrestricted data source.",
+  "locators": [
+    "melody F0 annotations",
+    "instrument activation annotations",
+    "individual multitrack stems"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core external dataset metadata review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Official NYU summary checked. Asset-level license and access conditions still require verification before use."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

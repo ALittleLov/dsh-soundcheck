@@ -1,0 +1,56 @@
+{
+  "id": "concept:half-cadence",
+  "record_type": "concept",
+  "canonical_name": "半终止",
+  "aliases": [
+    "半终止式",
+    "half cadence"
+  ],
+  "language": "zh",
+  "domains": [
+    "D04",
+    "D10"
+  ],
+  "definition": "在西方古典大小调的乐句分析中，半终止指乐句落在当前调的属和弦 V 上。到达 V 之前可有不同的和弦。句中经过 V 并不足以构成半终止。",
+  "scope": {
+    "theory_systems": [
+      "西方古典大小调和声"
+    ],
+    "contexts": [
+      "有调性依据的乐句落点"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "先依据前后和声提出调性中心，再核对落点的低音、内声与旋律能否支持该调的 V。",
+    "检查随后材料是另起一句还是接着原句进行。若同一句经 V 落在主和弦，另查正格终止的条件。"
+  ],
+  "verification_methods": [
+    "比较不同句界与调性解释。例如升 f 小调的 V 与升 C 大调的主和弦同为升 C 大三和弦，须说明哪一调在此成立。"
+  ],
+  "limits": [
+    "延长号或单个大三和弦不能单独确定句界和属功能。有争议时只列候选。",
+    "谱面可支持结构分析，实际停顿和听感仍需演奏证据。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "半终止的乐句位置和属和弦落点，前置和弦可变",
+        "核对后续材料是否另起一句，区分属到主和停在属和弦"
+      ],
+      "locator": "LibreTexts 4.1, Introduction to Harmony, Cadences, and Phrase Endings, Half Cadences, example 2 m. 4, and Hearing Cadences",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/04%3A_Diatonic_Harmony_Tonicization_and_Modulation/4.01%3A_Introduction_to_Harmony_Cadences_and_Phrase_Endings"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-15T00:00:00Z",
+    "notes": "Textbook phrase-ending criterion checked. The two-key comparison illustrates ambiguity in isolation and does not establish either key in any particular piece. No independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-15"
+}

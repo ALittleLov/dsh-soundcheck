@@ -1,0 +1,94 @@
+{
+  "id": "concept:polyrhythm",
+  "record_type": "concept",
+  "canonical_name": "Polyrhythm",
+  "aliases": [
+    "复节奏",
+    "rhythmic cycles",
+    "cross-rhythm",
+    "cross rhythms",
+    "simultaneous rhythmic cycles"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D05"
+  ],
+  "definition": "The simultaneous organization of distinct rhythmic patterns or subdivisions. The relationship may be described by ratios, cycles, accents or phase relationships; the exact analytical model depends on the music.",
+  "scope": {
+    "contexts": [
+      "rhythmic analysis",
+      "ensemble performance"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the concurrent rhythmic layers.",
+    "Determine whether the patterns have different cycle lengths or subdivision structures.",
+    "Check whether they align periodically or create changing phase relationships."
+  ],
+  "verification_methods": [
+    "Use score, stems or event-level timing data.",
+    "Distinguish simultaneous independent patterns from syncopation within one pattern."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A busy rhythm is not automatically polyrhythm.",
+    "Two instruments playing different notes on the same rhythm do not necessarily create polyrhythm."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:tulane-funk",
+      "supports": [
+        "layered rhythmic patterns and interlocking parts"
+      ],
+      "locator": "Funk",
+      "access_note": null
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "rhythm and meter"
+      ],
+      "locator": "Chapter 11: Rhythm and Meter",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 3,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "simultaneous-rhythm-patterns",
+      "mapping_status": "prototype",
+      "purpose": "Inspect at least two concurrent rhythmic parts and their cycle/subdivision relationship.",
+      "accepted_observation_types": [
+        "concurrent_rhythm_patterns",
+        "rhythmic_cycle_relation",
+        "part_event_sequence"
+      ],
+      "required_target": "multiple_rhythmic_parts",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "Busy texture or different pitches do not by themselves establish polyrhythm."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "source:carnegiehall-improvisation",
+  "record_type": "source",
+  "canonical_name": "Improvisation in Swing — The Orchestra Swings",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Improvisation in Swing — The Orchestra Swings.",
+  "source_type": "institutional_resource",
+  "title": "Improvisation in Swing — The Orchestra Swings",
+  "creators": [],
+  "publisher": "Carnegie Hall",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/The-Orchestra-Swings/Improvisation-in-Swing",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Educational resource describing improvisation as real-time creation and its relation to melody, form, harmony and ensemble support.",
+  "locators": [
+    "Discovering Improvisation"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

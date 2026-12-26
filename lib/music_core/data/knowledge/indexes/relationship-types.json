@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "relations": [
+    {
+      "id": "is_a",
+      "meaning": "类别归属"
+    },
+    {
+      "id": "part_of",
+      "meaning": "构成整体的一部分"
+    },
+    {
+      "id": "related_to",
+      "meaning": "一般相关，不隐含因果"
+    },
+    {
+      "id": "contrasts_with",
+      "meaning": "形成对照"
+    },
+    {
+      "id": "influenced_by",
+      "meaning": "历史或风格影响，需来源"
+    },
+    {
+      "id": "derived_from",
+      "meaning": "来源或派生关系，需来源"
+    },
+    {
+      "id": "used_in",
+      "meaning": "常见使用场景"
+    },
+    {
+      "id": "requires",
+      "meaning": "应用前提"
+    },
+    {
+      "id": "modifies",
+      "meaning": "对音乐材料的变换"
+    },
+    {
+      "id": "exception_to",
+      "meaning": "构成某条规则的例外"
+    },
+    {
+      "id": "exemplified_by",
+      "meaning": "有实例说明"
+    },
+    {
+      "id": "often_cooccurs_with",
+      "meaning": "经常共现，不表示因果"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "source:oxford-yust-syncopation",
+  "record_type": "source",
+  "canonical_name": "Organized Time: Rhythm, Tonality, and Form — Chapter 8: Syncopation",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Organized Time: Rhythm, Tonality, and Form — Chapter 8: Syncopation.",
+  "source_type": "book_chapter",
+  "title": "Organized Time: Rhythm, Tonality, and Form — Chapter 8: Syncopation",
+  "creators": [
+    "Jason Yust"
+  ],
+  "publisher": "Oxford University Press",
+  "publication_date": "2018-05-24",
+  "identifiers": [
+    "DOI:10.1093/oso/9780190696481.003.0009"
+  ],
+  "url": "https://doi.org/10.1093/oso/9780190696481.003.0009",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute underlying full text unless separately licensed."
+  },
+  "reliability_notes": "Academic chapter abstract distinguishing multiple forms of syncopation and their shared relationship to displacement; full chapter access may be restricted.",
+  "locators": [
+    "Chapter 8",
+    "pp. 177–202"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

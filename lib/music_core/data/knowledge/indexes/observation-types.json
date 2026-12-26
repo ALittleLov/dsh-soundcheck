@@ -1,0 +1,892 @@
+{
+  "schema_version": "1.0",
+  "status": "controlled_vocabulary_prototype",
+  "note": "This registry defines interoperable observation labels and their limits. It is not a detector catalogue and does not imply that every provider can produce every type.",
+  "targets": [
+    {
+      "id": "melodic_line",
+      "description": "A melody or melodic line; not automatically an identified instrument."
+    },
+    {
+      "id": "instrument_part",
+      "description": "A specifically identified instrumental part."
+    },
+    {
+      "id": "rhythmic_structure",
+      "description": "The beat/pulse/meter organization of the passage."
+    },
+    {
+      "id": "rhythmic_part",
+      "description": "A specific rhythmic part or voice."
+    },
+    {
+      "id": "rhythmic_performance",
+      "description": "Performed timing, subdivision and articulation behavior."
+    },
+    {
+      "id": "rhythmic_layer_relationship",
+      "description": "A relation among two or more rhythmic layers."
+    },
+    {
+      "id": "multiple_rhythmic_parts",
+      "description": "Two or more distinct rhythmic parts/patterns."
+    },
+    {
+      "id": "musical_pattern",
+      "description": "A recurring musical pattern or motif."
+    },
+    {
+      "id": "harmonic_layer",
+      "description": "The harmonic/chordal organization."
+    },
+    {
+      "id": "musical_layers",
+      "description": "The active musical layers and their relations."
+    },
+    {
+      "id": "formal_structure",
+      "description": "The organization of phrases/sections across a passage or work."
+    },
+    {
+      "id": "musical_phrase",
+      "description": "A phrase-level musical gesture."
+    },
+    {
+      "id": "phrase_relationship",
+      "description": "A relation between initiating and answering/contrasting phrases."
+    },
+    {
+      "id": "full_mix",
+      "description": "The aggregate mixed recording; does not imply source separation."
+    },
+    {
+      "id": "score",
+      "description": "A score or symbolic representation."
+    },
+    {
+      "id": "unknown",
+      "description": "The target object/layer has not been identified."
+    }
+  ],
+  "observation_types": [
+    {
+      "id": "rms_frame",
+      "description": "Frame-level aggregate energy/amplitude observation.",
+      "target_classes": [
+        "full_mix"
+      ],
+      "accepted_source_types": [
+        "engine_measurement"
+      ],
+      "typical_granularity_kinds": [
+        "frame"
+      ],
+      "limitations": [
+        "Not source- or instrument-specific."
+      ]
+    },
+    {
+      "id": "pitch_inflection",
+      "description": "An observed expressive pitch bend/inflection event.",
+      "target_classes": [
+        "melodic_line"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event"
+      ],
+      "limitations": [
+        "Requires sufficient pitch/time detail; may be confused with vibrato or tuning variation."
+      ]
+    },
+    {
+      "id": "pitch_bend",
+      "description": "A pitch-bend event in a melodic/instrumental line.",
+      "target_classes": [
+        "melodic_line",
+        "instrument_part"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event"
+      ],
+      "limitations": [
+        "Do not infer performer intent from pitch movement alone."
+      ]
+    },
+    {
+      "id": "blue_note_event",
+      "description": "A pitch event interpreted as blue-note-related in context.",
+      "target_classes": [
+        "melodic_line"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event"
+      ],
+      "limitations": [
+        "Requires stylistic/harmonic context; not a fixed equal-tempered pitch class."
+      ]
+    },
+    {
+      "id": "metrical_hierarchy",
+      "description": "An annotation/estimate of metrical levels and accent hierarchy.",
+      "target_classes": [
+        "rhythmic_structure"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "A beat grid alone may not establish meter."
+      ]
+    },
+    {
+      "id": "beat_grouping",
+      "description": "An observation of recurring beat grouping.",
+      "target_classes": [
+        "rhythmic_structure"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "Must be distinguished from tempo and time-signature metadata."
+      ]
+    },
+    {
+      "id": "bar_beat_annotation",
+      "description": "Beat/bar positions in score or performance.",
+      "target_classes": [
+        "rhythmic_structure",
+        "score"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "Bar numbering may depend on an assumed meter."
+      ]
+    },
+    {
+      "id": "accented_onset",
+      "description": "An onset with an annotated accent or relative emphasis.",
+      "target_classes": [
+        "rhythmic_part"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "score_bar"
+      ],
+      "limitations": [
+        "A full-mix accent may not identify the responsible part."
+      ]
+    },
+    {
+      "id": "rhythmic_event",
+      "description": "A time-aligned rhythmic event.",
+      "target_classes": [
+        "rhythmic_part"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "score_bar"
+      ],
+      "limitations": [
+        "Event detection is not the same as metrical interpretation."
+      ]
+    },
+    {
+      "id": "note_event",
+      "description": "A symbolic/performed note event.",
+      "target_classes": [
+        "rhythmic_part",
+        "melodic_line"
+      ],
+      "accepted_source_types": [
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate",
+        "native_audio_perception"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar"
+      ],
+      "limitations": [
+        "Part identity and event grouping must be preserved.",
+        "MIDI velocity is not guaranteed to correspond to perceived accent or acoustic loudness."
+      ]
+    },
+    {
+      "id": "chord_sequence",
+      "description": "A time-aligned sequence of chord labels or score symbols.",
+      "target_classes": [
+        "harmonic_layer",
+        "score"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "score_bar",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Audio chord estimates may be uncertain or masked."
+      ]
+    },
+    {
+      "id": "harmonic_progression",
+      "description": "A harmonic progression over a defined span.",
+      "target_classes": [
+        "harmonic_layer"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "score_bar",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "A global key estimate does not establish a progression."
+      ]
+    },
+    {
+      "id": "paired_subdivision_timing",
+      "description": "Timing evidence for paired subdivisions within a beat.",
+      "target_classes": [
+        "rhythmic_part",
+        "rhythmic_performance"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "derived_relation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase"
+      ],
+      "limitations": [
+        "Do not force a fixed swing ratio."
+      ]
+    },
+    {
+      "id": "swing_feel_observation",
+      "description": "A contextual observation of swing feel.",
+      "target_classes": [
+        "rhythmic_performance"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Requires context; not reducible to a single ratio."
+      ]
+    },
+    {
+      "id": "ride_pattern_timing",
+      "description": "Time-aligned timing pattern of a ride/cymbal-like part.",
+      "target_classes": [
+        "rhythmic_part",
+        "rhythmic_performance"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "derived_relation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase"
+      ],
+      "limitations": [
+        "Instrument identity must be independently supported."
+      ]
+    },
+    {
+      "id": "rhythmic_layer_interaction",
+      "description": "A relation between multiple rhythmic layers.",
+      "target_classes": [
+        "rhythmic_layer_relationship"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "derived_relation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Layer identity and alignment must be supported."
+      ]
+    },
+    {
+      "id": "interlocking_pattern",
+      "description": "A recurring interlocking relation between rhythmic parts.",
+      "target_classes": [
+        "rhythmic_layer_relationship"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "derived_relation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Do not infer independent parts from a dense mixed signal alone."
+      ]
+    },
+    {
+      "id": "groove_observation",
+      "description": "A contextual observation about recurring groove organization.",
+      "target_classes": [
+        "rhythmic_layer_relationship"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "A subjective feel description is not a complete causal account."
+      ]
+    },
+    {
+      "id": "concurrent_rhythm_patterns",
+      "description": "Two or more simultaneous rhythmic patterns.",
+      "target_classes": [
+        "multiple_rhythmic_parts"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "Different notes alone do not imply different rhythmic patterns."
+      ]
+    },
+    {
+      "id": "rhythmic_cycle_relation",
+      "description": "A relation between rhythmic cycles or periodicities.",
+      "target_classes": [
+        "multiple_rhythmic_parts"
+      ],
+      "accepted_source_types": [
+        "symbolic_material",
+        "human_annotation",
+        "native_audio_perception"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "The analytical cycle model must be stated."
+      ]
+    },
+    {
+      "id": "part_event_sequence",
+      "description": "A time-aligned sequence of events for one or more parts.",
+      "target_classes": [
+        "rhythmic_part",
+        "multiple_rhythmic_parts"
+      ],
+      "accepted_source_types": [
+        "symbolic_material",
+        "human_annotation",
+        "native_audio_perception"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "Part identity must be preserved."
+      ]
+    },
+    {
+      "id": "repeated_pattern_alignment",
+      "description": "Alignment of repeated pattern occurrences.",
+      "target_classes": [
+        "musical_pattern"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Similarity does not automatically establish formal function."
+      ]
+    },
+    {
+      "id": "pattern_occurrences",
+      "description": "Locations/instances of a recurring musical pattern.",
+      "target_classes": [
+        "musical_pattern"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Need enough context to distinguish recurrence from coincidence."
+      ]
+    },
+    {
+      "id": "layer_activity",
+      "description": "Activity/presence changes of musical layers over time.",
+      "target_classes": [
+        "musical_layers"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "A reduction in aggregate energy is not equivalent to a layer stopping."
+      ]
+    },
+    {
+      "id": "part_activity_map",
+      "description": "A time-aligned activity map for identified parts.",
+      "target_classes": [
+        "musical_layers"
+      ],
+      "accepted_source_types": [
+        "symbolic_material",
+        "human_annotation",
+        "native_audio_perception"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Part identity must not be inferred from frequency bands alone."
+      ]
+    },
+    {
+      "id": "voice_relationship",
+      "description": "A relation among melodic/voice parts.",
+      "target_classes": [
+        "musical_layers",
+        "phrase_relationship"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "The identity and independence of parts must be supported."
+      ]
+    },
+    {
+      "id": "section_sequence",
+      "description": "A time-ordered sequence of musical sections.",
+      "target_classes": [
+        "formal_structure"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Section labels may be interpretive and require stated criteria."
+      ]
+    },
+    {
+      "id": "motif_return_map",
+      "description": "A map of motif occurrences/transformations across a work.",
+      "target_classes": [
+        "formal_structure",
+        "musical_pattern"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Requires an explicit invariant/variation criterion."
+      ]
+    },
+    {
+      "id": "formal_event_map",
+      "description": "A time-ordered map of formal events and transitions.",
+      "target_classes": [
+        "formal_structure"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "A production event is not automatically a formal section boundary."
+      ]
+    },
+    {
+      "id": "phrase_boundary_annotation",
+      "description": "Annotated phrase boundaries.",
+      "target_classes": [
+        "musical_phrase"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "Phrase boundaries may be ambiguous or layer-specific."
+      ]
+    },
+    {
+      "id": "melodic_phrase_events",
+      "description": "Time-aligned melodic events within a phrase.",
+      "target_classes": [
+        "musical_phrase",
+        "melodic_line"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "score_bar",
+        "phrase"
+      ],
+      "limitations": [
+        "Does not itself prove a formal phrase boundary."
+      ]
+    },
+    {
+      "id": "alternating_phrase_sequence",
+      "description": "An alternating sequence of initiating and answering phrases.",
+      "target_classes": [
+        "phrase_relationship"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Alternation alone does not establish social call-and-response context."
+      ]
+    },
+    {
+      "id": "call_response_relation",
+      "description": "An annotated call-and-response relationship.",
+      "target_classes": [
+        "phrase_relationship"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "limitations": [
+        "Requires an identifiable initiating and responding gesture."
+      ]
+    },
+    {
+      "id": "rhythmic_event_sequence",
+      "description": "A time-aligned sequence of rhythmic events.",
+      "target_classes": [
+        "rhythmic_structure",
+        "rhythmic_part"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase"
+      ],
+      "limitations": [
+        "Onset density alone does not describe rhythmic organization."
+      ]
+    },
+    {
+      "id": "onset_duration_map",
+      "description": "Onset and duration observations over time.",
+      "target_classes": [
+        "rhythmic_structure",
+        "rhythmic_part"
+      ],
+      "accepted_source_types": [
+        "native_audio_perception",
+        "engine_measurement",
+        "model_estimate",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "typical_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase"
+      ],
+      "limitations": [
+        "May not preserve accent, meter or part identity."
+      ]
+    },
+    {
+      "id": "onset_coincidence_map",
+      "description": "A time-aligned low-level map of onset proximity/coincidence between two identified parts.",
+      "target_classes": [
+        "rhythmic_layer_relationship"
+      ],
+      "accepted_source_types": [
+        "derived_relation",
+        "symbolic_material",
+        "human_annotation",
+        "native_audio_perception"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "phrase"
+      ],
+      "limitations": [
+        "Onset proximity is not by itself groove, interlocking, syncopation, polyrhythm or perceptual salience.",
+        "Tolerance is method-dependent and must be reported."
+      ]
+    },
+    {
+      "id": "controller_event",
+      "description": "A time-aligned MIDI control-change event with controller number and raw value.",
+      "target_classes": [
+        "rhythmic_performance",
+        "rhythmic_part"
+      ],
+      "accepted_source_types": [
+        "symbolic_material",
+        "human_annotation",
+        "model_estimate"
+      ],
+      "typical_granularity_kinds": [
+        "event",
+        "frame"
+      ],
+      "limitations": [
+        "Controller semantics depend on the instrument/device mapping.",
+        "GMD CC4 represents hi-hat pedal control in its Roland TD-11 mapping; the raw 0-127 value is not calibrated acoustic openness, loudness or perceived accent."
+      ]
+    },
+    {
+      "id": "segment_energy_change",
+      "description": "Reported before/after aggregate energy in comparable dB units.",
+      "target_classes": [
+        "full_mix"
+      ],
+      "accepted_source_types": [
+        "engine_measurement"
+      ],
+      "typical_granularity_kinds": [
+        "section"
+      ],
+      "limitations": [
+        "Not calibrated perceptual loudness or source activity."
+      ]
+    },
+    {
+      "id": "segment_onset_rate_change",
+      "description": "Reported before/after count of aggregate onsets per second.",
+      "target_classes": [
+        "full_mix"
+      ],
+      "accepted_source_types": [
+        "engine_measurement"
+      ],
+      "typical_granularity_kinds": [
+        "section"
+      ],
+      "limitations": [
+        "Not beat, rhythm pattern, instrument identity or metrical accent."
+      ]
+    },
+    {
+      "id": "acoustic_change_point",
+      "description": "Provider-reported acoustic transition timestamp.",
+      "target_classes": [
+        "full_mix"
+      ],
+      "accepted_source_types": [
+        "engine_measurement"
+      ],
+      "typical_granularity_kinds": [
+        "section"
+      ],
+      "limitations": [
+        "Not a verified musical section boundary."
+      ]
+    },
+    {
+      "id": "band_energy_change",
+      "description": "Reported provider-band energy and share change.",
+      "target_classes": [
+        "full_mix"
+      ],
+      "accepted_source_types": [
+        "engine_measurement"
+      ],
+      "typical_granularity_kinds": [
+        "section"
+      ],
+      "limitations": [
+        "Not proof of bass instrument or layer activity."
+      ]
+    }
+  ]
+}

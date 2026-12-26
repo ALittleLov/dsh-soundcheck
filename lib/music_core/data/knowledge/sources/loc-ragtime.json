@@ -1,0 +1,39 @@
+{
+  "id": "source:loc-ragtime",
+  "record_type": "source",
+  "canonical_name": "History of Ragtime — Library of Congress",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for History of Ragtime — Library of Congress.",
+  "source_type": "institutional_resource",
+  "title": "History of Ragtime — Library of Congress",
+  "creators": [],
+  "publisher": "Library of Congress",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://www.loc.gov/collections/ragtime/articles-and-essays/history-of-ragtime/",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Library of Congress historical resource describing ragtime, syncopation, its historical context and relationship to later popular music categories.",
+  "locators": [
+    "Syncopation — The Misplaced Beat",
+    "The Fad Fades"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

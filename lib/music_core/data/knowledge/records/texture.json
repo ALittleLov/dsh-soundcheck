@@ -1,0 +1,101 @@
+{
+  "id": "concept:texture",
+  "record_type": "concept",
+  "canonical_name": "Musical Texture",
+  "aliases": [
+    "织体",
+    "音乐织体"
+  ],
+  "language": "en",
+  "domains": [
+    "D06"
+  ],
+  "definition": "The way musical lines, layers and roles are combined and related. Common analytical descriptions include monophonic, homophonic, polyphonic and heterophonic textures, but real arrangements may combine or shift among these.",
+  "scope": {
+    "contexts": [
+      "arrangement analysis",
+      "orchestration",
+      "listening analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Count and identify active layers only when evidence supports their identity.",
+    "Examine independence, doubling, accompaniment and foreground/background roles.",
+    "Track changes in density and role over time."
+  ],
+  "verification_methods": [
+    "Use score, stems or clear listening evidence.",
+    "Separate layer count from loudness and spectral density."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A dense spectrum does not prove many independent voices.",
+    "A single instrument can produce multiple layers or complex textures."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "texture"
+      ],
+      "locator": "Chapter 1: Fundamentals",
+      "access_note": null
+    },
+    {
+      "source_id": "source:cambridge-popular-genres-funk",
+      "supports": [
+        "intermeshed rhythmic stabs and changing instrumental roles"
+      ],
+      "locator": "Funk chapter summary",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:doubling",
+      "notes": "Distinguish reinforced versus independent lines.",
+      "source_refs": [
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 3,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "layer-activity-and-relations",
+      "mapping_status": "prototype",
+      "purpose": "Track which musical layers are active and how their roles/relationships change over time.",
+      "accepted_observation_types": [
+        "layer_activity",
+        "part_activity_map",
+        "voice_relationship"
+      ],
+      "required_target": "musical_layers",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event",
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "Do not equate aggregate loudness/energy change with a layer entering, stopping or fading."
+    }
+  ]
+}

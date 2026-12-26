@@ -1,0 +1,42 @@
+{
+  "id": "source:cambridge-temperley-syncopation",
+  "record_type": "source",
+  "canonical_name": "The Origins of Syncopation in American Popular Music",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for The Origins of Syncopation in American Popular Music.",
+  "source_type": "journal_article",
+  "title": "The Origins of Syncopation in American Popular Music",
+  "creators": [
+    "David Temperley"
+  ],
+  "publisher": "Cambridge University Press",
+  "publication_date": "2021-06-04",
+  "identifiers": [
+    "DOI:10.1017/S0261143021000283"
+  ],
+  "url": "https://doi.org/10.1017/S0261143021000283",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute underlying full text unless separately licensed."
+  },
+  "reliability_notes": "Peer-reviewed historical study distinguishing types of syncopation and their historical development in American popular music.",
+  "locators": [
+    "Popular Music 40(1), pp. 18–41"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

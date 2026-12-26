@@ -1,0 +1,60 @@
+{
+  "id": "concept:imitation",
+  "record_type": "concept",
+  "canonical_name": "声部模仿",
+  "aliases": [
+    "模仿进行",
+    "模仿对位",
+    "imitation",
+    "imitative counterpoint"
+  ],
+  "language": "zh",
+  "domains": [
+    "D03",
+    "D05",
+    "D06"
+  ],
+  "definition": "在对位写作中，一个声部提出旋律材料，另一声部稍后用相同或有变化的材料进入。前一声部可以继续，两个陈述也可以重叠。",
+  "scope": {
+    "contexts": [
+      "西方对位分析",
+      "十六世纪声乐复调写作与排练"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "先找各部可对应的开头，标清相隔多久、从什么音高进入。比较有辨识度的音程、轮廓与节奏，追到开始自由变化的地方。",
+    "在有词声部中，同一句歌词的重复可以提示对应位置。还要核对承载歌词的旋律。"
+  ],
+  "verification_methods": [
+    "将后进声部的候选起点对齐到先行声部，逐音对照音程和长短，写出哪些材料保留、哪些改写。移高或移低再进入仍可能构成模仿。",
+    "排练时先各唱一次开头，再按谱错开，检查后进声部出现时先行声部的去向。"
+  ],
+  "common_misconceptions": [
+    "仅有先后进入，或两条线碰巧都向上，尚不能证明模仿。应指出能相互对应的乐句材料。"
+  ],
+  "limits": [
+    "模仿可以只发生在开头。不能凭一个局部就把整段判为严格卡农，也不能从一句旋律推定历史风格或演奏者的交流意图。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "错时进入、旋律材料的变体与重叠",
+        "核对开头的节奏、特征音程和轮廓，查明模仿持续的范围"
+      ],
+      "locator": "2.8 16th-Century Contrapuntal Style, Imitation, Lusitano example and guidelines",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/02%3A_Counterpoint_and_Galant_Schemas/2.08%3A_16th-Century_Contrapuntal_Style"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Scoped to the cited example and tradition. Rehearsal steps and limits are original applications. No universal imitation test is asserted."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

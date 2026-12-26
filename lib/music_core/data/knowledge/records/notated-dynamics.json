@@ -1,0 +1,65 @@
+{
+  "id": "concept:notated-dynamics",
+  "record_type": "concept",
+  "canonical_name": "谱面力度记号",
+  "aliases": [
+    "力度记号",
+    "渐强",
+    "渐弱",
+    "notated dynamics",
+    "dynamic markings",
+    "crescendo",
+    "decrescendo",
+    "diminuendo"
+  ],
+  "language": "zh",
+  "domains": [
+    "D01",
+    "D08"
+  ],
+  "definition": "西方五线谱以力度记号指示演奏或演唱的强弱。p（piano）表示弱，f（forte）表示强。渐强（crescendo）要求逐渐增强，渐弱（decrescendo 或 diminuendo）要求逐渐减弱。",
+  "scope": {
+    "contexts": [
+      "西方记谱与合奏排练"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "比较力度标记的落点、适用声部和前后的记号。渐强或渐弱可用文字缩写或开合形的线条标出。"
+  ],
+  "verification_methods": [
+    "核对谱面是直接换到另一力度，还是写有逐渐变化的过程。仅见 p 与稍后的 f，不能自行补出两者之间每一拍的变化。",
+    "排练时约定谁领出、从何处开始改变、在哪里到达目标力度。要核对实际演奏，再听同一段的录音。"
+  ],
+  "limits": [
+    "这些记号本身没有规定统一的分贝增量、混音推子位置或数字录音的绝对电平。仅凭录音电平变化也无法还原谱面指示。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "p、f 等力度等级、渐强和渐弱及其记法"
+      ],
+      "locator": "Mark Gotham and Chelsey Hamm, Other Aspects of Notation, Dynamics, Examples 1–2",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/other-aspects-of-notation/"
+    },
+    {
+      "source_id": "source:nist-sp811-level",
+      "supports": [
+        "以分贝表示电平须说明所比较的量和参考值"
+      ],
+      "locator": "8.7 Logarithmic quantities and units, level, neper, bel",
+      "access_note": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Distinguishing written indications from digital gain is our application of notation and measurement conventions. Internal source review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

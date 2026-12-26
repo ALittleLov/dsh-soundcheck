@@ -1,0 +1,56 @@
+{
+  "id": "concept:relative-level",
+  "record_type": "concept",
+  "canonical_name": "相对电平与振幅比",
+  "aliases": [
+    "相对电平",
+    "电平差",
+    "振幅比",
+    "relative level",
+    "amplitude ratio"
+  ],
+  "language": "zh",
+  "domains": [
+    "D09",
+    "D14"
+  ],
+  "definition": "两个非零信号使用相同的参照量和测量口径时，均方根振幅分别为 A 和 B，前者相对后者的电平差为 20 log10(A/B) dB。若比较的是均方值，则取 10 倍的常用对数。先指明比较方向。",
+  "scope": {
+    "contexts": [
+      "同窗数字音频的线性增益",
+      "目标轨与伴奏轨的均方根电平"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "核对通道、时间窗和参考值。用同一满刻度算出的两个 RMS 电平可以直接相减，所得差值用 dB 表示。"
+  ],
+  "verification_methods": [
+    "若目标不变，只把伴奏振幅乘 0.25，伴奏电平变化约 −12.04 dB，目标相对伴奏提高约 12.04 dB。若两轨都乘同一个正系数，两者的电平差不变。",
+    "检查增益之后是否另有非线性处理或削顶。要判断实际轨道间的变化，应在相同处理位置分别测量。"
+  ],
+  "limits": [
+    "任一振幅为零时，没有有限的电平差。不要把仪表显示下限代入比值。",
+    "分离轨只给出估计值。相对电平不能直接说明演唱力度、听者觉得响了多少或歌词是否更清楚。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:nist-sp811-level",
+      "supports": [
+        "场量和功率量的对数电平、贝尔和分贝的换算与共同参照量"
+      ],
+      "locator": "8.7 Logarithmic quantities and units, level, neper, bel",
+      "access_note": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "The linear gain example is an arithmetic application. The digital RMS convention is stated explicitly. Internal source review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "source:senn-groove-2018",
+  "record_type": "source",
+  "canonical_name": "Groove in drum patterns as a function of both rhythmic properties and listeners’ attitudes",
+  "language": "en",
+  "domains": [
+    "D02",
+    "D11",
+    "D13",
+    "D14"
+  ],
+  "definition": "以 248 段西方流行音乐的鼓型重构音频研究听者评分，文中区分底鼓、反拍和脉冲层。风格关联与评分均限其选样和设计，不能确定某个听者的反应或因果。",
+  "source_type": "journal_article",
+  "title": "Groove in drum patterns as a function of both rhythmic properties and listeners’ attitudes",
+  "creators": [
+    "Olivier Senn",
+    "Lorenz Kilchenmann",
+    "Toni Bechtold",
+    "Florian Hoesl"
+  ],
+  "publisher": "PLOS ONE 13(6), e0199604",
+  "publication_date": "2018-06-29",
+  "identifiers": [
+    "doi:10.1371/journal.pone.0199604"
+  ],
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199604",
+  "accessed_at": "2026-12-13",
+  "rights": {
+    "status": "open_license",
+    "license": "CC BY (see article copyright notice)",
+    "redistribution_note": "仅收书目信息与定位，不附原文或插图。"
+  },
+  "reliability_notes": "以 248 段西方流行音乐的鼓型重构音频研究听者评分，文中区分底鼓、反拍和脉冲层。风格关联与评分均限其选样和设计，不能确定某个听者的反应或因果。",
+  "locators": [
+    "Pattern categories, Figs 3–4",
+    "Results, Familiarity and style bias, Table 4 and Fig 5C",
+    "Study design, exploratory limits"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

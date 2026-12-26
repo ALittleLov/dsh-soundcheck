@@ -1,0 +1,122 @@
+{
+  "id": "style_profile:ragtime",
+  "record_type": "style_profile",
+  "canonical_name": "Ragtime",
+  "aliases": [
+    "拉格泰姆",
+    "Rag-time"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D03",
+    "D06",
+    "D11",
+    "D12"
+  ],
+  "definition": "An African-American-rooted popular music style strongly associated with syncopated piano music, in which a syncopated melodic line often contrasts with a steadier accompaniment. Ragtime developed in a specific historical context and should not simply be treated as early jazz.",
+  "scope": {
+    "traditions": [],
+    "contexts": [
+      "style analysis"
+    ]
+  },
+  "historical_context": "Ragtime emerged in the late nineteenth century and became widely published and popular in the United States around the turn of the twentieth century. Its syncopated practices drew on earlier African-American dance and performance traditions and later influenced other popular styles.",
+  "identity_traits": [
+    {
+      "trait_id": "ragtime:syncopated-melody",
+      "name": "Syncopated melodic line against a steadier accompaniment",
+      "dimension": "rhythm",
+      "status": "identity",
+      "description": "A characteristic ragtime texture places syncopated melodic figures against a more regular bass and chordal accompaniment.",
+      "scope": "Especially associated with classic piano ragtime; arrangements and later forms vary.",
+      "observation_cues": [
+        "Offbeat melodic accents",
+        "Regular left-hand bass/chord pattern",
+        "Contrasting rhythmic layers"
+      ],
+      "evidence_requirements": [
+        "Score or clear part-level audio"
+      ],
+      "exceptions": [
+        "Syncopation also occurs in many other styles."
+      ],
+      "source_refs": [
+        "source:loc-ragtime",
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "trait_id": "ragtime:piano-rag-tradition",
+      "name": "Piano-centered composed rag tradition",
+      "dimension": "instrumentation",
+      "status": "diagnostic",
+      "description": "Classic ragtime is strongly associated with composed piano pieces and published notation, though the tradition also includes ensembles and later performance variants.",
+      "scope": "Classic ragtime period and repertoire.",
+      "observation_cues": [
+        "Piano texture with bass/chord accompaniment",
+        "Sectional strains and repeated material"
+      ],
+      "evidence_requirements": [
+        "Score, recording or historical documentation"
+      ],
+      "exceptions": [
+        "Ragtime is not limited to solo piano in all historical and later practice."
+      ],
+      "source_refs": [
+        "source:loc-ragtime",
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "related_styles": [
+    "style_profile:jazz",
+    "style_profile:blues"
+  ],
+  "counterexamples": [
+    "Ragtime is not simply early jazz.",
+    "A syncopated piano performance is not automatically ragtime."
+  ],
+  "contested_points": [
+    "Ragtime's relationship to early jazz is historically connected but should not be described as simple replacement or direct equivalence."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:loc-ragtime",
+      "supports": [
+        "ragtime history",
+        "syncopation and historical context"
+      ],
+      "locator": "History of Ragtime",
+      "access_note": null
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "popular music and rhythmic structures"
+      ],
+      "locator": "Chapter 7: Popular Music",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:syncopation",
+      "notes": "Syncopation is central to many ragtime practices.",
+      "source_refs": [
+        "source:loc-ragtime"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent ethnomusicology/musicology expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

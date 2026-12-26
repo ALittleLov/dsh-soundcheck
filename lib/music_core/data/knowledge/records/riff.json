@@ -1,0 +1,68 @@
+{
+  "id": "concept:riff",
+  "record_type": "concept",
+  "canonical_name": "Riff",
+  "aliases": [
+    "重复乐句",
+    "Riff"
+  ],
+  "language": "en",
+  "domains": [
+    "D03",
+    "D06",
+    "D11"
+  ],
+  "definition": "A short, recognizable melodic, rhythmic or harmonic figure that recurs and helps organize a passage or song. A riff may be played by one instrument or shared among several parts.",
+  "scope": {
+    "contexts": [
+      "popular music",
+      "arrangement",
+      "composition"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the recurring figure and the features that remain stable.",
+    "Check whether pitch, rhythm, articulation or harmony changes between repetitions.",
+    "Distinguish a riff from a longer theme or a generic repeated accompaniment."
+  ],
+  "verification_methods": [
+    "Compare time-aligned occurrences.",
+    "Use score, stems or sufficiently clear audio where possible."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Not every repeated chord progression is a riff.",
+    "Riffs are not exclusive to rock or funk."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:cambridge-popular-genres-funk",
+      "supports": [
+        "insistent riff use in funk"
+      ],
+      "locator": "Funk chapter summary",
+      "access_note": null
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "popular music and riff-based examples"
+      ],
+      "locator": "Chapter 7: Popular Music",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

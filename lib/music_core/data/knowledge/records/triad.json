@@ -1,0 +1,56 @@
+{
+  "id": "concept:triad",
+  "record_type": "concept",
+  "canonical_name": "Triad",
+  "aliases": [
+    "三和弦"
+  ],
+  "language": "en",
+  "domains": [
+    "D04"
+  ],
+  "definition": "A three-note chord commonly organized by stacking two thirds in Western tertian harmony. Triads may be major, minor, diminished or augmented; other musical systems organize simultaneous pitches differently.",
+  "scope": {
+    "theory_systems": [
+      "Western tertian harmony"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify chord members and interval structure.",
+    "Distinguish root, inversion and voicing.",
+    "Check the tonal or modal context before assigning function."
+  ],
+  "verification_methods": [
+    "Use score, reliable note events or harmonic analysis.",
+    "Check whether the notes belong to one chord or overlapping lines."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Three simultaneous pitches do not always form a tertian triad.",
+    "A triad label does not by itself establish harmonic function."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "triads",
+        "triad quality and construction"
+      ],
+      "locator": "Chapter 1: Fundamentals",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

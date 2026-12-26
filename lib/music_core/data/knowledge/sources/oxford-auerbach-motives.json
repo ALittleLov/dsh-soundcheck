@@ -1,0 +1,44 @@
+{
+  "id": "source:oxford-auerbach-motives",
+  "record_type": "source",
+  "canonical_name": "Musical Motives: A Theory and Method for Analyzing Shape in Music",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Musical Motives: A Theory and Method for Analyzing Shape in Music.",
+  "source_type": "book",
+  "title": "Musical Motives: A Theory and Method for Analyzing Shape in Music",
+  "creators": [
+    "Brent Auerbach"
+  ],
+  "publisher": "Oxford University Press",
+  "publication_date": "2021-04-08",
+  "identifiers": [
+    "DOI:10.1093/oso/9780197526026.001.0001"
+  ],
+  "url": "https://doi.org/10.1093/oso/9780197526026.001.0001",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute underlying full text unless separately licensed."
+  },
+  "reliability_notes": "Academic monograph proposing a systematic approach to motivic analysis; abstract describes pitch/rhythm profiles and richer polyphonic motive structures.",
+  "locators": [
+    "Introduction",
+    "Basic motivic analysis",
+    "Complex motivic analysis"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

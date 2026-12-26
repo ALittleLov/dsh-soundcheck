@@ -1,0 +1,162 @@
+{
+  "id": "style_profile:jazz",
+  "record_type": "style_profile",
+  "canonical_name": "Jazz",
+  "aliases": [
+    "爵士",
+    "Jazz music"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D08",
+    "D11",
+    "D12"
+  ],
+  "definition": "A broad African-American-rooted musical tradition and family of styles shaped by distinctive performance practices, improvisation and interaction, rhythmic flexibility, and evolving melodic and harmonic languages. No single rhythmic feel, instrumentation or harmonic system applies to every jazz style.",
+  "scope": {
+    "traditions": [],
+    "contexts": [
+      "style analysis"
+    ]
+  },
+  "historical_context": "Jazz developed from African-American musical practices in the early twentieth century, with New Orleans as a major early center. It evolved through multiple regional scenes and stylistic periods, including New Orleans jazz, swing, bebop, modal jazz, free jazz and fusion.",
+  "identity_traits": [
+    {
+      "trait_id": "jazz:improvisational-interaction",
+      "name": "Improvisational and interactive performance practice",
+      "dimension": "performance",
+      "status": "identity",
+      "description": "Improvisation and responsive interaction among performers are central historical and aesthetic practices in much of the jazz tradition.",
+      "scope": "Broad tradition; the amount and role of improvisation vary by period, ensemble and work.",
+      "observation_cues": [
+        "Solo variation over a form",
+        "Call-and-response or musical conversation",
+        "Ensemble response to improvised material"
+      ],
+      "evidence_requirements": [
+        "Performance recording, score/lead sheet or reliable historical documentation"
+      ],
+      "exceptions": [
+        "Some jazz works are highly arranged or contain little improvisation."
+      ],
+      "source_refs": [
+        "source:carnegiehall-improvisation"
+      ]
+    },
+    {
+      "trait_id": "jazz:rhythmic-flexibility",
+      "name": "Flexible rhythmic phrasing and syncopation",
+      "dimension": "rhythm",
+      "status": "diagnostic",
+      "description": "Jazz performance often uses syncopation, flexible phrasing and swing-related rhythmic practices; straight-feel jazz also exists.",
+      "scope": "Especially diagnostic in swing-era and many earlier jazz styles; not universal.",
+      "observation_cues": [
+        "Unequal subdivision where present",
+        "Accents and phrasing around the pulse",
+        "Interaction among rhythm-section parts"
+      ],
+      "evidence_requirements": [
+        "Timing detail and performance context"
+      ],
+      "exceptions": [
+        "Not all jazz swings; swing itself has multiple meanings."
+      ],
+      "source_refs": [
+        "source:carnegiehall-swing"
+      ]
+    },
+    {
+      "trait_id": "jazz:blues-derived-language",
+      "name": "Blues-derived melodic and harmonic vocabulary",
+      "dimension": "harmony",
+      "status": "prevalent",
+      "description": "Blues-derived pitch inflections, phrase shapes and harmonic materials are important in many jazz styles.",
+      "scope": "Common across many periods, but usage varies.",
+      "observation_cues": [
+        "Blue-note inflection",
+        "Blues forms or blues-derived phrase vocabulary"
+      ],
+      "evidence_requirements": [
+        "Reliable pitch/score evidence and context"
+      ],
+      "exceptions": [
+        "Not every jazz work uses explicit blues harmony or blue notes."
+      ],
+      "source_refs": [
+        "source:open-music-theory-2e",
+        "source:grove-blues-wald"
+      ]
+    }
+  ],
+  "related_styles": [
+    "style_profile:blues",
+    "style_profile:ragtime",
+    "style_profile:funk"
+  ],
+  "counterexamples": [
+    "A straight-eighth or non-improvised passage is not automatically outside jazz.",
+    "A saxophone, trumpet or walking bass sound alone does not establish jazz."
+  ],
+  "contested_points": [
+    "The boundaries of jazz and its substyles have changed over time and are debated.",
+    "Swing is an important jazz practice but is not a universal requirement for all jazz."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:carnegiehall-swing",
+      "supports": [
+        "swing as a jazz style and rhythmic feel"
+      ],
+      "locator": "What Is Swing?",
+      "access_note": null
+    },
+    {
+      "source_id": "source:carnegiehall-improvisation",
+      "supports": [
+        "improvisation and ensemble support"
+      ],
+      "locator": "Discovering Improvisation",
+      "access_note": null
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "jazz theory and repertoire coverage"
+      ],
+      "locator": "Chapter 6: Jazz",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:improvisation",
+      "notes": "Improvisation is a major practice in many jazz traditions.",
+      "source_refs": [
+        "source:carnegiehall-improvisation"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:swing",
+      "notes": "Swing feel is an important but non-universal jazz rhythmic practice.",
+      "source_refs": [
+        "source:carnegiehall-swing"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent ethnomusicology/musicology expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

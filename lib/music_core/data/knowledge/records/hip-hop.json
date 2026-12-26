@@ -1,0 +1,158 @@
+{
+  "id": "style_profile:hip-hop",
+  "record_type": "style_profile",
+  "canonical_name": "Hip-Hop",
+  "aliases": [
+    "Hip-hop",
+    "嘻哈"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D03",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D11",
+    "D12"
+  ],
+  "definition": "A music and cultural tradition whose musical practices include rhythmic spoken vocals (rap/MCing), DJing, beatmaking, breakbeats, sampling and evolving production approaches. Hip-hop culture is broader than rap alone, and not every hip-hop track uses every practice.",
+  "scope": {
+    "traditions": [],
+    "contexts": [
+      "style analysis"
+    ]
+  },
+  "historical_context": "Hip-hop emerged in the 1970s in New York City, especially the Bronx, through community party, DJ and MC practices, drawing on earlier African-American and Caribbean musical and cultural traditions. Recording and digital production technologies later expanded beatmaking and sampling.",
+  "identity_traits": [
+    {
+      "trait_id": "hiphop:beat-centered-production",
+      "name": "Beat-centered rhythmic and production organization",
+      "dimension": "production",
+      "status": "identity",
+      "description": "A rhythmic backing or beat is a central organizing element in much hip-hop music, with production choices shaping groove, density and vocal space.",
+      "scope": "Broad profile; instrumentation and production change across subgenres and eras.",
+      "observation_cues": [
+        "Drum-machine or sampled beat",
+        "Looped rhythmic foundation",
+        "Arrangement shaped around vocal flow or instrumental beat"
+      ],
+      "evidence_requirements": [
+        "Recording, stems or production documentation"
+      ],
+      "exceptions": [
+        "Instrumental hip-hop and subgenres vary widely in beat design."
+      ],
+      "source_refs": [
+        "source:berklee-hiphop-production",
+        "source:cambridge-popular-genres-rap"
+      ]
+    },
+    {
+      "trait_id": "hiphop:rap-flow",
+      "name": "Rhythmic speech and rap/MCing",
+      "dimension": "vocal",
+      "status": "diagnostic",
+      "description": "Rap uses rhythmically organized spoken vocal delivery; flow relates syllable placement, accent, rhyme and phrase structure to the beat.",
+      "scope": "Central to much hip-hop music; instrumental forms and DJ-focused tracks also exist.",
+      "observation_cues": [
+        "Syllabic placement against the beat",
+        "Rhyme and rhythmic phrasing",
+        "Flow changes across sections"
+      ],
+      "evidence_requirements": [
+        "Clear vocal audio or lyrics/flow transcription with rights and context"
+      ],
+      "exceptions": [
+        "Rap and hip-hop are related but not identical terms."
+      ],
+      "source_refs": [
+        "source:berklee-hiphop-production",
+        "source:cambridge-popular-genres-rap"
+      ]
+    },
+    {
+      "trait_id": "hiphop:sampling-and-djing",
+      "name": "DJing, breakbeats and sampling practices",
+      "dimension": "production",
+      "status": "prevalent",
+      "description": "Recorded sources, breakbeats, turntablism and sampling have played major roles in hip-hop's development and production, alongside live instrumentation and synthesis.",
+      "scope": "Historically central in many lineages; not every track is sample-based.",
+      "observation_cues": [
+        "Looped or chopped source material",
+        "Turntable or DJ performance practices",
+        "Sample-based beat construction"
+      ],
+      "evidence_requirements": [
+        "Production credits, source comparison or stems"
+      ],
+      "exceptions": [
+        "A loop is not necessarily a sample; some tracks are fully programmed or performed."
+      ],
+      "source_refs": [
+        "source:berklee-hiphop-production",
+        "source:cambridge-popular-genres-rap"
+      ]
+    }
+  ],
+  "related_styles": [
+    "style_profile:funk",
+    "style_profile:blues"
+  ],
+  "counterexamples": [
+    "Rap and hip-hop are not exact synonyms.",
+    "Not every hip-hop track uses sampled material, a TR-808 or a conventional rap vocal."
+  ],
+  "contested_points": [
+    "The relationship between hip-hop music and the wider hip-hop culture should remain explicit.",
+    "Production characteristics differ strongly by era, region and subgenre."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:berklee-hiphop-production",
+      "supports": [
+        "tempo, instrumentation, rhythmic feel and sonic density",
+        "sampling and beatmaking"
+      ],
+      "locator": "Essential Features of Hip-Hop Production",
+      "access_note": null
+    },
+    {
+      "source_id": "source:cambridge-popular-genres-rap",
+      "supports": [
+        "DJ culture and breakbeat history"
+      ],
+      "locator": "Chapter 9 summary",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:sampling",
+      "notes": "Sampling is an important but not mandatory hip-hop production practice.",
+      "source_refs": [
+        "source:berklee-hiphop-production"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:groove",
+      "notes": "Beat feel and groove are important production dimensions.",
+      "source_refs": [
+        "source:berklee-hiphop-production"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent ethnomusicology/musicology expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

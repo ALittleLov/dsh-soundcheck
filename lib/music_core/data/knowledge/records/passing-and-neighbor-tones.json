@@ -1,0 +1,65 @@
+{
+  "id": "concept:passing-and-neighbor-tones",
+  "record_type": "concept",
+  "canonical_name": "经过音与邻音",
+  "aliases": [
+    "经过音",
+    "邻音",
+    "passing tone",
+    "neighbor tone",
+    "neighbour tone"
+  ],
+  "language": "zh",
+  "domains": [
+    "D03",
+    "D04",
+    "D05"
+  ],
+  "definition": "西方调性和声分析中，常见的经过音和完整邻音都以级进进入并级进离开。经过音沿同一方向连接两端的音。完整邻音先上行或下行一步，再反向回到原音。中间音通常不属于所在位置的基础和弦，须结合局部和声判断。",
+  "scope": {
+    "theory_systems": [
+      "西方调性和声"
+    ],
+    "contexts": [
+      "能跟踪同一声部的三音片段",
+      "常见的单个经过音和完整邻音"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "在同一声部核对书写音名、升降记号和八度，区分两次同向级进与离开后返回。",
+    "检查低音、其他声部与前后和声。中间音即使与低音协和，仍可能在基础和弦以外。"
+  ],
+  "verification_methods": [
+    "先列出支持两端音的局部和声解释，再检查中间时点是否换和弦及中间音的成员资格。若有几种合理解释，分别写明判断所依赖的和声。",
+    "只知道旋律时，可描述经过或邻接的轮廓，保留和弦外音判断。"
+  ],
+  "alternatives": [
+    "若中间位置有独立的和弦支持该音，按这层和声分析，它可以是和弦音。"
+  ],
+  "limits": [
+    "不凭三个音的走向自动判定和弦、和声功能或唯一分析。",
+    "此处只讨论常见三音写法，未覆盖不完整邻音、连续多个经过音及其他装饰音类型。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "三音关系与基础和弦，和弦外音相对低音可能协和或不协和",
+        "经过音同向级进与邻音反向级进的区别"
+      ],
+      "locator": "John Peterson, Embellishing Tones, Overview and Passing tones, neighbor tones, examples 2–4 and 13",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal source and scope check. The verification steps apply the textbook distinctions. They do not prescribe a unique harmonic reading or imply external expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

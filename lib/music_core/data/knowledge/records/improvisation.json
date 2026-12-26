@@ -1,0 +1,62 @@
+{
+  "id": "concept:improvisation",
+  "record_type": "concept",
+  "canonical_name": "Improvisation",
+  "aliases": [
+    "即兴",
+    "即兴演奏"
+  ],
+  "language": "en",
+  "domains": [
+    "D08",
+    "D11"
+  ],
+  "definition": "The creation and shaping of musical material during performance. Improvisation can operate within a melody, form, harmonic progression, rhythmic framework, ensemble convention or more open structure; it is not necessarily unprepared.",
+  "scope": {
+    "traditions": [
+      "Jazz and other improvisational traditions"
+    ],
+    "contexts": [
+      "performance",
+      "composition"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify which musical elements are being varied in real time.",
+    "Inspect the relation between improvised material and the underlying form or ensemble.",
+    "Distinguish improvisation from a composed but flexible passage."
+  ],
+  "verification_methods": [
+    "Use performance context, score/lead sheet and reliable recording evidence.",
+    "Historical or performer-specific claims require external sources."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Improvisation does not mean absence of structure or preparation.",
+    "Not every jazz performance contains extensive improvisation."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:carnegiehall-improvisation",
+      "supports": [
+        "real-time creation",
+        "improvised solos following form and harmonic changes"
+      ],
+      "locator": "Discovering Improvisation",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "source:slakh2100-redux",
+  "record_type": "source",
+  "canonical_name": "Slakh2100-redux",
+  "aliases": [
+    "Slakh Redux",
+    "Slakh2100"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D05",
+    "D06",
+    "D07",
+    "D09",
+    "D14"
+  ],
+  "definition": "Dataset source record for multi-instrument synthesized mixtures with aligned per-source audio stems and MIDI.",
+  "source_type": "dataset",
+  "title": "Slakh2100: The Synthesized Lakh Dataset (redux split)",
+  "creators": [
+    "Ethan Manilow",
+    "Gordon Wichern",
+    "Prem Seetharaman",
+    "Jonathan Le Roux"
+  ],
+  "publisher": "Mitsubishi Electric Research Laboratories / Northwestern University Interactive Audio Lab",
+  "publication_date": "2019-10-20",
+  "identifiers": [
+    "Zenodo record 4599666"
+  ],
+  "url": "https://zenodo.org/records/4599666",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "open_license",
+    "license": "CC BY 4.0",
+    "redistribution_note": "Attribution required. Record the redux split/version. Use only the exact per-stem MIDI/audio pairing documented by the dataset; do not assume all_src.mid is identical to the MIDI used to render each stem."
+  },
+  "reliability_notes": "Official project description identifies 2,100 automatically mixed tracks synthesized from aligned MIDI using 187 sample-based patches in 34 classes. The Zenodo redux release is 104.3 GB and moves duplicate-MIDI tracks to an omitted directory; the de-duplicated usable set is described as 1,710 tracks. Per-stem MIDI files under MIDI/SXX.mid are the files used to synthesize corresponding stems/SXX.flac; all_src.mid may not match the rendered per-stem MIDI after instrument-specific heuristics. Audio is synthesized and therefore suitable for exact part/timing structure checks, but not a direct substitute for natural instrument recordings or human performance.",
+  "locators": [
+    "Slakh2100-redux",
+    "TrackXXXXX/metadata.yaml",
+    "TrackXXXXX/MIDI/SXX.mid",
+    "TrackXXXXX/stems/SXX.flac",
+    "TrackXXXXX/mix.flac",
+    "omitted/ duplicate handling"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core external dataset metadata review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Official project page, support-code documentation and Zenodo metadata checked. No track-level case has yet been selected."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

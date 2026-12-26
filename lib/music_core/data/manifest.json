@@ -1,0 +1,21 @@
+{
+  "product": "music-core",
+  "version": "0.1.30-p43",
+  "distribution_version": "0.1.30a1",
+  "schema": {
+    "knowledge": "1.2",
+    "evidence_bundle": "1.2"
+  },
+  "components": {
+    "knowledge_pack": "0.1.19-p43-reviewed-coverage",
+    "runtime": "0.2.16-p43-optional-engine-note-import"
+  },
+  "host_adapters": {},
+  "external_dependencies": [],
+  "review_status_counts": {
+    "draft": 1,
+    "reviewed": 67
+  },
+  "source_record_count": 36,
+  "engine_note_import": true
+}

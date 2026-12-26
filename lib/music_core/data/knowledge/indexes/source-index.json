@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "id": "source:baylor-rhythm-syncopation",
+      "title": "The Rhythm and Meter Compendium — Chapter 8: Simple Meter—syncopation",
+      "source_type": "university_resource",
+      "url": "https://openbooks.library.baylor.edu/rhythm/chapter/8/",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:berklee-hiphop-production",
+      "title": "Essential Features of Hip-Hop Production",
+      "source_type": "institutional_resource",
+      "url": "https://www.berklee.edu/berklee-now/news/essential-features-of-hip-hop-production-tempo-instrumentation-rhythmic-feel-and-sonic-density",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:burgel-vocal-attention-2021",
+      "title": "Listening in the Mix: Lead Vocals Robustly Attract Auditory Attention in Popular Music",
+      "source_type": "journal_article",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744650/",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:cambridge-popular-genres-funk",
+      "title": "Popular Music Genres — Funk chapter summary",
+      "source_type": "book_chapter",
+      "url": "https://www.cambridge.org/core/books/popular-music-genres/8954EDBDDE6550E845DB5B3500B92D41/listing",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:cambridge-popular-genres-rap",
+      "title": "Popular Music Genres — Chapter 9: Rap: The Word, Rhythm and Rhyme",
+      "source_type": "book_chapter",
+      "url": "https://www.cambridge.org/core/books/popular-music-genres/8954EDBDDE6550E845DB5B3500B92D41/listing",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:cambridge-reggae-education",
+      "title": "Cambridge IGCSE Music 0978 Teachers’ Guide, World Focus 2021",
+      "source_type": "institutional_resource",
+      "url": "https://www.cambridgeinternational.org/Images/599248-2021-teachers-guide-to-set-works-and-the-world-focus.pdf#page=24",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:cambridge-temperley-syncopation",
+      "title": "The Origins of Syncopation in American Popular Music",
+      "source_type": "journal_article",
+      "url": "https://doi.org/10.1017/S0261143021000283",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:carnegiehall-african-origins",
+      "title": "Origins & Adaptations — Timeline of African American Music",
+      "source_type": "institutional_resource",
+      "url": "https://timeline.carnegiehall.org/stories/african-origins-and-adaptations-in-african-american-music",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:carnegiehall-improvisation",
+      "title": "Improvisation in Swing — The Orchestra Swings",
+      "source_type": "institutional_resource",
+      "url": "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/The-Orchestra-Swings/Improvisation-in-Swing",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:carnegiehall-swing",
+      "title": "What Is Swing? — The Orchestra Swings",
+      "source_type": "institutional_resource",
+      "url": "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/The-Orchestra-Swings/What-Is-Swing",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:gillick-groove-2019",
+      "title": "Learning to Groove with Inverse Sequence Transformations",
+      "source_type": "other",
+      "url": "https://proceedings.mlr.press/v97/gillick19a.html",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:groove-midi-dataset",
+      "title": "Groove MIDI Dataset",
+      "source_type": "dataset",
+      "url": "https://magenta.withgoogle.com/datasets/groove",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:grosz-et-al-edm-grammar-2025",
+      "title": "An outline of the narrative grammar of electronic dance music",
+      "source_type": "journal_article",
+      "url": "https://doi.org/10.1177/10298649251321709",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:grove-blues-wald",
+      "title": "Blues — Grove Music Online",
+      "source_type": "encyclopedia_entry",
+      "url": "https://doi.org/10.1093/gmo/9781561592630.article.A2223858",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:grove-brackett-funk",
+      "title": "Funk — Grove Music Online",
+      "source_type": "encyclopedia_entry",
+      "url": "https://doi.org/10.1093/gmo/9781561592630.article.46626",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:hutchinson-melodic-alteration",
+      "title": "Music Theory for the 21st-Century Classroom",
+      "source_type": "university_resource",
+      "url": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:hutchinson-non-chord-tones",
+      "title": "Music Theory for the 21st-Century Classroom — Chapter 10, Non-Chord Tones",
+      "source_type": "book_chapter",
+      "url": "https://musictheory.pugetsound.edu/mt21c/NonChordTones.html",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:jis-reggae",
+      "title": "Reggae",
+      "source_type": "institutional_resource",
+      "url": "https://jis.gov.jm/jamaica/reggae/",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:lattner-musical-relations-2017",
+      "title": "Learning Musical Relations using Gated Autoencoders",
+      "source_type": "other",
+      "url": "https://arxiv.org/abs/1708.05325",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:loc-blues",
+      "title": "Blues — Songs of America",
+      "source_type": "institutional_resource",
+      "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/blues/",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:loc-ragtime",
+      "title": "History of Ragtime — Library of Congress",
+      "source_type": "institutional_resource",
+      "url": "https://www.loc.gov/collections/ragtime/articles-and-essays/history-of-ragtime/",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:medleydb",
+      "title": "MedleyDB: A Multitrack Dataset for Annotation-Intensive MIR Research",
+      "source_type": "dataset",
+      "url": "https://steinhardt.nyu.edu/marl/research/resources/medleydb",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:musicxml4-ties",
+      "title": "MusicXML 4.0, tie and tied elements",
+      "source_type": "standard",
+      "url": "https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/tie/",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:necciari-masking-2016",
+      "title": "Auditory Time-Frequency Masking for Spectrally and Temporally Maximally-Compact Stimuli",
+      "source_type": "journal_article",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0166937",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:nist-sp811-level",
+      "title": "Guide for the Use of the International System of Units (SI), Chapter 8",
+      "source_type": "institutional_resource",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:open-music-theory-2e",
+      "title": "Open Music Theory 2e",
+      "source_type": "university_resource",
+      "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:oxford-auerbach-motives",
+      "title": "Musical Motives: A Theory and Method for Analyzing Shape in Music",
+      "source_type": "book",
+      "url": "https://doi.org/10.1093/oso/9780197526026.001.0001",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:oxford-yust-syncopation",
+      "title": "Organized Time: Rhythm, Tonality, and Form — Chapter 8: Syncopation",
+      "source_type": "book_chapter",
+      "url": "https://doi.org/10.1093/oso/9780190696481.003.0009",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:preservation-chicago-warehouse",
+      "title": "The Warehouse – Birthplace of House Music",
+      "source_type": "institutional_resource",
+      "url": "https://www.preservationchicago.org/wp-content/uploads/2025/04/Chicago-7-2023-FULL-FINAL-Book-12.30.23-.pdf#page=23",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:senn-groove-2018",
+      "title": "Groove in drum patterns as a function of both rhythmic properties and listeners’ attitudes",
+      "source_type": "journal_article",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199604",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:slakh2100-redux",
+      "title": "Slakh2100: The Synthesized Lakh Dataset (redux split)",
+      "source_type": "dataset",
+      "url": "https://zenodo.org/records/4599666",
+      "rights_status": "open_license",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:slakh2100-redux-hf-mirror",
+      "title": "MIMuT_Data_v2 dataset repository",
+      "source_type": "website",
+      "url": "https://huggingface.co/datasets/J1mmymm/MIMuT_Data_v2",
+      "rights_status": "unknown",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:tulane-funk",
+      "title": "Funk — Music Rising: The Musical Cultures of the Gulf South",
+      "source_type": "institutional_resource",
+      "url": "https://musicrising.tulane.edu/discover/themes/funk/",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:unesco-reggae",
+      "title": "Reggae music of Jamaica",
+      "source_type": "institutional_resource",
+      "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:wallentinsen-contour-2025",
+      "title": "Modeling and Perception of Melodic Contour Families",
+      "source_type": "journal_article",
+      "url": "https://doi.org/10.1525/mp.2025.2408517",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "source:wttw-chicago-house",
+      "title": "The Beat Goes On and On: Chicago House Music in the 80s",
+      "source_type": "institutional_resource",
+      "url": "https://www.wttw.com/remembering-chicago/beat-goes-and-chicago-house-music-80s",
+      "rights_status": "reference_only",
+      "review_status": "reviewed"
+    }
+  ]
+}

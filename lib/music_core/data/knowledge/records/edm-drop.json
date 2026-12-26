@@ -1,0 +1,98 @@
+{
+  "id": "concept:edm-drop",
+  "record_type": "concept",
+  "canonical_name": "EDM Drop",
+  "aliases": [
+    "EDM drop",
+    "电音 drop",
+    "电子舞曲高潮进入"
+  ],
+  "language": "en",
+  "domains": [
+    "D10"
+  ],
+  "definition": "A transition into a more intense passage in some electronic dance music, often re-establishing the main rhythmic arrangement.",
+  "scope": {
+    "styles": [
+      "electronic dance music"
+    ],
+    "contexts": [
+      "arrangement analysis",
+      "popular music analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Compare identifiable musical material and rhythmic support on both sides of the transition and the surrounding form."
+  ],
+  "verification_methods": [
+    "Inspect the surrounding passage by listening or using identified musical parts and section annotation."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "The label may denote a transition or a section in different analytical and everyday usage. An increase in mixed energy is not sufficient; not every EDM track uses a drop."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:grosz-et-al-edm-grammar-2025",
+      "supports": [
+        "EDM Drop as a genre-dependent formal concept"
+      ],
+      "locator": "Definitions of EDM segments",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:form",
+      "notes": "A contextual formal concept, not a universal template.",
+      "source_refs": [
+        "source:grosz-et-al-edm-grammar-2025"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:texture",
+      "notes": "Changes in layering may contribute to the function.",
+      "source_refs": [
+        "source:grosz-et-al-edm-grammar-2025"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Checked original article section defining EDM segments; no independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "contextual-edm-form-evidence",
+      "mapping_status": "prototype",
+      "purpose": "Compare identifiable musical material and rhythmic support on both sides of the transition and the surrounding form.",
+      "accepted_observation_types": [
+        "section_sequence",
+        "formal_event_map",
+        "motif_return_map"
+      ],
+      "required_target": "formal_structure",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "full_section",
+      "notes": "The label may denote a transition or a section in different analytical and everyday usage. An increase in mixed energy is not sufficient; not every EDM track uses a drop."
+    }
+  ]
+}

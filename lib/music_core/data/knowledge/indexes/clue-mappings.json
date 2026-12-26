@@ -1,0 +1,73 @@
+{
+  "status": "prototype",
+  "schema_version": "0.1",
+  "mappings": [
+    {
+      "knowledge_id": "concept:form",
+      "observation_types": [
+        "segment_energy_change",
+        "segment_onset_rate_change",
+        "acoustic_change_point"
+      ],
+      "use": "Locate contrasts and possible transitions to examine; distinguish observed acoustic contrast from musical form.",
+      "limitation": "Need recurring material, phrase or section role evidence to identify form."
+    },
+    {
+      "knowledge_id": "concept:texture",
+      "observation_types": [
+        "segment_energy_change",
+        "segment_onset_rate_change",
+        "band_energy_change"
+      ],
+      "use": "Locate changes worth examining for altered layering or arrangement.",
+      "limitation": "Cannot identify layer count, part identity, activity or foreground/background role from aggregate changes."
+    },
+    {
+      "knowledge_id": "concept:groove",
+      "observation_types": [
+        "segment_onset_rate_change"
+      ],
+      "use": "Locate changes in the overall rate of sound events for further rhythm investigation.",
+      "limitation": "Cannot establish groove, rhythmic interactions, tempo change or syncopation."
+    },
+    {
+      "knowledge_id": "concept:rhythm",
+      "observation_types": [
+        "segment_onset_rate_change",
+        "acoustic_change_point"
+      ],
+      "use": "Locate activity changes for examination of event placement.",
+      "limitation": "Cannot establish event timing, meter or rhythmic pattern from counts."
+    },
+    {
+      "knowledge_id": "concept:edm-breakdown",
+      "observation_types": [
+        "segment_energy_change",
+        "segment_onset_rate_change",
+        "acoustic_change_point"
+      ],
+      "use": "Compare actual part activity before and after the transition; check whether the underlying rhythmic framework changes.",
+      "limitation": "A reduction in mixed energy is not enough to identify a breakdown; removal of a kick or bass part is style-dependent."
+    },
+    {
+      "knowledge_id": "concept:edm-buildup",
+      "observation_types": [
+        "segment_energy_change",
+        "segment_onset_rate_change",
+        "acoustic_change_point"
+      ],
+      "use": "Inspect the evolution of layers, filter changes, timing and the following section rather than a single peak.",
+      "limitation": "A rise in energy is not a sufficient demonstration of buildup; not all styles use an explicit buildup."
+    },
+    {
+      "knowledge_id": "concept:edm-drop",
+      "observation_types": [
+        "segment_energy_change",
+        "segment_onset_rate_change",
+        "acoustic_change_point"
+      ],
+      "use": "Compare identifiable musical material and rhythmic support on both sides of the transition and the surrounding form.",
+      "limitation": "The label may denote a transition or a section in different analytical and everyday usage. An increase in mixed energy is not sufficient; not every EDM track uses a drop."
+    }
+  ]
+}

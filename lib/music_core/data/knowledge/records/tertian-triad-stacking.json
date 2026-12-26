@@ -1,0 +1,61 @@
+{
+  "id": "rule:tertian-triad-stacking",
+  "record_type": "rule",
+  "canonical_name": "Tertian Triad Construction",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D04"
+  ],
+  "definition": "In Western tertian harmony, a basic triad is formed by stacking two thirds above a root; the resulting interval qualities determine major, minor, diminished or augmented triad type.",
+  "scope": {
+    "theory_systems": [
+      "Western tertian harmony"
+    ],
+    "contexts": [
+      "chord construction",
+      "harmony analysis"
+    ]
+  },
+  "rule_kind": "structural_constraint",
+  "claim": "In Western tertian harmony, a basic triad is formed by stacking two thirds above a root; the resulting interval qualities determine major, minor, diminished or augmented triad type.",
+  "preconditions": [
+    "The analysis is using tertian chord construction.",
+    "Pitch spelling and chord context are available or explicitly assumed."
+  ],
+  "observation_cues": [
+    "Identify root and the two stacked thirds.",
+    "Check inversion separately from chord quality."
+  ],
+  "exceptions": [
+    "Quartal, secundal, cluster and other sonorities are not tertian triads."
+  ],
+  "alternatives": [],
+  "limits": [
+    "A triad's construction does not determine its harmonic function by itself."
+  ],
+  "verification_methods": [
+    "Use notation or sufficiently reliable pitch/rhythm evidence and state the theory system being applied."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "triads",
+        "triad quality and construction"
+      ],
+      "locator": "Chapter 1: Fundamentals",
+      "access_note": null
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; scope is explicitly limited to the named theory system. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

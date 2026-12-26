@@ -1,0 +1,49 @@
+{
+  "id": "source:gillick-groove-2019",
+  "record_type": "source",
+  "canonical_name": "Learning to Groove with Inverse Sequence Transformations",
+  "language": "en",
+  "domains": [
+    "D02",
+    "D08",
+    "D14"
+  ],
+  "definition": "原论文将相对于时值网格的带符号偏移和力度分开建模。论文将同格同类鼓压缩至最强一击，这里为查源保留每条起音。模型目标不能当听感定义。",
+  "source_type": "other",
+  "title": "Learning to Groove with Inverse Sequence Transformations",
+  "creators": [
+    "Jon Gillick",
+    "Adam Roberts",
+    "Jesse Engel",
+    "Douglas Eck",
+    "David Bamman"
+  ],
+  "publisher": "PMLR 97, ICML 2019, pp. 2269–2279",
+  "publication_date": "2019",
+  "identifiers": [
+    "pmlr-v97-gillick19a"
+  ],
+  "url": "https://proceedings.mlr.press/v97/gillick19a.html",
+  "accessed_at": "2026-12-13",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "仅收书目信息与定位，不附原文或插图。"
+  },
+  "reliability_notes": "原论文将相对于时值网格的带符号偏移和力度分开建模。论文将同格同类鼓压缩至最强一击，这里为查源保留每条起音。模型目标不能当听感定义。",
+  "locators": [
+    "§3, drum categories, 16th-note preprocessing and Offsets",
+    "Appendix B, drum mappings"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

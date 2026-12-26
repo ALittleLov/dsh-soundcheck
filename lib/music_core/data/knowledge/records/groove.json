@@ -1,0 +1,142 @@
+{
+  "id": "concept:groove",
+  "record_type": "concept",
+  "canonical_name": "Groove",
+  "aliases": [
+    "律动感",
+    "Groove"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D06",
+    "D11"
+  ],
+  "definition": "A recurring, embodied sense of rhythmic organization created through the interaction of pulse, timing, accents, articulation, repetition and relationships among parts. It is not reducible to a single tempo or onset-density value.",
+  "scope": {
+    "contexts": [
+      "listening analysis",
+      "performance",
+      "popular music"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Inspect repeated rhythmic patterns and their interaction.",
+    "Compare bass, drums and other parts where identities are supported.",
+    "Consider microtiming, articulation, accent and repetition together."
+  ],
+  "verification_methods": [
+    "Use enough temporal context to identify repetition and interaction.",
+    "Distinguish the whole-recording feel from a single isolated event."
+  ],
+  "common_misconceptions": [
+    "Groove is not synonymous with beat or tempo."
+  ],
+  "alternatives": [],
+  "limits": [
+    "A stable BPM does not prove a strong groove.",
+    "A groove can be created in many styles and is not unique to Funk or Jazz."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:tulane-funk",
+      "supports": [
+        "interlocking rhythmic foundation",
+        "regional funk groove practices"
+      ],
+      "locator": "Funk",
+      "access_note": null
+    },
+    {
+      "source_id": "source:carnegiehall-swing",
+      "supports": [
+        "rhythm section and swing feel"
+      ],
+      "locator": "What Is Swing?",
+      "access_note": null
+    },
+    {
+      "source_id": "source:berklee-hiphop-production",
+      "supports": [
+        "rhythmic feel and production dimensions"
+      ],
+      "locator": "Rhythmic Feel",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "style_profile:house",
+      "notes": "An example of a dance tradition where groove is prominent.",
+      "source_refs": [
+        "source:preservation-chicago-warehouse"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "style_profile:reggae",
+      "notes": "A different rhythmic tradition with complementary parts.",
+      "source_refs": [
+        "source:cambridge-reggae-education"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 4,
+  "updated_at": "2026-12-11",
+  "evidence_requirements": [
+    {
+      "requirement_id": "separate-rhythmic-part-events",
+      "mapping_status": "prototype",
+      "purpose": "Obtain event sequences for at least two identified rhythmic parts before describing their interaction.",
+      "accepted_observation_types": [
+        "part_event_sequence"
+      ],
+      "required_target": "multiple_rhythmic_parts",
+      "accepted_source_types": [
+        "symbolic_material",
+        "native_audio_perception",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "phrase"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "Separate part identity and event timing are inputs to a groove interpretation, not a groove verdict by themselves."
+    },
+    {
+      "requirement_id": "multi-layer-groove-organization",
+      "mapping_status": "prototype",
+      "purpose": "Inspect recurring interaction among rhythmic layers rather than inferring groove from tempo or onset density alone.",
+      "accepted_observation_types": [
+        "rhythmic_layer_interaction",
+        "interlocking_pattern",
+        "onset_coincidence_map"
+      ],
+      "required_target": "rhythmic_layer_relationship",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation",
+        "derived_relation"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "Inspect the temporal relation among identified rhythmic layers. Low-level onset coincidence is only one descriptive relation and does not by itself establish groove or interlocking."
+    }
+  ]
+}

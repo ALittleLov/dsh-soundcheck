@@ -1,0 +1,101 @@
+{
+  "id": "rule:disco-drum-pattern",
+  "record_type": "rule",
+  "canonical_name": "迪斯科常见的四踩与反拍组合",
+  "language": "zh",
+  "domains": [
+    "D02",
+    "D06",
+    "D11",
+    "D13"
+  ],
+  "definition": "在部分迪斯科和电子舞曲中，底鼓持续每拍，另一层在第二、四拍形成反拍重音。这组线索在不同风格间共享。",
+  "aliases": [
+    "迪斯科鼓型",
+    "迪斯科鼓点",
+    "disco beat",
+    "disco drum pattern"
+  ],
+  "rule_kind": "style_convention",
+  "claim": "四拍语境中，连续四分底鼓和二四拍反拍同时出现，符合一种常见迪斯科鼓型的骨架。仅凭骨架无法判定风格。",
+  "scope": {
+    "styles": [
+      "disco",
+      "electronic dance music"
+    ],
+    "contexts": [
+      "四拍流行音乐鼓层比较",
+      "局部编曲"
+    ]
+  },
+  "preconditions": [
+    "拍位、鼓件与观察范围可信。",
+    "比较有代表性的连续小节并保留加花、间断与力度。"
+  ],
+  "observation_cues": [
+    "分别检查四拍底鼓、二四拍军鼓或替代层和镲片细分。",
+    "先区分位置与强调。另比较其它击打及力度，MIDI velocity 只描述编码。"
+  ],
+  "verification_methods": [
+    "分别记录正拍覆盖、额外击打和例外位置。核查反拍是否由另一件乐器承担。",
+    "判断风格还要考察其他声部、录音和历史实践，另问听者自己的感觉。"
+  ],
+  "exceptions": [
+    "过门或局部删减可改变鼓型。缺少军鼓证据时不能排除拍手等其他层，也不能排除迪斯科。"
+  ],
+  "alternatives": [
+    "浩室等舞曲也可能采用同一组合。",
+    "四踩可与稀疏军鼓并存。"
+  ],
+  "limits": [
+    "典型组合不等于身份条件。来源研究的鼓型分类不能直接套给含大量加花的片段。",
+    "听者的熟悉度和偏好也与律动评分相关，不推算个人喜好或整曲听感。",
+    "反拍在流行音乐语境中指二、四拍的强调；不能与每拍之间的 offbeat 等同。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:senn-groove-2018",
+      "supports": [
+        "四拍底鼓和二四拍反拍组合与迪斯科有关联",
+        "综合型鼓点也用于电子舞曲"
+      ],
+      "locator": "Pattern categories, Figs 3–4, D2/B1 and D2/B1/P4",
+      "access_note": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199604"
+    },
+    {
+      "source_id": "source:senn-groove-2018",
+      "supports": [
+        "熟悉度和风格偏好与律动评分的关联及探索性限制"
+      ],
+      "locator": "Familiarity and style bias, Table 4, Fig 5C",
+      "access_note": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199604"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "按鼓件区分反拍、底鼓及镲片层"
+      ],
+      "locator": "Drumbeats, basic rock beat and alternatives",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/drumbeats/"
+    },
+    {
+      "source_id": "source:groove-midi-dataset",
+      "supports": [
+        "鼓件映射及风格标签的来源"
+      ],
+      "locator": "Drum Mapping, info.csv",
+      "access_note": "https://magenta.withgoogle.com/datasets/groove"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

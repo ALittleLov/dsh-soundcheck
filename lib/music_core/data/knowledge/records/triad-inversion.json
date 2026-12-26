@@ -1,0 +1,58 @@
+{
+  "id": "concept:triad-inversion",
+  "record_type": "concept",
+  "canonical_name": "三和弦转位",
+  "aliases": [
+    "三和弦的转位",
+    "原位三和弦",
+    "第一转位三和弦",
+    "第二转位三和弦",
+    "triad inversion",
+    "triadic inversion"
+  ],
+  "language": "zh",
+  "domains": [
+    "D04"
+  ],
+  "definition": "在西方三度叠置和声中，已认定的三和弦由根音作低音时为原位，三音作低音时为第一转位，五音作低音时为第二转位。转位不改变根音。",
+  "scope": {
+    "theory_systems": [
+      "西方三度叠置和声"
+    ],
+    "contexts": [
+      "可辨认三和弦及实际低音的多声部片段"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "按音名拼写辨明根音、三音、五音，再回到原有八度找最低音。声部交叉时不能只看声部名称。",
+    "同一三和弦保持低音不变，只调换上方和弦音的排列，转位不变。"
+  ],
+  "verification_methods": [
+    "例如升 C 大三和弦含 C♯、E♯、G♯。低音由 E♯ 换成 C♯，第一转位变为原位。核对上方声部后再判断和弦是否相同。"
+  ],
+  "limits": [
+    "若最低音可能是和弦外音，先查前后声部及和声。三和弦身份或低音不清时保留其他解释。",
+    "转位本身不决定和声功能或终止类别。此处不处理七和弦。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "低音与根音的区别，原位、第一转位、第二转位的低音成员"
+      ],
+      "locator": "LibreTexts 1.18, Inversion and Figured Bass, Triadic Inversion and Figures, examples 1–2, and Identifying Triads, example 9",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.18%3A_Inversion_and_Figured_Bass"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-15T00:00:00Z",
+    "notes": "Textbook definition checked. The C-sharp example and scope cautions apply the definition to the present score task. No independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-15"
+}

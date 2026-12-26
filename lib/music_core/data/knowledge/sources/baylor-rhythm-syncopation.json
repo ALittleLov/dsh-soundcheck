@@ -1,0 +1,39 @@
+{
+  "id": "source:baylor-rhythm-syncopation",
+  "record_type": "source",
+  "canonical_name": "The Rhythm and Meter Compendium — Chapter 8: Simple Meter—syncopation",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D14"
+  ],
+  "definition": "Bibliographic source record for an open university textbook chapter on syncopation.",
+  "source_type": "university_resource",
+  "title": "The Rhythm and Meter Compendium — Chapter 8: Simple Meter—syncopation",
+  "creators": [],
+  "publisher": "Baylor University Open Books",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://openbooks.library.baylor.edu/rhythm/chapter/8/",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; verify license before redistributing any text, score or media."
+  },
+  "reliability_notes": "University-hosted teaching resource explaining syncopation as emphasis of weaker metrical positions relative to stronger positions.",
+  "locators": [
+    "Chapter 8"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

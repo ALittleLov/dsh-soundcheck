@@ -1,0 +1,38 @@
+{
+  "id": "source:carnegiehall-swing",
+  "record_type": "source",
+  "canonical_name": "What Is Swing? — The Orchestra Swings",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for What Is Swing? — The Orchestra Swings.",
+  "source_type": "institutional_resource",
+  "title": "What Is Swing? — The Orchestra Swings",
+  "creators": [],
+  "publisher": "Carnegie Hall",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/The-Orchestra-Swings/What-Is-Swing",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Educational resource describing swing as a jazz style and rhythmic feel, with beats 2 and 4, unequal eighth-note feel, syncopation and walking bass; also notes that swing is not exclusive to jazz.",
+  "locators": [
+    "What Is Swing?"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

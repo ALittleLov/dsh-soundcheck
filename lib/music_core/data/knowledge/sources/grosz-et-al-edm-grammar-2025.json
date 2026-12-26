@@ -1,0 +1,48 @@
+{
+  "id": "source:grosz-et-al-edm-grammar-2025",
+  "record_type": "source",
+  "canonical_name": "An outline of the narrative grammar of electronic dance music",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Research article proposing a structural analysis of EDM segments.",
+  "source_type": "journal_article",
+  "title": "An outline of the narrative grammar of electronic dance music",
+  "creators": [
+    "Patrick Georg Grosz",
+    "Ragnhild Torvanger Solberg",
+    "Jonah Katz",
+    "Mai Ha Vu",
+    "Alexander Refsum Jensenius",
+    "Pritty Patel-Grosz"
+  ],
+  "publisher": "Musicae Scientiae / SAGE",
+  "publication_date": "2025",
+  "identifiers": [
+    "DOI:10.1177/10298649251321709"
+  ],
+  "url": "https://doi.org/10.1177/10298649251321709",
+  "accessed_at": "2026-12-11",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Bibliographic metadata and independently written summaries only; article not bundled."
+  },
+  "reliability_notes": "Peer-reviewed research proposing one model with genre-dependent variation, not a universal grammar.",
+  "locators": [
+    "Definitions of EDM segments",
+    "Significance of the breakdown–buildup–core tripartition"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Checked original article section defining EDM segments; no independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11"
+}

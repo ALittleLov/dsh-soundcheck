@@ -1,0 +1,39 @@
+{
+  "id": "source:carnegiehall-african-origins",
+  "record_type": "source",
+  "canonical_name": "Origins & Adaptations — Timeline of African American Music",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D12",
+    "D02"
+  ],
+  "definition": "Institutional source record on African and African-American musical practices and their historical adaptations.",
+  "source_type": "institutional_resource",
+  "title": "Origins & Adaptations — Timeline of African American Music",
+  "creators": [],
+  "publisher": "Carnegie Hall",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://timeline.carnegiehall.org/stories/african-origins-and-adaptations-in-african-american-music",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute full page content without permission."
+  },
+  "reliability_notes": "Institutional educational resource discussing rhythmic layering, call-and-response and historical adaptation in African-American music.",
+  "locators": [
+    "Origins & Adaptations"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the institutional page; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

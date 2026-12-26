@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "status": "prototype",
+  "entries": [
+    {
+      "phrase": "切分",
+      "record_id": "concept:syncopation"
+    },
+    {
+      "phrase": "重拍错开",
+      "record_id": "concept:syncopation"
+    },
+    {
+      "phrase": "拍子怎么分组",
+      "record_id": "concept:meter"
+    },
+    {
+      "phrase": "几个节奏同时",
+      "record_id": "concept:polyrhythm"
+    },
+    {
+      "phrase": "摇摆",
+      "record_id": "concept:swing"
+    },
+    {
+      "phrase": "律动",
+      "record_id": "concept:groove"
+    },
+    {
+      "phrase": "鼓和贝斯怎么配合",
+      "record_id": "concept:groove"
+    },
+    {
+      "phrase": "反复出现的短句",
+      "record_id": "concept:motif"
+    },
+    {
+      "phrase": "一直重复的音型",
+      "record_id": "concept:ostinato"
+    },
+    {
+      "phrase": "两个声部互相回答",
+      "record_id": "concept:call-and-response"
+    },
+    {
+      "phrase": "轮流接话",
+      "record_id": "concept:call-and-response"
+    },
+    {
+      "phrase": "声部怎么连接",
+      "record_id": "concept:voice-leading"
+    },
+    {
+      "phrase": "几条旋律同时",
+      "record_id": "concept:counterpoint"
+    },
+    {
+      "phrase": "伴奏层次",
+      "record_id": "concept:texture"
+    },
+    {
+      "phrase": "音乐层次",
+      "record_id": "concept:texture"
+    },
+    {
+      "phrase": "段落结构",
+      "record_id": "concept:form"
+    },
+    {
+      "phrase": "乐句",
+      "record_id": "concept:phrase"
+    },
+    {
+      "phrase": "和弦怎么走",
+      "record_id": "concept:harmonic-function"
+    },
+    {
+      "phrase": "和声功能",
+      "record_id": "concept:harmonic-function"
+    },
+    {
+      "phrase": "结束感",
+      "record_id": "concept:cadence"
+    },
+    {
+      "phrase": "转调",
+      "record_id": "concept:modulation"
+    },
+    {
+      "phrase": "采样",
+      "record_id": "concept:sampling"
+    },
+    {
+      "phrase": "蓝调音",
+      "record_id": "concept:blue-notes"
+    },
+    {
+      "phrase": "主歌副歌",
+      "record_id": "concept:form"
+    },
+    {
+      "phrase": "舞曲蓄势",
+      "record_id": "concept:edm-buildup"
+    },
+    {
+      "phrase": "舞曲间歇",
+      "record_id": "concept:edm-breakdown"
+    },
+    {
+      "phrase": "舞曲高潮进入",
+      "record_id": "concept:edm-drop"
+    },
+    {
+      "phrase": "节奏",
+      "record_id": "concept:rhythm"
+    },
+    {
+      "phrase": "和弦",
+      "record_id": "concept:chord"
+    },
+    {
+      "phrase": "音程",
+      "record_id": "concept:interval"
+    },
+    {
+      "phrase": "主歌",
+      "record_id": "concept:verse"
+    },
+    {
+      "phrase": "副歌",
+      "record_id": "concept:chorus"
+    },
+    {
+      "phrase": "预副歌",
+      "record_id": "concept:prechorus"
+    },
+    {
+      "phrase": "桥段",
+      "record_id": "concept:song-bridge"
+    },
+    {
+      "phrase": "反拍重音",
+      "record_id": "concept:backbeat"
+    },
+    {
+      "phrase": "四拍底鼓",
+      "record_id": "concept:four-on-the-floor"
+    },
+    {
+      "phrase": "每拍都有底鼓",
+      "record_id": "concept:four-on-the-floor"
+    },
+    {
+      "phrase": "和弦循环",
+      "record_id": "concept:harmonic-loop"
+    },
+    {
+      "phrase": "循环和弦",
+      "record_id": "concept:harmonic-loop"
+    },
+    {
+      "phrase": "调式和声",
+      "record_id": "concept:modal-harmony"
+    },
+    {
+      "phrase": "同一条旋律叠",
+      "record_id": "concept:doubling"
+    },
+    {
+      "phrase": "旋律加倍",
+      "record_id": "concept:doubling"
+    },
+    {
+      "phrase": "段落反差",
+      "record_id": "concept:formal-contrast"
+    },
+    {
+      "phrase": "雷鬼",
+      "record_id": "style_profile:reggae"
+    },
+    {
+      "phrase": "浩室",
+      "record_id": "style_profile:house"
+    },
+    {
+      "phrase": "house舞曲",
+      "record_id": "style_profile:house"
+    },
+    {
+      "phrase": "同向进行",
+      "record_id": "concept:contrapuntal-motion"
+    },
+    {
+      "phrase": "平行进行",
+      "record_id": "concept:contrapuntal-motion"
+    },
+    {
+      "phrase": "反向进行",
+      "record_id": "concept:contrapuntal-motion"
+    },
+    {
+      "phrase": "斜向进行",
+      "record_id": "concept:contrapuntal-motion"
+    },
+    {
+      "phrase": "熟悉度与律动",
+      "record_id": "concept:listener-groove-response"
+    },
+    {
+      "phrase": "风格偏好与律动",
+      "record_id": "concept:listener-groove-response"
+    },
+    {
+      "phrase": "同节奏织体",
+      "record_id": "concept:homorhythm"
+    },
+    {
+      "phrase": "齐节奏",
+      "record_id": "concept:homorhythm"
+    },
+    {
+      "phrase": "延音线",
+      "record_id": "concept:notated-tie"
+    },
+    {
+      "phrase": "同音连线",
+      "record_id": "concept:notated-tie"
+    },
+    {
+      "phrase": "迪斯科鼓型",
+      "record_id": "rule:disco-drum-pattern"
+    },
+    {
+      "phrase": "迪斯科鼓点",
+      "record_id": "rule:disco-drum-pattern"
+    },
+    {
+      "phrase": "鼓击微时值",
+      "record_id": "analysis_method:drum-microtiming"
+    },
+    {
+      "phrase": "鼓点偏移",
+      "record_id": "analysis_method:drum-microtiming"
+    }
+  ]
+}

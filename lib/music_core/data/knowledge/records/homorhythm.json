@@ -1,0 +1,67 @@
+{
+  "id": "concept:homorhythm",
+  "record_type": "concept",
+  "canonical_name": "同节奏写法",
+  "language": "zh",
+  "domains": [
+    "D02",
+    "D05",
+    "D06"
+  ],
+  "definition": "在声明的多声部片段里，多条线以完全相同或高度相似的节奏推进，可以同时唱不同音。OMT 将同节奏视为主调织体的一种写法；局部节奏关系并不等于整部作品的织体分类。严格逐次对齐与总体相近是两种不同精度。",
+  "aliases": [
+    "同节奏",
+    "同节奏织体",
+    "齐节奏",
+    "homorhythm",
+    "homorhythmic texture"
+  ],
+  "scope": {
+    "contexts": [
+      "多声部记谱",
+      "合唱排练",
+      "织体分析"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "同一时间轴上比较各声部起音、保持、收音和休止。",
+    "对齐处再看音程与线条是否相同。相同的起音分布可以承载不同和声声部。",
+    "Rhythmic unison is the strict case of aligned rhythms; near-alignment can also characterize a homorhythmic passage. Different pitches may be present."
+  ],
+  "verification_methods": [
+    "取明示的分部和小节，统一时值，合并有效延音线，分声部列出开始位置、持续与空隙。",
+    "指出例外在哪一条线上、其余声部当时在做什么，并分别报告严格相同和大体相近。"
+  ],
+  "alternatives": [
+    "同向或平行运动",
+    "同度或八度加倍",
+    "独立线条偶然一齐起音"
+  ],
+  "limits": [
+    "齐起一次或总起音数相同不足以证明同节奏。",
+    "本概念不规定相似度阈值。零星分叉值得单列，不能单凭一处例外裁定整曲织体、旋律主次或声部听感。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "多声部节奏可以完全一致或高度相似",
+        "旋律和和声共同推进的例子"
+      ],
+      "locator": "1.20 Texture, Homophony → Homorhythm, Example 5",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.20%3A_Texture"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal candidate",
+      "P25 independent internal source review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Internal review checked primary source and relevant scope/limits. Internal approval of knowledge content only; not independent musicologist review or host capability sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

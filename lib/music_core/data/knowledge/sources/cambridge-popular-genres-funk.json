@@ -1,0 +1,42 @@
+{
+  "id": "source:cambridge-popular-genres-funk",
+  "record_type": "source",
+  "canonical_name": "Popular Music Genres — Funk chapter summary",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Popular Music Genres — Funk chapter summary.",
+  "source_type": "book_chapter",
+  "title": "Popular Music Genres — Funk chapter summary",
+  "creators": [
+    "Stuart Borthwick",
+    "Ron Moy"
+  ],
+  "publisher": "Edinburgh University Press",
+  "publication_date": "2020-07-23",
+  "identifiers": [],
+  "url": "https://www.cambridge.org/core/books/popular-music-genres/8954EDBDDE6550E845DB5B3500B92D41/listing",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute underlying full text unless separately licensed."
+  },
+  "reliability_notes": "Academic book chapter by Stuart Borthwick and Ron Moy, published by Edinburgh University Press. The Cambridge Core page provides the chapter summary; full chapter access may be restricted.",
+  "locators": [
+    "Chapter 2: Funk: the Breakbeat Starts Here",
+    "Popular Music Genres, pp. 23–41"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "concept:listener-groove-response",
+  "record_type": "concept",
+  "canonical_name": "Listener Groove Response and Familiarity",
+  "aliases": [
+    "律动感因人而异",
+    "熟悉度与律动",
+    "风格偏好与律动",
+    "listener groove response",
+    "groove familiarity",
+    "style preference groove"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D13"
+  ],
+  "definition": "A listener’s experienced groove is distinct from the structural rhythmic pattern itself. In a study of reconstructed Western popular drum patterns, perceived familiarity and a preference for the style attributed to a stimulus were positively associated with groove ratings. The reported associations concern the sampled participants and stimuli, not a law of individual listening.",
+  "scope": {
+    "contexts": [
+      "listening discussion",
+      "Western popular music rhythm",
+      "music psychology"
+    ],
+    "traditions": [
+      "Western popular music"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Keep the listener’s reported response separate from measured pulse, density, syncopation and layer relationships.",
+    "Two listeners may react differently to the same drum pattern; ask about the particular passage and personal associations when relevant.",
+    "Independent musical observations can be offered without pretending to know the listener’s feeling."
+  ],
+  "verification_methods": [
+    "Use actual listener reports for a particular listener. Use rhythmic material and sufficient source scope for claims about musical organization.",
+    "Research on reconstructed drum stimuli supports a limited association, not the prediction of feelings from MIDI or a single sonic feature."
+  ],
+  "common_misconceptions": [
+    "More syncopation or more attacks always means a stronger groove.",
+    "A subjective feeling can be established by a MIDI statistic or a genre label alone."
+  ],
+  "alternatives": [
+    "Distinguish a structural description of the rhythm from an exploratory subjective impression."
+  ],
+  "limits": [
+    "No inference about any individual’s preferences without their input.",
+    "The study is exploratory, focuses on reconstructed drum patterns and a specific participant population; it does not establish causal effects, universal tastes or the feel of an original complete song."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:senn-groove-2018",
+      "supports": [
+        "reported associations of familiarity, style preference and groove ratings; studied stimuli and sample limitations"
+      ],
+      "locator": "Results: Familiarity and style bias; Discussion",
+      "access_note": "https://doi.org/10.1371/journal.pone.0199604 (2026-12-13 checked)"
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:groove",
+      "notes": "Separates perceived groove from structural rhythmic evidence.",
+      "source_refs": [
+        "source:senn-groove-2018"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "P25 internal source and case review"
+    ],
+    "reviewed_at": "2026-12-13T00:00:00Z",
+    "notes": "Article results and discussion checked; internal review, not independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-13"
+}

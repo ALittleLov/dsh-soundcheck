@@ -1,0 +1,77 @@
+{
+  "id": "concept:motif",
+  "record_type": "concept",
+  "canonical_name": "Motif",
+  "aliases": [
+    "Motive",
+    "动机",
+    "音乐动机"
+  ],
+  "language": "en",
+  "domains": [
+    "D03",
+    "D10",
+    "D14"
+  ],
+  "definition": "A recognizable musical idea or shape that recurs or is developed. In many analytical approaches, pitch and rhythm profiles are central identity cues; in more complex polyphonic cases, counterpoint, harmony, texture and articulation may also contribute.",
+  "scope": {
+    "traditions": [
+      "Analytical traditions that use motivic analysis"
+    ],
+    "theory_systems": [
+      "Western art-music analysis"
+    ],
+    "contexts": [
+      "Melodic analysis",
+      "Thematic development",
+      "Listening analysis"
+    ]
+  },
+  "concept_kind": "musical-structure-concept",
+  "observation_cues": [
+    "Compare pitch intervals or contour, rhythm, duration and phrase shape.",
+    "Check which features remain invariant and which are transformed.",
+    "Compare the material's position and function in its surrounding context.",
+    "For polyphonic material, inspect relationships among lines and other musical dimensions when reliable part information exists."
+  ],
+  "verification_methods": [
+    "Use score or event-level material with clear time or measure locations.",
+    "Describe the specific invariant and transformation rather than relying on a vague similarity score.",
+    "Compare against plausible common-pattern coincidences and alternative segmentations."
+  ],
+  "common_misconceptions": [
+    "A short pitch coincidence alone does not prove a meaningful recurring motif.",
+    "A repeated contour is not necessarily the same motif if rhythm, interval content or context differs materially.",
+    "A motif label does not by itself establish a section function or composer's intention."
+  ],
+  "alternatives": [
+    "The passages may share a generic scale fragment or rhythmic formula rather than a specific motif.",
+    "The similarity may be local and incidental rather than structurally significant."
+  ],
+  "limits": [
+    "Motif boundaries and identity can be analytically contested.",
+    "Mixed-audio pitch tracks may not identify the intended melodic line.",
+    "The importance of a recurrence depends on musical context, not only local similarity."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:oxford-auerbach-motives",
+      "supports": [
+        "motivic analysis using pitch and rhythm profiles",
+        "polyphonic motives involving multiple musical dimensions"
+      ],
+      "locator": "Book abstract",
+      "access_note": "Abstract-level access in this research pass."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Cross-checked against the Oxford Academic book abstract; detailed application and boundaries remain context-dependent. Not an independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "concept:auditory-masking",
+  "record_type": "concept",
+  "canonical_name": "听觉掩蔽",
+  "aliases": [
+    "同时掩蔽",
+    "听觉掩蔽效应",
+    "auditory masking",
+    "simultaneous masking"
+  ],
+  "language": "zh",
+  "domains": [
+    "D06",
+    "D09",
+    "D13",
+    "D14"
+  ],
+  "definition": "另一声音使听者更难察觉目标声音，这种现象称为听觉掩蔽。两种声音在时间上重叠时，可能发生同时掩蔽。量化掩蔽量时，比较同一听者在有、无掩蔽声两种条件下检测目标所需的阈值，取两阈值的分贝差。",
+  "scope": {
+    "contexts": [
+      "同一乐段内辨认指定声源",
+      "配器与混音试听"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "单独能听到某件乐器，合奏中却难以辨认，可以检查它和其他乐器在哪些时刻、频带重叠。单靠重叠无法确认听觉效应。",
+    "听者能否察觉人声、能否听清歌词、分离器能否还原那条录音，是三个不同的问题。"
+  ],
+  "verification_methods": [
+    "固定目标轨、时段、监听电平和播放位置，交替试听原版与只降低一条竞争声部的版本。先记录能否辨认目标，再单独核对听清了哪些字。若要测阈值，还需在两种条件中分别改变目标水平，重复检测。",
+    "若要突出旋律，可试让伴奏换音区、改变音色或减少同时起音。例如将一次密集的填句挪到主旋律停顿处。每次只改一处，比较改动前后。"
+  ],
+  "limits": [
+    "听者判断可能随提示顺序和注意对象改变。多轨流行音乐的短片段听辨实验不能确定某次演出的具体原因。",
+    "电平表读数、分离器漏报或减弱伴奏后估计恢复，都不能代替听者检测。没有原轨时还要保留声源缺失、录音处理和分离错误等解释。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:necciari-masking-2016",
+      "supports": [
+        "掩蔽的听觉定义、同时掩蔽的时间关系和阈值差"
+      ],
+      "locator": "Introduction, definitions of auditory masking, threshold differences and simultaneous presentation",
+      "access_note": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0166937"
+    },
+    {
+      "source_id": "source:burgel-vocal-attention-2021",
+      "supports": [
+        "两秒流行音乐多轨片段中，检测指定声源的表现与声源类别、提示次序和声学处理有关"
+      ],
+      "locator": "Abstract, Experiments 1–3",
+      "access_note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744650/"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "主体旋律与伴奏在音色、音区和节奏活动上的对比"
+      ],
+      "locator": "Mark Gotham, Core Principles of Orchestration, Melody and accompaniment",
+      "access_note": "https://viva.pressbooks.pub/openmusictheory/chapter/core-principles-of-orchestration/"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "The rehearsal and mix comparisons are applications, not experimental findings or an automatic diagnosis. Internal source review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "concept:sampling",
+  "record_type": "concept",
+  "canonical_name": "Sampling",
+  "aliases": [
+    "采样",
+    "音乐采样",
+    "hip hop sampling",
+    "hip-hop sampling",
+    "sample-based production",
+    "audio sampling"
+  ],
+  "language": "en",
+  "domains": [
+    "D07",
+    "D09",
+    "D11"
+  ],
+  "definition": "The reuse of recorded sound material as a source for a new musical context. Sampling may involve editing, looping, chopping, pitch/time transformation, layering or recontextualization; it is both a production technique and, in some styles, a compositional practice.",
+  "scope": {
+    "contexts": [
+      "record production",
+      "hip-hop",
+      "electronic music"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify whether a sound is a recording-derived source or a newly performed/synthesized part only when evidence supports it.",
+    "Inspect repetition, edits, pitch/time changes and arrangement context.",
+    "Distinguish sampling from ordinary repetition or live quotation."
+  ],
+  "verification_methods": [
+    "Use production credits, stems, source comparisons or documented production notes when available.",
+    "Do not infer a specific sample source from resemblance alone."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Sampling is not exclusive to hip-hop.",
+    "A loop or repeated phrase is not necessarily a sample."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:berklee-hiphop-production",
+      "supports": [
+        "sampling and beatmaking",
+        "sample-based production"
+      ],
+      "locator": "Instrumentation",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-06"
+}

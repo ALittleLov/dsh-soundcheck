@@ -1,0 +1,48 @@
+{
+  "id": "source:necciari-masking-2016",
+  "record_type": "source",
+  "canonical_name": "Auditory Time-Frequency Masking for Spectrally and Temporally Maximally-Compact Stimuli",
+  "language": "en",
+  "domains": [
+    "D13",
+    "D14"
+  ],
+  "definition": "引言界定听觉掩蔽和检测阈值差。研究使用短时高斯包络正弦刺激，不能把实验数值移用于歌曲。",
+  "source_type": "journal_article",
+  "title": "Auditory Time-Frequency Masking for Spectrally and Temporally Maximally-Compact Stimuli",
+  "creators": [
+    "Thibaud Necciari",
+    "Bernhard Laback",
+    "Sophie Savel",
+    "Sølvi Ystad",
+    "Peter Balazs",
+    "Sabine Meunier",
+    "Richard Kronland-Martinet"
+  ],
+  "publisher": "PLOS ONE 11(11), e0166937",
+  "publication_date": "2016-11-22",
+  "identifiers": [
+    "doi:10.1371/journal.pone.0166937"
+  ],
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0166937",
+  "accessed_at": "2026-12-14",
+  "rights": {
+    "status": "open_license",
+    "license": "CC BY (article copyright notice)",
+    "redistribution_note": "仅录入书目、定位和适用范围。"
+  },
+  "reliability_notes": "引言界定听觉掩蔽和检测阈值差。研究使用短时高斯包络正弦刺激，不能把实验数值移用于歌曲。",
+  "locators": [
+    "Introduction, definitions of auditory masking, threshold differences and simultaneous presentation"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Checked the cited passage and scope. Internal source review only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

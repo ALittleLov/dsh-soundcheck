@@ -1,0 +1,104 @@
+{
+  "id": "concept:blue-notes",
+  "record_type": "concept",
+  "canonical_name": "Blue Notes",
+  "aliases": [
+    "蓝调音",
+    "蓝调音高",
+    "pitch bends",
+    "pitch slides",
+    "expressive pitch inflection",
+    "blue-note inflection"
+  ],
+  "language": "en",
+  "domains": [
+    "D03",
+    "D04",
+    "D11"
+  ],
+  "definition": "Expressively inflected pitches associated with blues-derived musical practices. Their intonation and function can vary by performer, instrument, phrase and tradition; they should not be reduced to a single fixed equal-tempered lowering.",
+  "scope": {
+    "traditions": [
+      "African-American blues traditions"
+    ],
+    "contexts": [
+      "melody",
+      "improvisation",
+      "vocal/instrumental performance"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Listen for pitch inflection, bends, slides and expressive placement.",
+    "Compare melody with harmonic context and performance practice.",
+    "Distinguish notated pitch from performed intonation."
+  ],
+  "verification_methods": [
+    "Use high-quality audio or notation plus performance context.",
+    "Do not rely solely on a coarse pitch tracker."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "Blue notes are not always exactly a fixed semitone below a major-scale degree.",
+    "Blues can use many pitch and harmonic practices beyond a single blues scale."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:grove-blues-wald",
+      "supports": [
+        "blues definitions and West African tonal/rhythmic practices"
+      ],
+      "locator": "Definition",
+      "access_note": null
+    },
+    {
+      "source_id": "source:loc-blues",
+      "supports": [
+        "blues history and stylistic context"
+      ],
+      "locator": "Blues",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 4,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "pitch-inflection-in-melodic-line",
+      "purpose": "Check whether the melodic line contains expressive pitch inflection associated with blue-note practice.",
+      "accepted_observation_types": [
+        "pitch_inflection",
+        "pitch_bend",
+        "blue_note_event"
+      ],
+      "required_target": "melodic_line",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "frame",
+        "event"
+      ],
+      "coverage_requirement": "complete_phrase",
+      "notes": "A phrase-level claim needs enough melodic context. A coarse pitch estimate alone may not distinguish expressive inflection from tuning, vibrato or tracking error.",
+      "not_sufficient_observation_types": [
+        "rms_frame",
+        "spectral_centroid",
+        "global_tempo"
+      ],
+      "mapping_status": "prototype"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "source:grove-brackett-funk",
+  "record_type": "source",
+  "canonical_name": "Funk — Grove Music Online",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Funk — Grove Music Online.",
+  "source_type": "encyclopedia_entry",
+  "title": "Funk — Grove Music Online",
+  "creators": [
+    "David Brackett"
+  ],
+  "publisher": "Oxford University Press",
+  "publication_date": "2001-01-20",
+  "identifiers": [
+    "DOI:10.1093/gmo/9781561592630.article.46626"
+  ],
+  "url": "https://doi.org/10.1093/gmo/9781561592630.article.46626",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute underlying full text unless separately licensed."
+  },
+  "reliability_notes": "Music encyclopedia entry describing funk as an African-American popular music style with syncopated interlocking rhythms, bass emphasis, vamps and soul-derived vocal style. Full text/edition details require verification.",
+  "locators": [
+    "Funk"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

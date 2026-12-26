@@ -1,0 +1,38 @@
+{
+  "id": "source:cambridge-reggae-education",
+  "record_type": "source",
+  "canonical_name": "Cambridge IGCSE Music 0978 Teachers’ Guide, World Focus 2021",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source for Cambridge IGCSE Music 0978 Teachers’ Guide, World Focus 2021.",
+  "source_type": "institutional_resource",
+  "title": "Cambridge IGCSE Music 0978 Teachers’ Guide, World Focus 2021",
+  "creators": [],
+  "publisher": "Cambridge Assessment International Education",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://www.cambridgeinternational.org/Images/599248-2021-teachers-guide-to-set-works-and-the-world-focus.pdf#page=24",
+  "accessed_at": "2026-12-11",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Educational guide to specific reggae practices; one-drop lineage scoped to the period.",
+  "locators": [
+    "Reggae section, p.24"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-11T00:00:00Z",
+    "notes": "Source locator checked; original analytical synthesis, not independent expert approval."
+  },
+  "version": 1,
+  "updated_at": "2026-12-11"
+}

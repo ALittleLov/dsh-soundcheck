@@ -1,0 +1,42 @@
+{
+  "id": "source:hutchinson-melodic-alteration",
+  "record_type": "source",
+  "canonical_name": "Music Theory for the 21st-Century Classroom",
+  "language": "en",
+  "domains": [
+    "D02",
+    "D03"
+  ],
+  "definition": "第 11 章介绍动机写作，区分典型的时值加倍、减半与局部节奏变化。",
+  "source_type": "university_resource",
+  "title": "Music Theory for the 21st-Century Classroom",
+  "creators": [
+    "Robert Hutchinson"
+  ],
+  "publisher": "University of Puget Sound",
+  "publication_date": "2026-03-30",
+  "identifiers": [],
+  "url": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+  "accessed_at": "2026-12-14",
+  "rights": {
+    "status": "open_license",
+    "license": "GFDL-1.2-or-later",
+    "redistribution_note": "仅收录书目、定位和原创分析。未收录原文、原谱例或音频。"
+  },
+  "reliability_notes": "采用在线教材扉页日期。版权页标示 2017 年，正文许可见 Colophon。这里只采用旋律分析的教学用法，缩小亦有较宽用法，不能由此推导实录容差。",
+  "locators": [
+    "11.2.3 Augmentation and Diminution, Figures 11.2.5 and 11.2.6",
+    "11.2.4 Rhythmic Change",
+    "Front Matter and Colophon"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "Verified the online title page, colophon and sections 11.2.3–4. Textbook usage scoped to melodic alteration, with no generalization to other senses of diminution."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

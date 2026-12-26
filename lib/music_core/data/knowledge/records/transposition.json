@@ -1,0 +1,64 @@
+{
+  "id": "concept:transposition",
+  "record_type": "concept",
+  "canonical_name": "旋律移调",
+  "aliases": [
+    "严格移调",
+    "调内移位",
+    "transposition",
+    "chromatic transposition",
+    "diatonic transposition"
+  ],
+  "language": "zh",
+  "domains": [
+    "D01",
+    "D03"
+  ],
+  "definition": "比较旋律片段时，严格按半音移调让每个音都移动相同的有向半音数。调内移位则在指定音阶中让各音移动相同的步数，实际半音数可能不同。",
+  "scope": {
+    "contexts": [
+      "十二平均律音高比较",
+      "给定自然音阶的旋律改写",
+      "符号音乐分析"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "先核对声部、起点和对应顺序，保持八度位置。比较前后两行音高时，逐对记录升降的半音数。各项都相等才支持整段固定移位，零表示音高原样保留。",
+    "在 F 大调中，G4–A4–B♭4 各升一个音阶步得到 A4–B♭4–C5，逐音升了 2、1、2 个半音。若全部升两个半音，中间音应为 B4。",
+    "沿用上例，各音的起点和时值不变，把每个音都降低小三度，得到 E4–F♯4–G4。三对音的差都是负三个半音，符合严格移调。"
+  ],
+  "verification_methods": [
+    "查调内移位需先给出音阶及对应级数。若有调外音，先说明如何处理。仅凭移动距离不等，无法反推所用音阶。",
+    "演奏频率归入半音格时，说明调音基准，核对偏格较大的音。再分别检查起音间隔、时值及后续材料。",
+    "A fixed semitone shift preserves the directed pitch intervals within the line. Compare timing separately. Two passages can have the same rhythm and different pitch transformations."
+  ],
+  "common_misconceptions": [
+    "两段旋律即使转向相同，跳进幅度也可能改变。对齐后只有个别位置破例，应标出改写音。"
+  ],
+  "limits": [
+    "这里比较音高关系。不能据此确定节奏也照搬、同一动机成立、整段转调或演奏者意图。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:lattner-musical-relations-2017",
+      "supports": [
+        "固定半音差与固定音阶步数的区别",
+        "调内移位可能改变音程，零半音位移表示原音高重复"
+      ],
+      "locator": "4.1 Data, p. 8, Chromatic Transposition (TransC) and Diatonic Transposition (TransD)",
+      "access_note": "https://arxiv.org/pdf/1708.05325#page=8"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review",
+      "Music Core internal P43 source check"
+    ],
+    "reviewed_at": "2026-12-16T00:00:00+08:00",
+    "notes": "Internal check of the TransC and TransD definitions. The F major example and its descending variant are original applications. No independent musicologist sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-16"
+}

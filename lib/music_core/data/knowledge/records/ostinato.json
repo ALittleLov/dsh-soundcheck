@@ -1,0 +1,85 @@
+{
+  "id": "concept:ostinato",
+  "record_type": "concept",
+  "canonical_name": "Ostinato",
+  "aliases": [
+    "固定音型",
+    "持续反复音型"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D03",
+    "D06",
+    "D10"
+  ],
+  "definition": "A recurring musical pattern, often melodic or rhythmic, that persists through a passage or larger span. An ostinato may repeat exactly or undergo limited variation.",
+  "scope": {
+    "contexts": [
+      "composition",
+      "form",
+      "arrangement"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Identify the recurring pattern and its stable features.",
+    "Track whether other layers change over the ostinato.",
+    "Distinguish an ostinato from a one-time repeated phrase."
+  ],
+  "verification_methods": [
+    "Compare repeated occurrences across a sufficiently long span.",
+    "Use notation or time-aligned events when exact identity matters."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "An ostinato need not be in the bass.",
+    "Repeated harmony alone may not establish a specific ostinato pattern."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "ground bass and repeated formal materials"
+      ],
+      "locator": "Chapter 2: Counterpoint and Galant Schemas; Chapter 3: Form",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 2,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "recurring-pattern-identity",
+      "mapping_status": "prototype",
+      "purpose": "Compare repeated occurrences and identify which features remain stable or vary.",
+      "accepted_observation_types": [
+        "repeated_pattern_alignment",
+        "pattern_occurrences"
+      ],
+      "required_target": "musical_pattern",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "event",
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "multiple_measures",
+      "notes": "A recurring harmonic cycle is not automatically a specific melodic or rhythmic ostinato."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "style_profile:blues",
+  "record_type": "style_profile",
+  "canonical_name": "Blues",
+  "aliases": [
+    "布鲁斯",
+    "蓝调"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D03",
+    "D04",
+    "D08",
+    "D11",
+    "D12"
+  ],
+  "definition": "A secular African-American musical tradition with roots in Southern U.S. folk forms. Blues has influenced jazz, rhythm and blues, rock and other popular styles; its forms and meanings have changed across periods and communities.",
+  "scope": {
+    "traditions": [],
+    "contexts": [
+      "style analysis"
+    ]
+  },
+  "historical_context": "Blues emerged from African-American musical practices in the Southern United States and developed through changing performance, recording, regional and commercial contexts. It became an important source for multiple later popular music traditions.",
+  "identity_traits": [
+    {
+      "trait_id": "blues:expressive-pitch",
+      "name": "Expressive pitch inflection and blues-derived melodic language",
+      "dimension": "melody",
+      "status": "identity",
+      "description": "Pitch inflection, bends, slides and expressive melodic phrasing are central to many blues practices.",
+      "scope": "Varies by instrument, vocalist, region and period.",
+      "observation_cues": [
+        "Bent or flexible pitch",
+        "Call-and-response phrases",
+        "Melodic use of blue-note vocabulary"
+      ],
+      "evidence_requirements": [
+        "Performance audio, notation plus performance context"
+      ],
+      "exceptions": [
+        "Blue notes are not a fixed equal-tempered interval in every performance."
+      ],
+      "source_refs": [
+        "source:grove-blues-wald",
+        "source:loc-blues"
+      ]
+    },
+    {
+      "trait_id": "blues:repeating-harmonic-forms",
+      "name": "Recurring harmonic forms, including 12-bar patterns",
+      "dimension": "harmony",
+      "status": "prevalent",
+      "description": "Twelve-bar blues is a widely recognized and influential form, alongside 8-bar, 16-bar and other structures.",
+      "scope": "Common in many blues practices; not a universal requirement.",
+      "observation_cues": [
+        "Repeated harmonic cycle",
+        "Phrase lengths and turnaround patterns"
+      ],
+      "evidence_requirements": [
+        "Full phrase/section context and chord evidence"
+      ],
+      "exceptions": [
+        "Many blues songs do not follow a standard 12-bar scheme."
+      ],
+      "source_refs": [
+        "source:grove-blues-wald",
+        "source:open-music-theory-2e"
+      ]
+    },
+    {
+      "trait_id": "blues:call-response",
+      "name": "Call-and-response and vocal/instrumental exchange",
+      "dimension": "texture",
+      "status": "prevalent",
+      "description": "Many blues performances use exchanges between voice and instrument, singer and group, or musical phrases.",
+      "scope": "Common but not mandatory in every blues recording.",
+      "observation_cues": [
+        "Alternating vocal and instrumental phrases",
+        "Response figures following a sung line"
+      ],
+      "evidence_requirements": [
+        "Time-aligned performance evidence"
+      ],
+      "exceptions": [
+        "Call-and-response occurs in many other musical traditions."
+      ],
+      "source_refs": [
+        "source:loc-blues",
+        "source:open-music-theory-2e"
+      ]
+    }
+  ],
+  "related_styles": [
+    "style_profile:jazz",
+    "style_profile:funk"
+  ],
+  "counterexamples": [
+    "A sad lyric or minor-key sound alone does not establish blues.",
+    "Not all blues uses 12-bar form; not all blues is slow or sorrowful."
+  ],
+  "contested_points": [
+    "The boundaries between blues, country blues, urban blues, rhythm and blues, blues rock and related styles shift historically."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:loc-blues",
+      "supports": [
+        "African-American secular genre and Southern roots",
+        "broad influence and varied themes"
+      ],
+      "locator": "Blues",
+      "access_note": null
+    },
+    {
+      "source_id": "source:grove-blues-wald",
+      "supports": [
+        "multiple definitions",
+        "12-bar and other blues forms",
+        "historical development"
+      ],
+      "locator": "Definition",
+      "access_note": null
+    }
+  ],
+  "relations": [
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:blue-notes",
+      "notes": "Blue-note inflection is a central part of many blues practices.",
+      "source_refs": [
+        "source:grove-blues-wald"
+      ]
+    },
+    {
+      "relation_type": "related_to",
+      "target_id": "concept:call-and-response",
+      "notes": "Call-and-response is a common blues performance practice but not unique to blues.",
+      "source_refs": [
+        "source:loc-blues"
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent ethnomusicology/musicology expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

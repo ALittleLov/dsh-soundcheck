@@ -1,0 +1,69 @@
+name: Soundcheck 1.1.0
+on:
+  push:
+    branches: [main]
+    paths: ['releases/v1.1.0.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: soundcheck-v1.1.0
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'ALittleLov/dsh-soundcheck' && github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - name: Preserve tracked file bytes
+        shell: bash
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Check package and run host integration
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check client.js
+          node --test tests/engine-version.test.mjs
+          npm pack --ignore-scripts --offline
+          python tests/verify-package.py
+          node tests/core-integration.mjs unpacked/package
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Check final package
+        run: |
+          set -euo pipefail
+          npm pack --offline --ignore-scripts
+          python3 tests/verify-package.py
+          node tests/core-integration.mjs unpacked/package
+          sha256sum dsh-soundcheck-1.1.0.tgz | tee SHA256SUMS
+      - name: Publish stable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.1.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --latest --title "Soundcheck v1.1.0 · Music Core" \
+            --notes-file releases/v1.1.0.md dsh-soundcheck-1.1.0.tgz SHA256SUMS

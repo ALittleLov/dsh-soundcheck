@@ -1,0 +1,44 @@
+{
+  "id": "source:hutchinson-non-chord-tones",
+  "record_type": "source",
+  "canonical_name": "Music Theory for the 21st-Century Classroom — Non-Chord Tones",
+  "language": "en",
+  "domains": [
+    "D03",
+    "D04",
+    "D05"
+  ],
+  "definition": "第 10 章按进入和离开方式、节拍位置与和声关系讨论和弦外音。另参第 6 章的 sus 和弦记号。",
+  "source_type": "book_chapter",
+  "title": "Music Theory for the 21st-Century Classroom — Chapter 10, Non-Chord Tones",
+  "creators": [
+    "Robert Hutchinson"
+  ],
+  "publisher": "University of Puget Sound",
+  "publication_date": "2026-03-30",
+  "identifiers": [],
+  "url": "https://musictheory.pugetsound.edu/mt21c/NonChordTones.html",
+  "accessed_at": "2026-12-15",
+  "rights": {
+    "status": "open_license",
+    "license": "GFDL-1.2-or-later",
+    "redistribution_note": "只收录书目、定位及原创说明，未复制教材正文、图例或录音。"
+  },
+  "reliability_notes": "出版日据线上扉页，版权页标示 2017。第 10 章为教学分类，不能代替具体作品的分声部核对。与第 11 章的既有来源同书。",
+  "locators": [
+    "10.9 Suspension, Figures 10.9.1–7",
+    "10.2 Passing Tones, Figures 10.2.1–3",
+    "6.5 Simple Sus Chords",
+    "Front Matter and Colophon"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-15T00:00:00Z",
+    "notes": "Checked online title page, colophon and sections 10.9, 10.2 and 6.5. Reference metadata only."
+  },
+  "version": 1,
+  "updated_at": "2026-12-15"
+}

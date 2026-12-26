@@ -1,0 +1,42 @@
+{
+  "id": "source:cambridge-popular-genres-rap",
+  "record_type": "source",
+  "canonical_name": "Popular Music Genres — Chapter 9: Rap: The Word, Rhythm and Rhyme",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Popular Music Genres — Chapter 9: Rap: The Word, Rhythm and Rhyme.",
+  "source_type": "book_chapter",
+  "title": "Popular Music Genres — Chapter 9: Rap: The Word, Rhythm and Rhyme",
+  "creators": [
+    "Stuart Borthwick",
+    "Ron Moy"
+  ],
+  "publisher": "Edinburgh University Press",
+  "publication_date": "2020-07-23",
+  "identifiers": [],
+  "url": "https://www.cambridge.org/core/books/popular-music-genres/8954EDBDDE6550E845DB5B3500B92D41/listing",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Academic chapter summary on rap's development, DJ culture, breakbeats and source recordings. Cambridge Core is the hosting platform; publisher is Edinburgh University Press.",
+  "locators": [
+    "Chapter 9",
+    "pp. 156–175"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

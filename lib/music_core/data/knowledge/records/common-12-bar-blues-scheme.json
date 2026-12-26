@@ -1,0 +1,107 @@
+{
+  "id": "rule:common-12-bar-blues-scheme",
+  "record_type": "rule",
+  "canonical_name": "Common 12-Bar Blues Scheme",
+  "aliases": [
+    "12-bar blues",
+    "twelve-bar blues",
+    "12 bar blues",
+    "twelve bar blues",
+    "blues progression"
+  ],
+  "language": "en",
+  "domains": [
+    "D02",
+    "D04",
+    "D10",
+    "D11"
+  ],
+  "definition": "A widely used 12-bar blues scheme organizes three four-bar units around tonic, subdominant and dominant harmonies; a common basic pattern is I–I–I–I / IV–IV–I–I / V–IV–I–I, with many variants.",
+  "scope": {
+    "traditions": [
+      "Blues"
+    ],
+    "contexts": [
+      "blues harmony",
+      "popular music analysis"
+    ]
+  },
+  "rule_kind": "style_convention",
+  "claim": "A widely used 12-bar blues scheme organizes three four-bar units around tonic, subdominant and dominant harmonies; a common basic pattern is I–I–I–I / IV–IV–I–I / V–IV–I–I, with many variants.",
+  "preconditions": [
+    "The passage is intended as a conventional 12-bar blues or a related blues-derived form.",
+    "The harmonic cycle is available over a complete phrase."
+  ],
+  "observation_cues": [
+    "Count the full 12-bar cycle.",
+    "Compare the actual chords with the common pattern and note substitutions or turnaround variants."
+  ],
+  "exceptions": [
+    "Blues also uses 8-bar, 16-bar and nonstandard forms.",
+    "Many songs influenced by blues do not use a standard blues progression."
+  ],
+  "alternatives": [],
+  "limits": [
+    "A 12-bar progression alone does not prove that a work belongs to the blues genre."
+  ],
+  "verification_methods": [
+    "Use notation or sufficiently reliable pitch/rhythm evidence and state the theory system being applied."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:grove-blues-wald",
+      "supports": [
+        "12-bar form and other 8-/16-bar forms"
+      ],
+      "locator": "Definition",
+      "access_note": null
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "blues progression"
+      ],
+      "locator": "Chapter 7: Popular Music",
+      "access_note": null
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; scope is explicitly limited to the named theory system. Not an independent domain-expert sign-off."
+  },
+  "version": 4,
+  "updated_at": "2026-12-06",
+  "evidence_requirements": [
+    {
+      "requirement_id": "complete-harmonic-cycle",
+      "purpose": "Check the chord/harmonic sequence across a complete cycle, including any substitutions or turnaround.",
+      "accepted_observation_types": [
+        "chord_sequence",
+        "harmonic_progression"
+      ],
+      "required_target": "harmonic_layer",
+      "accepted_source_types": [
+        "native_audio_perception",
+        "symbolic_material",
+        "human_annotation"
+      ],
+      "accepted_granularity_kinds": [
+        "score_bar",
+        "phrase",
+        "section"
+      ],
+      "coverage_requirement": "complete_cycle",
+      "notes": "A key estimate, tempo, or global energy curve cannot establish the progression. Audio-only chord labels must retain uncertainty when the harmony is masked or ambiguous.",
+      "not_sufficient_observation_types": [
+        "global_key",
+        "global_tempo",
+        "rms_frame"
+      ],
+      "mapping_status": "prototype"
+    }
+  ]
+}

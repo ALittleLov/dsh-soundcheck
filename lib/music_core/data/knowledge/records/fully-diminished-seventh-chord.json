@@ -1,0 +1,88 @@
+{
+  "id": "concept:fully-diminished-seventh-chord",
+  "record_type": "concept",
+  "canonical_name": "全减七和弦",
+  "aliases": [
+    "减七和弦",
+    "全减七",
+    "fully diminished seventh chord",
+    "diminished seventh chord",
+    "dim7"
+  ],
+  "language": "zh",
+  "domains": [
+    "D04"
+  ],
+  "definition": "全减七和弦（°7）由减三和弦加根音上方的减七度构成，按三度叠置是连续三个小三度。半减七和弦（ø7）的底层同为减三和弦，根音到七音却是小七度。十二平均律中，全减七的四个音高类在八度内循环排列，相邻间隔均为三个半音，任一音都可经等音重拼解释为根音。",
+  "scope": {
+    "theory_systems": [
+      "西方调性和声"
+    ],
+    "contexts": [
+      "按谱面拼写辨认和弦，按十二平均律比较等音"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "先按原谱拼写核对三度叠置和低音。另作等音重释时，逐声部写明改了哪个音名，核对每个音仍在原键位，再按新根音重判转位。",
+    "把导七和弦作为候选时，核对调性、声部走向与实际解决。若下一和弦的根音保留、其他声部以邻音装饰它的和弦音，也要考虑共同音减七和弦。"
+  ],
+  "verification_methods": [
+    "由低到高 G3–B♭3–C♯4–E4，按 C♯–E–G–B♭ 读作 C♯°7/G，五音在低音，为第二转位。只把内声 C♯4 写成 D♭4，便可按 E–G–B♭–D♭ 读作 E°7/G，三音在低音，为第一转位。最高音 E4 始终未变。"
+  ],
+  "limits": [
+    "只有键位或音高类集合时，不能唯一还原原谱拼写、根音或功能。能重拼不等于已经转调，半减七也没有上述四重对称。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "全减七、半减七的结构区别与按字母及变音记号拼写"
+      ],
+      "locator": "LibreTexts 1.17, Seventh Chord Qualities and Nomenclature, example 3, and Spelling Seventh Chords, example 9",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.17%3A_Seventh_Chords"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "不同音名对应同一键位"
+      ],
+      "locator": "LibreTexts 1.5, Half Steps, Whole Steps, and Accidentals, Enharmonic equivalence",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.05%3A_Half_Steps_Whole_Steps_and_Accidentals"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "低音成员与七和弦转位的对应"
+      ],
+      "locator": "LibreTexts 1.18, Seventh Chord Inversion and Figures, examples 11–12",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/01%3A_Fundamentals/1.18%3A_Inversion_and_Figured_Bass"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "等音重释可取四个不同根音、指向不同解决目标"
+      ],
+      "locator": "LibreTexts 5.7, Reinterpreting Diminished Seventh Chords, opening paragraph",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/05%3A_Chromaticism/5.07%3A_Reinterpreting_Diminished_Seventh_Chords"
+    },
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "共同音减七和弦的邻音装饰作用及与导七的区别"
+      ],
+      "locator": "LibreTexts 5.4, Common-Tone Chords, Key Takeaways and examples 1–2",
+      "access_note": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_%28Gotham_et_al.%29/05%3A_Chromaticism/5.04%3A_Common-Tone_Chords_%28CT7_and_CT6%29"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-16T00:00:00+08:00",
+    "notes": "Internal textbook review. Equal-step symmetry and the two readings over G3 are derived applications. No independent expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-16"
+}

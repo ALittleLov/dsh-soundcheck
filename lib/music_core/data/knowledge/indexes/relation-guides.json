@@ -1,0 +1,24 @@
+[
+  {
+    "knowledge_id":"concept:four-on-the-floor",
+    "operator":"beat_placement_v1",
+    "status":"prototype",
+    "scope":"Local four-beat comparison in popular dance music",
+    "objects":["same identified kick","quarter-note reference"],
+    "compare":"Trace the same kick across consecutive beats. Compare occupied positions and exceptions across complete bars.",
+    "alternatives":["another part carries the pulse","selected beats only"],
+    "limits":"Unknown capture cannot establish an empty beat. A local pattern does not determine style.",
+    "source_refs":["source:open-music-theory-2e"]
+  },
+  {
+    "knowledge_id":"concept:backbeat",
+    "operator":"beat_placement_v1",
+    "status":"prototype",
+    "scope":"Four-beat popular music with a credible downbeat",
+    "objects":["identified part","beat reference","independent accent cues when available"],
+    "compare":"Compare beats two and four with one and three and subdivisions. Check actual emphasis, articulation and surrounding parts separately.",
+    "alternatives":["half-time emphasis","syncopated accompaniment","alternative downbeat"],
+    "limits":"Placement alone does not establish accent. MIDI velocity is an uncalibrated cue. A kick on every beat can coexist with backbeat emphasis.",
+    "source_refs":["source:open-music-theory-2e"]
+  }
+]

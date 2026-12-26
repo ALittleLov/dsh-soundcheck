@@ -1,0 +1,38 @@
+{
+  "id": "source:tulane-funk",
+  "record_type": "source",
+  "canonical_name": "Funk — Music Rising: The Musical Cultures of the Gulf South",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Funk — Music Rising: The Musical Cultures of the Gulf South.",
+  "source_type": "institutional_resource",
+  "title": "Funk — Music Rising: The Musical Cultures of the Gulf South",
+  "creators": [],
+  "publisher": "Tulane University Music Rising",
+  "publication_date": null,
+  "identifiers": [],
+  "url": "https://musicrising.tulane.edu/discover/themes/funk/",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Reference metadata only; do not redistribute underlying full text unless separately licensed."
+  },
+  "reliability_notes": "Institutional educational resource on funk's rhythmic emphasis, interlocking parts, James Brown lineage and regional history.",
+  "locators": [
+    "Funk"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata checked against the source landing page. Not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

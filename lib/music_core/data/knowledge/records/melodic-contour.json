@@ -1,0 +1,60 @@
+{
+  "id": "concept:melodic-contour",
+  "record_type": "concept",
+  "canonical_name": "旋律音高轮廓",
+  "aliases": [
+    "旋律轮廓",
+    "音高轮廓",
+    "melodic contour",
+    "pitch contour"
+  ],
+  "language": "zh",
+  "domains": [
+    "D01",
+    "D03"
+  ],
+  "definition": "旋律音高轮廓描述一条线随时间怎样起伏。只比较相邻音时，可以依次记为上行、下行或同高。若问题还涉及前后两个高点谁更高，就要保留非相邻音的相对位置。",
+  "scope": {
+    "contexts": [
+      "旋律分析",
+      "动机比较",
+      "分部练习"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "固定声部和片段，标出每次转向，区分音高走势与跳动幅度。",
+    "C4–D4–C4 和 C4–G4–E4 都先上后下。前者回原音，后者仍高于起点。"
+  ],
+  "verification_methods": [
+    "先按音符排出方向，再按需要比较实际音程、起止音、时值和重音。若怀疑整句移调，逐音检查两句对应音的移调距离。",
+    "从录音抽样时需交代所用时间窗。两个相邻窗音高相近，仍可能有同音重起，或窗内已经转向。"
+  ],
+  "common_misconceptions": [
+    "方向序列相同的两句可以有不同音程、节奏和终点。"
+  ],
+  "limits": [
+    "这种相邻比较只保留局部方向。它不能单独确定动机身份、句法功能、乐谱拼写或听者的相似感。"
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:wallentinsen-contour-2025",
+      "supports": [
+        "相邻方向和全体音高相对次序的区别",
+        "相同方向序列可以配不同音高与音程"
+      ],
+      "locator": "Contour in Music Theory, Methodological Overview, Experiment 1 (Stimuli)",
+      "access_note": "https://doi.org/10.1525/mp.2025.2408517"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal content review"
+    ],
+    "reviewed_at": "2026-12-14T00:00:00Z",
+    "notes": "The worked pitches and recording cautions are original applications. The paper provides no audio-window or perception cutoff for this use."
+  },
+  "version": 1,
+  "updated_at": "2026-12-14"
+}

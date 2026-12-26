@@ -1,0 +1,43 @@
+{
+  "id": "source:berklee-hiphop-production",
+  "record_type": "source",
+  "canonical_name": "Essential Features of Hip-Hop Production",
+  "aliases": [],
+  "language": "en",
+  "domains": [
+    "D14"
+  ],
+  "definition": "Bibliographic source record for Essential Features of Hip-Hop Production.",
+  "source_type": "institutional_resource",
+  "title": "Essential Features of Hip-Hop Production",
+  "creators": [
+    "Prince Charles Alexander"
+  ],
+  "publisher": "Berklee",
+  "publication_date": "2022-06-02",
+  "identifiers": [],
+  "url": "https://www.berklee.edu/berklee-now/news/essential-features-of-hip-hop-production-tempo-instrumentation-rhythmic-feel-and-sonic-density",
+  "accessed_at": "2026-12-06",
+  "rights": {
+    "status": "reference_only",
+    "license": null,
+    "redistribution_note": "Only redistribute material permitted by the recorded license. Reference-only sources are not bundled as full text."
+  },
+  "reliability_notes": "Berklee article by a producer and educator on hip-hop production, sampling, instrumentation, rhythmic feel, tempo and sonic density.",
+  "locators": [
+    "Tempo",
+    "Instrumentation",
+    "Rhythmic Feel",
+    "Sonic Density"
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source check"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Bibliographic metadata and cited locator checked. This is not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}

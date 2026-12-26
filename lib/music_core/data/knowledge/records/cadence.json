@@ -1,0 +1,62 @@
+{
+  "id": "concept:cadence",
+  "record_type": "concept",
+  "canonical_name": "Cadence",
+  "aliases": [
+    "终止式",
+    "终止"
+  ],
+  "language": "en",
+  "domains": [
+    "D04",
+    "D10"
+  ],
+  "definition": "A harmonic and/or melodic formula that articulates a point of arrival, closure or punctuation. Cadence types and their strength depend on the tonal system, phrase context and musical tradition.",
+  "scope": {
+    "theory_systems": [
+      "Western common-practice tonality"
+    ],
+    "contexts": [
+      "phrase analysis",
+      "form analysis"
+    ]
+  },
+  "concept_kind": "music_concept",
+  "observation_cues": [
+    "Examine the final harmonic motion and melodic arrival.",
+    "Check phrase position and metric placement.",
+    "Distinguish full closure from a pause or half-cadential arrival."
+  ],
+  "verification_methods": [
+    "Use score or reliable chord and melody evidence.",
+    "Compare the cadence with the preceding phrase and formal function."
+  ],
+  "common_misconceptions": [],
+  "alternatives": [],
+  "limits": [
+    "A chord change alone is not necessarily a cadence.",
+    "Cadence categories from common-practice tonality should not be applied indiscriminately to non-functional music."
+  ],
+  "source_refs": [
+    {
+      "source_id": "source:open-music-theory-2e",
+      "supports": [
+        "classical cadence types",
+        "harmonic syntax"
+      ],
+      "locator": "Chapter 3: Form; Chapter 4: Diatonic Harmony",
+      "access_note": null
+    }
+  ],
+  "relations": [],
+  "review": {
+    "status": "reviewed",
+    "reviewed_by": [
+      "Music Core internal source review"
+    ],
+    "reviewed_at": "2026-12-06T00:00:00Z",
+    "notes": "Internal source and consistency review completed; not an independent domain-expert sign-off."
+  },
+  "version": 1,
+  "updated_at": "2026-12-06"
+}
