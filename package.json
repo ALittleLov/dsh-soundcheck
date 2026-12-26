@@ -1,6 +1,6 @@
 {
   "name": "dsh-soundcheck",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Local music analysis and optional Music Core reference lookup for DSH",
   "type": "module",
   "main": "lib/index.js",
@@ -26,7 +26,9 @@
     "locale/*.json",
     "THIRD_PARTY_NOTICES.md",
     "README.en.md",
-    "ASSETS.manifest.json"
+    "ASSETS.manifest.json",
+    "lib/core-update.js",
+    "lib/core-unpack.py"
   ],
   "dsh": {
     "bundle": {

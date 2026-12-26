@@ -2,7 +2,10 @@ from pathlib import Path
 import json
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+root = Path(sys.argv[1]).resolve()
+if not (root / "music_core/__init__.py").is_file():
+    raise ImportError("Music Core missing")
+sys.path.insert(0, str(root))
 from music_core import MusicCore, __version__
 from music_core.rpc import dispatch
 

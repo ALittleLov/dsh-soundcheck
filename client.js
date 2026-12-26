@@ -8,6 +8,9 @@ window.__ModuleLoader__.load({
     const NS = 'dsh-soundcheck'
 
     const zh = {
+      mcCheck: '检查 Core 更新', mcLatest: '已是最新兼容版本', mcInstalling: '正在下载、校验并试运行…',
+      mcUpdate: '更新到 v', mcRollback: '回退到 v', mcRestore: '恢复内置 v', mcSwitched: '已切换到 v',
+      mcFetching: '正在检查 Core 更新…', mcUnavailable: '已启用，暂时不可用', engineCheck: '检查 Engine 更新',
       mcEnable: '启用 Music Core', mcDisable: '停用', mcChecking: '正在检查本地音乐知识库…', mcStopping: '正在停用…',
       mcReady: '已启用', mcRecords: '条已审知识', mcHint: '让助手查询乐理概念和判断依据。随插件提供，无需额外下载。',
       mcError: '读取状态失败，请刷新或重新加载插件。',
@@ -31,6 +34,9 @@ window.__ModuleLoader__.load({
       checkedAt: '检查于',
     }
     const en = {
+      mcCheck: 'Check Core updates', mcLatest: 'Latest compatible version', mcInstalling: 'Downloading and verifying…',
+      mcUpdate: 'Update to v', mcRollback: 'Roll back to v', mcRestore: 'Restore bundled v', mcSwitched: 'Switched to v',
+      mcFetching: 'Checking Core updates…', mcUnavailable: 'Enabled but unavailable', engineCheck: 'Check Engine updates',
       mcEnable: 'Enable Core', mcDisable: 'Disable', mcChecking: 'Checking local music references…', mcStopping: 'Disabling…',
       mcReady: 'Enabled', mcRecords: 'reviewed entries', mcHint: 'Local theory and evidence checks for your agent. Included in the plugin.',
       mcError: 'Could not read status. Refresh or reload the plugin.',
@@ -122,25 +128,36 @@ window.__ModuleLoader__.load({
       const [info, setInfo] = useState(null)
       const [pending, setPending] = useState('status')
       const [error, setError] = useState('')
+      const [notice, setNotice] = useState('')
+      const [offer, setOffer] = useState(null)
       const current = useRef(null)
-      const request = useCallback(async (action) => {
+      const request = useCallback(async (action, token) => {
         if (current.current) return
         const ctl = new AbortController()
         current.current = ctl
-        const timer = setTimeout(() => ctl.abort(), 25000)
+        const timer = setTimeout(() => ctl.abort(), action === 'status' ? 95000 : 70000)
         setPending(action)
         setError('')
+        setNotice('')
+        setOffer(null)
         const read = action === 'status'
         try {
           const result = await fetch('/dsh-soundcheck/api/music-core' + (read ? '' : '?action=' + action), {
             method: read ? 'GET' : 'POST', cache: 'no-store', signal: ctl.signal,
-            headers: read ? {} : { 'x-soundcheck-action': 'music-core' },
+            headers: read ? {} : { 'x-soundcheck-action': 'music-core', ...(token ? {'x-core-offer':token} : {}) },
           })
           if (!result.ok) throw new Error()
           const data = await result.json()
           if (current.current !== ctl) return
+          if (data.updateError) { setError(data.error || t('mcError')); return }
+          if (data.checked) {
+            if (data.token) setOffer(data)
+            else setNotice(t('mcLatest'))
+            return
+          }
           setInfo(data)
           if (!data.ok) setError(data.error || t('mcError'))
+          else if (['install','rollback','restore'].includes(action)) setNotice(t('mcSwitched') + data.version)
         } catch {
           if (current.current === ctl) { setInfo(null); setError(t('mcError')) }
         } finally {
@@ -154,22 +171,33 @@ window.__ModuleLoader__.load({
       }, [request])
       const ready = info?.ready
       const active = info?.enabled
-      const desc = pending ? t(pending === 'disable' ? 'mcStopping' : 'mcChecking')
-        : error || (ready ? t('mcReady') + ' · ' + info.reviewed + ' ' + t('mcRecords') + ' · audio_reference' : t('mcHint'))
-      return h('div', { style: { ...C.hero, padding: '4px 16px' } },
+      const disabled = !!pending || locked
+      const desc = pending ? t(pending === 'disable' ? 'mcStopping' : pending === 'install' ? 'mcInstalling'
+        : pending === 'check' ? 'mcFetching' : 'mcChecking')
+        : ready ? t('mcReady') + ' · ' + info.reviewed + ' ' + t('mcRecords') + ' · audio_reference'
+        : active ? t('mcUnavailable') : t('mcHint')
+      const button = (label, action, primary) => h('button', {
+        type: 'button', style: primary ? {...C.primary,width:'auto',padding:'0 12px'} : C.btn,
+        disabled, onClick: () => request(action,action === 'install' ? offer?.token : null),
+      }, label)
+      return h('div', { style: { ...C.hero, padding: '4px 16px 12px',gap:'4px' } },
         h(Item, {
           title: 'Music Core' + (info?.version ? '  v' + info.version : ''),
           desc: h('span', { role: 'status', 'aria-live': 'polite' }, desc),
-          tone: error ? C.bad.color : ready ? C.ok.color : undefined,
+          tone: ready ? C.ok.color : undefined,
           action: h('div', { style: C.btnRow },
-            !ready ? h('button', {
-              type: 'button', style: C.primary, disabled: !!pending || locked,
-              onClick: () => request(active == null ? 'status' : 'enable'),
-            }, error ? t('retry') : t('mcEnable')) : null,
-            active ? h('button', { type: 'button', style: C.btn, disabled: !!pending,
-              onClick: () => request('disable') }, t('mcDisable')) : null),
-        }))
+            !ready ? button(active == null || active ? t('retry') : t('mcEnable'), active == null ? 'status' : 'enable',true) : null,
+            active ? button(t('mcDisable'),'disable') : null),
+        }),
+        h('div', { style:C.btnRow },
+          info && active != null ? button(t('mcCheck'),'check') : null,
+          offer ? button(t('mcUpdate') + offer.latest,'install',true) : null,
+          info?.previous ? button(t('mcRollback') + info.previous,'rollback') : null,
+          info?.bundled && info.version !== info.bundled && info.previous !== info.bundled
+            ? button(t('mcRestore') + info.bundled,'restore') : null,
+          (error || notice) ? h('span',{role:'status',style:{...C.hint,...(error ? C.bad : C.ok)}},error || notice) : null))
     }
+
 
     function Panel() {
       const [state, setState] = useState({ status: 'loading' })
@@ -182,6 +210,7 @@ window.__ModuleLoader__.load({
       const [checkedAt, setCheckedAt] = useState('')
       const [elapsed, setElapsed] = useState(0)
       const [checking, setChecking] = useState(false)
+      const [engineNotice, setEngineNotice] = useState('')
       const [protectedMsg, setProtectedMsg] = useState(() => { try { return localStorage.getItem('dsc_protected') === '1' } catch { return false } })
       const userClosedLog = useRef(false)
 
@@ -250,7 +279,7 @@ window.__ModuleLoader__.load({
                 return
               }
               if (j.job.status !== 'running') {
-                clearInterval(timer); setBusy(''); setChecking(false); try { localStorage.removeItem('dsc_active_job') } catch { /* ignore */ }
+                clearInterval(timer); setBusy(''); try { localStorage.removeItem('dsc_active_job') } catch { /* ignore */ }
                 const failed = j.job.status === 'error'
                 if (failed) { setOutErr(j.job.text || '执行失败'); if (!userClosedLog.current) setOpenLog(true) }
                 else { setOutErr(''); setOut(j.job.text || '') }
@@ -261,16 +290,34 @@ window.__ModuleLoader__.load({
         }, 1200)
       }, [load])
 
-      const checkUpdate = useCallback(() => {
-        setChecking(true); setOut(''); setOutErr('')
-        fetch('/dsh-soundcheck/api/action?kind=check-update', { method: 'POST' })
-          .then((r) => r.json())
-          .then((j) => {
-            if (!j.ok) { setChecking(false); setOutErr(String(j.error || '失败')); setOpenLog(true); return }
-            poll(j.job)
-          })
-          .catch((e) => { setChecking(false); setOutErr(String((e && e.message) || e)); setOpenLog(true) })
-      }, [poll])
+      const checkUpdate = useCallback(async () => {
+        setChecking(true)
+        setEngineNotice('')
+        const controller = new AbortController()
+        const timer = setTimeout(() => controller.abort(), 105000)
+        const get = async (url, method) => {
+          const res = await fetch('/dsh-soundcheck/api/' + url, { method, cache:'no-store',signal:controller.signal })
+          if (!res.ok) throw Error()
+          const data = await res.json()
+          if (!data.ok) throw Error()
+          return data.job
+        }
+        try {
+          const id = await get('action?kind=check-update','POST')
+          for (;;) {
+            await new Promise(resolve => setTimeout(resolve,1200))
+            const job = await get('job?id=' + encodeURIComponent(id),'GET')
+            if (job.status === 'running') continue
+            if (job.status !== 'done' || !job.version) throw Error()
+            const installed = state.data?.engineVersion
+            setEngineNotice(installed === job.version ? 'Engine ' + installed + ' 已是最新版本'
+              : '最新 Engine ' + job.version + (installed ? ' · 当前 ' + installed : ''))
+            load()
+            break
+          }
+        } catch { setEngineNotice('未能检查 Engine 版本，请检查网络后重试。') }
+        finally { clearTimeout(timer); setChecking(false) }
+      }, [load, state.data?.engineVersion])
 
       const act = useCallback((kind) => {
         setBusy(kind); setOut(''); setOutErr(''); userClosedLog.current = false
@@ -475,11 +522,12 @@ window.__ModuleLoader__.load({
               ? h('button', { style: { ...C.btn, marginTop: '6px' }, onClick: () => setOpenLog(true) }, '查看日志')
               : null)),
 
+        engineNotice ? h('div', { role: 'status', style: C.hint }, engineNotice) : null,
         h('div', { style: C.tool },
           h('span', null, d.version ? t('checkedAt') + ' ' + (checkedAt || '—') : ''),
           h('span', { style: C.btnRow },
             h('button', { style: C.btn, disabled: !!busy, onClick: () => act('doctor') }, busy === 'doctor' ? t('running') : t('btnDoctor')),
-            h('button', { style: C.btn, disabled: !!busy || checking, onClick: checkUpdate }, checkingNow ? '检查中…' : '检查更新'),
+            h('button', { style: C.btn, disabled: !!busy || checkingNow, onClick: checkUpdate }, checkingNow ? '检查 Engine 中…' : t('engineCheck')),
             h('button', { style: C.btn, disabled: !!busy, onClick: load }, t('refresh')))))
     }
 

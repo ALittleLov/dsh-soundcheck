@@ -13,9 +13,13 @@
 
 With Engine configured, select Settings → Audio Analysis → Music Core → Enable Core. A successful local lookup enables audio_reference until disabled. The bundled [Music Core 0.1.30a1](https://github.com/ALittleLov/music-core) uses the existing Python environment. It provides references for short queries and does not analyze recordings. This build has not been verified in Windows DSH.
 
+## Independent updates
+
+Use **Check Core updates** and confirm the offered version. Soundcheck checks the latest 50 GitHub releases for compatible stable 0.x.y wheels, verifies the asset digest and contents, and tests a local query before switching. You can roll back or restore the bundled version. The switch state and Engine environment are preserved. **Check Engine updates** only checks the audio engine. Update Soundcheck through the DSH plugin manager.
+
 ## Install
 
-Download [the plugin package](https://github.com/ALittleLov/dsh-soundcheck/releases/tag/v1.1.0) and run `dsh plugin add ./dsh-soundcheck-1.1.0.tgz` in the intended profile.
+Download [the plugin package](https://github.com/ALittleLov/dsh-soundcheck/releases/tag/v1.1.1) and run `dsh plugin add ./dsh-soundcheck-1.1.1.tgz` in the intended profile.
 
 In DSH, open **Settings → Audio Analysis** and follow the Engine installation action. First-time setup prepares Python 3.12, an isolated environment, dependencies, and model files. All audio analysis runs locally. Processing time depends on CPU performance, audio duration, and selected tasks.
 
